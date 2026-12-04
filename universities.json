@@ -29292,7 +29292,198 @@
           "https://ipsi.aljal.kr/univ/kyunghee/2027/jeongsi"
         ]
       ]
-    }
+    },
+  {
+  "고려대학교": {
+    "name": "고려대학교",
+    "type": "일반대학",
+    "region": "서울",
+    "address": "서울특별시 성북구 안암로 145",
+    "url": "https://www.korea.ac.kr",
+    "short": "고려대",
+    "departments": [
+      {
+        "name": "디자인조형학부",
+        "short": "디자인조형",
+        "quota": "50명",
+        "category": [],
+        "admission": {
+          "admissionUrl": "https://oku.korea.ac.kr",
+          "track": [
+            "비실기",
+            "실기"
+          ],
+          "process": "수시는 특기자전형(1단계 서류 100%, 2단계 1단계성적 60%+면접 40%, 수능최저 적용)으로 15명 선발, 정시는 가군 일반전형(수능 70%+실기 30%)으로 35명 선발(정원외 농어촌 2명, 사회배려 1명 별도)",
+          "practical": "수시 실기고사 없음(창의활동보고서 등 서류 및 면접 평가) / 정시 실기고사: 발상과 표현(4절 켄트지, 4시간, 흑연 연필 등 단색 소묘)",
+          "note": "1학년 공통 기초과정 이수 후 2학년 진급 시 세부 전공 선택(산업정보디자인, 조형미술 등). 제2전공 의무화.",
+          "susi": {
+            "reference": false,
+            "quota": "15명",
+            "note": "수능최저학력기준 적용: 국어·수학·영어·탐구(1과목) 중 3개 영역 등급 합 8 이내 및 한국사 4등급 이내",
+            "rounds": [
+              {
+                "round": 1,
+                "label": "수시",
+                "reference": false,
+                "quota": "15명",
+                "apply": {
+                  "start": "2026-09-07",
+                  "end": "2026-09-09",
+                  "note": "2026-09-07 10:00 ~ 2026-09-09 17:00"
+                },
+                "announce": "2026-12-18",
+                "note": "최초합격자 발표 2026-12-18 17:00",
+                "types": [
+                  {
+                    "title": "실기/실적위주",
+                    "name": "특기자전형(디자인조형학부)",
+                    "short": "특기자",
+                    "quota": "15명",
+                    "apply": {
+                      "start": "2026-09-07",
+                      "end": "2026-09-09",
+                      "note": "서류제출(창의활동보고서 등) 기간 별도 확인"
+                    },
+                    "competition": {
+                      "year": "2026학년도",
+                      "rate": "23.47 : 1",
+                      "note": "정원내 15명 모집"
+                    },
+                    "stages": [
+                      {
+                        "label": "1단계",
+                        "method": "서류 100% (모집인원의 5배수 선발)",
+                        "examDate": "",
+                        "examEnd": "",
+                        "announce": "2026-10-22",
+                        "kind": "서류",
+                        "ratio": {
+                          "document": "100%",
+                          "grade": "",
+                          "gradeType": "",
+                          "attendance": "",
+                          "essay": "",
+                          "practical": "",
+                          "interview": ""
+                        },
+                        "note": "학생부, 창의활동보고서목록표, 창의활동보고서(최대 8개) 등 종합평가"
+                      },
+                      {
+                        "label": "2단계",
+                        "method": "1단계 성적 60% + 면접 40%",
+                        "examDate": "2026-10-31",
+                        "examEnd": "",
+                        "announce": "2026-12-18",
+                        "kind": "면접",
+                        "ratio": {
+                          "document": "60%",
+                          "grade": "",
+                          "gradeType": "",
+                          "attendance": "",
+                          "essay": "",
+                          "practical": "",
+                          "interview": "40%"
+                        },
+                        "note": "제출서류 기반 심층 면접(융합사고력 40%, 전공적합성 40%, 면접태도 20%)"
+                      }
+                    ],
+                    "process": "1단계 서류 100%(5배수) → 2단계 1단계성적 60% + 면접 40% + 수능최저",
+                    "ratio": {
+                      "document": "60%",
+                      "grade": "",
+                      "gradeType": "",
+                      "attendance": "",
+                      "essay": "",
+                      "practical": "",
+                      "interview": "40%"
+                    },
+                    "note": "수능최저: 국·수·영·탐(1) 중 3개 합 8 이내 및 한국사 4등급 이내"
+                  }
+                ]
+              }
+            ]
+          },
+          "jeongsi": {
+            "reference": false,
+            "quota": "35명",
+            "apply": {
+              "start": "2027-01-04",
+              "end": "2027-01-06",
+              "note": "2027-01-04 10:00 ~ 2027-01-06 18:00 (가군)"
+            },
+            "note": "정원내 일반전형 35명 기준 (정원외 농어촌전형 2명, 사회배려전형 1명 별도 선발)",
+            "types": [
+              {
+                "title": "실기전형",
+                "name": "일반전형(수능위주)",
+                "short": "정시 일반",
+                "gun": "가군",
+                "quota": "35명",
+                "apply": {
+                  "start": "2027-01-04",
+                  "end": "2027-01-06",
+                  "note": ""
+                },
+                "competition": {
+                  "year": "2026학년도",
+                  "rate": "6.51 : 1",
+                  "note": "정원내 가군 일반전형 35명 모집 기준"
+                },
+                "stages": [
+                  {
+                    "label": "일괄합산",
+                    "method": "수능 70% + 실기 30%",
+                    "examDate": "2027-01-15",
+                    "examEnd": "",
+                    "announce": "2027-02-05",
+                    "kind": "실기",
+                    "ratio": {
+                      "suneung": "70%",
+                      "document": "",
+                      "grade": "",
+                      "gradeType": "",
+                      "attendance": "",
+                      "essay": "",
+                      "practical": "30%",
+                      "interview": ""
+                    },
+                    "note": "실기고사: 발상과 표현(4시간, 08:30 입실 완료). 고사장 발표 2027-01-08."
+                  }
+                ],
+                "process": "수능 70% + 실기(발상과 표현) 30% 일괄합산",
+                "ratio": {
+                  "suneung": "70%",
+                  "document": "",
+                  "grade": "",
+                  "gradeType": "",
+                  "attendance": "",
+                  "essay": "",
+                  "practical": "30%",
+                  "interview": ""
+                },
+                "note": "수능 반영비율: 국어 55.6%(200점) + 탐구(2과목) 44.4%(160점), 영어·한국사는 등급별 감점 적용",
+                "category": "실기",
+                "description": "수능 70%와 실기(발상과 표현, 4시간) 30%를 일괄 합산하여 선발하며, 수능 성적은 국어와 탐구(2과목)만 반영하고 영어와 한국사는 감점제로 적용합니다."
+              }
+            ],
+            "announce": "2027-02-05"
+          },
+          "etc": []
+        }
+      }
+    ],
+    "sources": [
+      [
+        "고려대학교 입학처 (2027학년도 수시·정시 모집요강)",
+        "https://oku.korea.ac.kr"
+      ],
+      [
+        "고려대학교 디자인조형학부",
+        "https://and.korea.ac.kr"
+      ]
+    ]
+  }
+  }
   ],
   "_학교템플릿": {
     "name": "",
