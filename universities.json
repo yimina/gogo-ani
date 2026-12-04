@@ -1570,7 +1570,201 @@
             },
             "etc": []
           }
+        },
+    {
+        "name": "디자인학부 비주얼커뮤니케이션디자인전공",
+        "short": "비주얼커뮤니케이션",
+        "quota": "21명",
+        "category": [],
+        "admission": {
+          "admissionUrl": "https://iphak.mju.ac.kr",
+          "track": [
+            "실기"
+          ],
+          "process": "수시 실기/실적(실기우수자전형) 일괄합산(실기 70% + 학생부교과 30%)으로 21명 선발 (2027학년도 정시 모집 없음)",
+          "practical": "기초디자인 (3절지, 240분) — 기초 조형능력 평가를 위한 문제 주제의 해석과 표현 (입체적 첨가 형식 제외 표현 가능한 모든 재료 사용 가능)",
+          "note": "자연캠퍼스(용인) 스포츠·예술대학 소속. 수능최저학력기준 미적용. 2027학년도부터 정시 미선발(전원 수시 모집).",
+          "susi": {
+            "reference": false,
+            "quota": "21명",
+            "note": "수능최저학력기준 없음. 학생부는 교과성적 100% 반영(출결 미반영).",
+            "rounds": [
+              {
+                "round": 1,
+                "label": "수시",
+                "reference": false,
+                "quota": "21명",
+                "apply": {
+                  "start": "2026-09-07",
+                  "end": "2026-09-11",
+                  "note": "2026-09-07 10:00 ~ 2026-09-11 18:00"
+                },
+                "announce": "2026-12-09",
+                "note": "최초합격자 발표 2026-12-09 15:00",
+                "types": [
+                  {
+                    "title": "실기/실적위주",
+                    "name": "실기우수자전형",
+                    "short": "실기우수자",
+                    "quota": "21명",
+                    "apply": {
+                      "start": "2026-09-07",
+                      "end": "2026-09-11",
+                      "note": ""
+                    },
+                    "competition": {
+                      "year": "2026학년도",
+                      "rate": "21.62 : 1",
+                      "note": "모집 21명 / 지원 454명 (전년도 최종 충원합격 예비 9번)"
+                    },
+                    "stages": [
+                      {
+                        "label": "일괄합산",
+                        "method": "실기 70% + 학생부교과 30%",
+                        "examDate": "2026-10-09",
+                        "examEnd": "",
+                        "announce": "2026-12-09",
+                        "kind": "실기",
+                        "ratio": {
+                          "document": "",
+                          "grade": "30%",
+                          "gradeType": "교과",
+                          "attendance": "",
+                          "essay": "",
+                          "practical": "70%",
+                          "interview": ""
+                        },
+                        "note": "실기고사 2026-10-09(금) 시행. 기초디자인(3절지, 240분)."
+                      }
+                    ],
+                    "process": "실기 70% + 학생부교과 30% 일괄합산 (수능최저 없음)",
+                    "ratio": {
+                      "document": "",
+                      "grade": "30%",
+                      "gradeType": "교과",
+                      "attendance": "",
+                      "essay": "",
+                      "practical": "70%",
+                      "interview": ""
+                    },
+                    "note": "학생부 교과 100% 반영"
+                  }
+                ]
+              }
+            ]
+          },
+          "jeongsi": {
+            "reference": false,
+            "quota": "",
+            "apply": {
+              "start": "",
+              "end": "",
+              "note": ""
+            },
+            "note": "2027학년도 정시 모집 미실시(전원 수시 모집)",
+            "types": [],
+            "announce": ""
+          },
+          "etc": []
         }
+      },
+      {
+        "name": "디자인학부 인더스트리얼디자인전공",
+        "short": "인더스트리얼디자인",
+        "quota": "21명",
+        "category": [],
+        "admission": {
+          "admissionUrl": "https://iphak.mju.ac.kr",
+          "track": [
+            "실기"
+          ],
+          "process": "수시 실기/실적(실기우수자전형) 일괄합산(실기 70% + 학생부교과 30%)으로 21명 선발 (2027학년도 정시 모집 없음)",
+          "practical": "기초디자인 (3절지, 240분) — 기초 조형능력 평가를 위한 문제 주제의 해석과 표현 (입체적 첨가 형식 제외 표현 가능한 모든 재료 사용 가능)",
+          "note": "자연캠퍼스(용인) 스포츠·예술대학 소속. 수능최저학력기준 미적용. 2027학년도부터 정시 미선발(전원 수시 모집).",
+          "susi": {
+            "reference": false,
+            "quota": "21명",
+            "note": "수능최저학력기준 없음. 학생부는 교과성적 100% 반영(출결 미반영).",
+            "rounds": [
+              {
+                "round": 1,
+                "label": "수시",
+                "reference": false,
+                "quota": "21명",
+                "apply": {
+                  "start": "2026-09-07",
+                  "end": "2026-09-11",
+                  "note": "2026-09-07 10:00 ~ 2026-09-11 18:00"
+                },
+                "announce": "2026-12-09",
+                "note": "최초합격자 발표 2026-12-09 15:00",
+                "types": [
+                  {
+                    "title": "실기/실적위주",
+                    "name": "실기우수자전형",
+                    "short": "실기우수자",
+                    "quota": "21명",
+                    "apply": {
+                      "start": "2026-09-07",
+                      "end": "2026-09-11",
+                      "note": ""
+                    },
+                    "competition": {
+                      "year": "2026학년도",
+                      "rate": "20.00 : 1",
+                      "note": "모집 21명 / 지원 420명"
+                    },
+                    "stages": [
+                      {
+                        "label": "일괄합산",
+                        "method": "실기 70% + 학생부교과 30%",
+                        "examDate": "2026-10-10",
+                        "examEnd": "",
+                        "announce": "2026-12-09",
+                        "kind": "실기",
+                        "ratio": {
+                          "document": "",
+                          "grade": "30%",
+                          "gradeType": "교과",
+                          "attendance": "",
+                          "essay": "",
+                          "practical": "70%",
+                          "interview": ""
+                        },
+                        "note": "실기고사 2026-10-10(토) 시행. 기초디자인(3절지, 240분)."
+                      }
+                    ],
+                    "process": "실기 70% + 학생부교과 30% 일괄합산 (수능최저 없음)",
+                    "ratio": {
+                      "document": "",
+                      "grade": "30%",
+                      "gradeType": "교과",
+                      "attendance": "",
+                      "essay": "",
+                      "practical": "70%",
+                      "interview": ""
+                    },
+                    "note": "학생부 교과 100% 반영"
+                  }
+                ]
+              }
+            ]
+          },
+          "jeongsi": {
+            "reference": false,
+            "quota": "",
+            "apply": {
+              "start": "",
+              "end": "",
+              "note": ""
+            },
+            "note": "2027학년도 정시 모집 미실시(전원 수시 모집)",
+            "types": [],
+            "announce": ""
+          },
+          "etc": []
+        }
+      }
       ],
       "sources": [
         [
