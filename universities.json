@@ -1437,7 +1437,7 @@
       ]
     },
     {
-      "name": "명지대학교",
+      "name": "명지대학교 용인캠퍼스",
       "type": "4년제",
       "region": "경기",
       "address": "경기도 용인시 처인구 명지로 116",
@@ -1785,6 +1785,343 @@
         ]
       ]
     },
+{
+  "명지대학교": {
+    "name": "명지대학교",
+    "type": "4년제",
+    "region": "서울",
+    "address": "서울특별시 서대문구 거북골로 34",
+    "url": "https://www.mju.ac.kr",
+    "short": "명지대(서울)",
+    "departments": [
+      {
+        "name": "디지털콘텐츠디자인학과",
+        "short": "디지털콘텐츠디자인",
+        "quota": "24명",
+        "category": [
+          "만화",
+          "애니메이션",
+          "게임"
+        ],
+        "admission": {
+          "admissionUrl": "https://iphak.mju.ac.kr",
+          "track": [
+            "비실기",
+            "실기"
+          ],
+          "process": "수시는 학생부교과(학교장추천전형 5명, 특성화고교전형 2명) 및 학생부종합(명지인재면접전형 6명, 명지인재서류전형 3명, 정원외 농어촌학생전형 2명)으로 선발하며, 정시는 다군 수능(실기전형, 수능 60%+실기 40%)으로 8명 선발(정원내 총 24명)",
+          "practical": "수시 실기고사 없음(전 전형 학생부교과 또는 학생부종합 선발) / 정시 다군 수능(실기전형): 기초디자인(4절지, 240분)",
+          "note": "인문캠퍼스(서울) 인공지능·소프트웨어융합대학 소속. UI/UX, 인터랙션 디자인, 3D·모션그래픽, 게임·실감형 콘텐츠 등 디지털 미디어 디자인 교육. 수시 전 전형 수능최저학력기준 미적용.",
+          "susi": {
+            "reference": false,
+            "quota": "16명",
+            "note": "정원내 16명 기준 (정원외 학생부종합 농어촌학생전형 2명 별도 선발). 수시 전 전형 수능최저학력기준 없음.",
+            "rounds": [
+              {
+                "round": 1,
+                "label": "수시",
+                "reference": false,
+                "quota": "16명",
+                "apply": {
+                  "start": "2026-09-07",
+                  "end": "2026-09-11",
+                  "note": "2026-09-07 10:00 ~ 2026-09-11 18:00"
+                },
+                "announce": "2026-12-09",
+                "note": "최초합격자 발표 2026-12-09 15:00",
+                "types": [
+                  {
+                    "title": "학생부교과전형",
+                    "name": "학교장추천전형",
+                    "short": "교과 학교장추천",
+                    "quota": "5명",
+                    "apply": {
+                      "start": "2026-09-07",
+                      "end": "2026-09-11",
+                      "note": "고교별 추천인원 제한 내 추천자 지원 가능"
+                    },
+                    "competition": {
+                      "year": "2026학년도",
+                      "rate": "9.40 : 1",
+                      "note": "모집 5명 / 지원 47명 (최종 70%컷 2.42등급)"
+                    },
+                    "stages": [
+                      {
+                        "label": "일괄합산",
+                        "method": "학생부교과 100%",
+                        "examDate": "",
+                        "examEnd": "",
+                        "announce": "2026-12-09",
+                        "kind": "서류",
+                        "ratio": {
+                          "document": "",
+                          "grade": "100%",
+                          "gradeType": "교과",
+                          "attendance": "",
+                          "essay": "",
+                          "practical": "",
+                          "interview": ""
+                        },
+                        "note": "면접·실기 및 수능최저학력기준 없음 (국어·수학·영어·사회 교과 반영)"
+                      }
+                    ],
+                    "process": "학생부교과 100% 일괄합산 (수능최저 없음)",
+                    "ratio": {
+                      "document": "",
+                      "grade": "100%",
+                      "gradeType": "교과",
+                      "attendance": "",
+                      "essay": "",
+                      "practical": "",
+                      "interview": ""
+                    },
+                    "note": "비실기 교과전형"
+                  },
+                  {
+                    "title": "학생부교과전형",
+                    "name": "특성화고교전형",
+                    "short": "교과 특성화고",
+                    "quota": "2명",
+                    "apply": {
+                      "start": "2026-09-07",
+                      "end": "2026-09-11",
+                      "note": "디자인·문화·콘텐츠 관련 동일계열 특성화고 졸업(예정)자"
+                    },
+                    "competition": {
+                      "year": "2026학년도",
+                      "rate": "35.50 : 1",
+                      "note": "모집 2명 / 지원 71명 (최종 70%컷 2.41등급)"
+                    },
+                    "stages": [
+                      {
+                        "label": "일괄합산",
+                        "method": "학생부교과 100%",
+                        "examDate": "",
+                        "examEnd": "",
+                        "announce": "2026-12-09",
+                        "kind": "서류",
+                        "ratio": {
+                          "document": "",
+                          "grade": "100%",
+                          "gradeType": "교과",
+                          "attendance": "",
+                          "essay": "",
+                          "practical": "",
+                          "interview": ""
+                        },
+                        "note": "수능최저학력기준 없음"
+                      }
+                    ],
+                    "process": "학생부교과 100% 일괄합산 (수능최저 없음)",
+                    "ratio": {
+                      "document": "",
+                      "grade": "100%",
+                      "gradeType": "교과",
+                      "attendance": "",
+                      "essay": "",
+                      "practical": "",
+                      "interview": ""
+                    },
+                    "note": "특성화고 대상 비실기 전형"
+                  },
+                  {
+                    "title": "학생부종합전형",
+                    "name": "명지인재면접전형",
+                    "short": "학종 면접",
+                    "quota": "6명",
+                    "apply": {
+                      "start": "2026-09-07",
+                      "end": "2026-09-11",
+                      "note": ""
+                    },
+                    "competition": {
+                      "year": "2026학년도",
+                      "rate": "33.83 : 1",
+                      "note": "모집 6명 / 지원 203명 (최종 70%컷 3.95등급)"
+                    },
+                    "stages": [
+                      {
+                        "label": "1단계",
+                        "method": "서류평가 100% (모집인원의 4배수 선발)",
+                        "examDate": "",
+                        "examEnd": "",
+                        "announce": "",
+                        "kind": "서류",
+                        "ratio": {
+                          "document": "100%",
+                          "grade": "",
+                          "gradeType": "",
+                          "attendance": "",
+                          "essay": "",
+                          "practical": "",
+                          "interview": ""
+                        },
+                        "note": "학교생활기록부 기반 학업역량·진로역량·공동체역량 종합평가"
+                      },
+                      {
+                        "label": "2단계",
+                        "method": "1단계 성적 70% + 면접평가 30%",
+                        "examDate": "",
+                        "examEnd": "",
+                        "announce": "2026-12-09",
+                        "kind": "면접",
+                        "ratio": {
+                          "document": "70%",
+                          "grade": "",
+                          "gradeType": "",
+                          "attendance": "",
+                          "essay": "",
+                          "practical": "",
+                          "interview": "30%"
+                        },
+                        "note": "제출서류 기반 개별면접 (수능최저 없음)"
+                      }
+                    ],
+                    "process": "1단계 서류 100%(4배수) → 2단계 1단계성적 70% + 면접 30% (수능최저 없음)",
+                    "ratio": {
+                      "document": "70%",
+                      "grade": "",
+                      "gradeType": "",
+                      "attendance": "",
+                      "essay": "",
+                      "practical": "",
+                      "interview": "30%"
+                    },
+                    "note": "비실기 학생부종합전형"
+                  },
+                  {
+                    "title": "학생부종합전형",
+                    "name": "명지인재서류전형",
+                    "short": "학종 서류",
+                    "quota": "3명",
+                    "apply": {
+                      "start": "2026-09-07",
+                      "end": "2026-09-11",
+                      "note": ""
+                    },
+                    "competition": {
+                      "year": "2026학년도",
+                      "rate": "26.67 : 1",
+                      "note": "최종 70%컷 3.28등급"
+                    },
+                    "stages": [
+                      {
+                        "label": "일괄합산",
+                        "method": "서류평가 100%",
+                        "examDate": "",
+                        "examEnd": "",
+                        "announce": "2026-12-09",
+                        "kind": "서류",
+                        "ratio": {
+                          "document": "100%",
+                          "grade": "",
+                          "gradeType": "",
+                          "attendance": "",
+                          "essay": "",
+                          "practical": "",
+                          "interview": ""
+                        },
+                        "note": "면접·실기 및 수능최저학력기준 없이 학교생활기록부 서류 100% 평가"
+                      }
+                    ],
+                    "process": "서류평가 100% 일괄합산 (면접·수능최저 없음)",
+                    "ratio": {
+                      "document": "100%",
+                      "grade": "",
+                      "gradeType": "",
+                      "attendance": "",
+                      "essay": "",
+                      "practical": "",
+                      "interview": ""
+                    },
+                    "note": "정원외 농어촌학생전형(2명)도 서류 100%로 별도 선발"
+                  }
+                ]
+              }
+            ]
+          },
+          "jeongsi": {
+            "reference": false,
+            "quota": "8명",
+            "apply": {
+              "start": "2027-01-04",
+              "end": "2027-01-07",
+              "note": "2027-01-04 10:00 ~ 2027-01-07 17:00 (다군)"
+            },
+            "note": "정시 다군 모집 (수시 미충원 이월인원 발생 시 최종 모집인원 증가 가능)",
+            "types": [
+              {
+                "title": "실기전형",
+                "name": "수능(실기전형)",
+                "short": "정시 다군",
+                "gun": "다군",
+                "quota": "8명",
+                "apply": {
+                  "start": "2027-01-04",
+                  "end": "2027-01-07",
+                  "note": ""
+                },
+                "competition": {
+                  "year": "2026학년도",
+                  "rate": "8.88 : 1",
+                  "note": "모집 8명 / 지원 71명"
+                },
+                "stages": [
+                  {
+                    "label": "일괄합산",
+                    "method": "수능 60% + 실기 40%",
+                    "examDate": "2027-01-25",
+                    "examEnd": "2027-01-31",
+                    "announce": "2027-02-05",
+                    "kind": "실기",
+                    "ratio": {
+                      "suneung": "60%",
+                      "document": "",
+                      "grade": "",
+                      "gradeType": "",
+                      "attendance": "",
+                      "essay": "",
+                      "practical": "40%",
+                      "interview": ""
+                    },
+                    "note": "실기고사: 기초디자인(4절지, 240분), 인문(서울)캠퍼스 실시. 2027-01-25~01-31 중 1일(상세일정 01-21 발표)."
+                  }
+                ],
+                "process": "수능 60% + 실기(기초디자인) 40% 일괄합산",
+                "ratio": {
+                  "suneung": "60%",
+                  "document": "",
+                  "grade": "",
+                  "gradeType": "",
+                  "attendance": "",
+                  "essay": "",
+                  "practical": "40%",
+                  "interview": ""
+                },
+                "note": "수능 반영: 국어 35% + 영어 35% + 수학·탐구(상위 1과목) 중 택1 30%, 한국사 등급별 가산점(1등급 3.0점~9등급 1.4점)",
+                "category": "실기",
+                "description": "정시 다군에서 수능 60%와 실기(기초디자인 4절, 240분) 40%를 일괄 합산하여 8명을 선발하며, 수능은 국어(35%)·영어(35%)와 수학 또는 탐구 1과목 중 높은 영역(30%)을 반영합니다."
+              }
+            ],
+            "announce": "2027-02-05"
+          },
+          "etc": []
+        }
+      }
+    ],
+    "sources": [
+      [
+        "명지대학교 입학처 (2027학년도 수시·정시 모집요강)",
+        "https://iphak.mju.ac.kr"
+      ],
+      [
+        "명지대학교 디지털콘텐츠디자인학과",
+        "https://dcd.mju.ac.kr"
+      ]
+    ]
+  }
+},
+
     {
       "name": "경기대학교 서울캠퍼스",
       "type": "4년제",
@@ -30492,7 +30829,7 @@
     },
     {
     "name": "동국대학교(WISE)",
-    "type": "일반대학",
+    "type": "4년제",
     "region": "경북",
     "address": "경상북도 경주시 동대로 123",
     "url": "https://wise.dongguk.ac.kr",
