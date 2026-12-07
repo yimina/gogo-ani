@@ -3163,6 +3163,313 @@
             },
             "etc": []
           }
+        },
+              {
+          "name": "만화게임영상전공",
+          "short": "만화게임영상",
+          "quota": "25명",
+          "category": [
+            "만화",
+            "애니메이션",
+            "게임"
+          ],
+          "admission": {
+            "admissionUrl": "https://admission.yewon.ac.kr",
+            "track": [
+              "실기"
+            ],
+            "process": "수시 일반전형(학생부 20% + 실기 80%), 정시 가군 일반전형(수능 20% + 실기 80%)",
+            "practical": "칸만화, 상황표현, 발상과표현 중 택1 (켄트지 4절, 4시간, 주제 당일 제시)",
+            "note": "경기드림캠퍼스(양주) 디지털콘텐츠학부 소속. 수시·정시 모두 수능최저학력기준 미적용.",
+            "susi": {
+              "reference": false,
+              "quota": "20명",
+              "note": "정원내 일반전형(실기위주) 20명 모집. 정원외(농어촌학생·특성화고교졸업자·기회균등제·서해5도·새터민·특수교육대상자) 별도 모집.",
+              "rounds": [
+                {
+                  "round": 1,
+                  "label": "수시",
+                  "reference": false,
+                  "quota": "20명",
+                  "apply": {
+                    "start": "2026-09-07",
+                    "end": "2026-09-11",
+                    "note": "2026-09-07 ~ 2026-09-11 18:00 인터넷(진학어플라이) 접수"
+                  },
+                  "announce": "2026-11-09",
+                  "note": "수능최저학력기준 미적용.",
+                  "types": [
+                    {
+                      "title": "실기위주전형",
+                      "name": "일반전형",
+                      "short": "일반(실기)",
+                      "quota": "20명",
+                      "apply": {
+                        "start": "2026-09-07",
+                        "end": "2026-09-11",
+                        "note": ""
+                      },
+                      "competition": {
+                        "year": "2027학년도",
+                        "rate": "11.20 : 1",
+                        "note": "모집 20명, 지원 224명 (2025학년도 경쟁률 11.81 : 1)"
+                      },
+                      "stages": [
+                        {
+                          "label": "실기고사",
+                          "method": "칸만화, 상황표현, 발상과표현 중 택1 (4절/4시간)",
+                          "examDate": "2026-10-18",
+                          "examEnd": "2026-10-18",
+                          "announce": "2026-11-09",
+                          "kind": "실기",
+                          "ratio": {
+                            "document": "",
+                            "grade": "20%",
+                            "gradeType": "교과",
+                            "attendance": "",
+                            "essay": "",
+                            "practical": "80%",
+                            "interview": ""
+                          },
+                          "note": "고사장: 경기드림캠퍼스(양주)"
+                        }
+                      ],
+                      "process": "학생부 20% + 실기 80% 일괄합산 (수능최저 없음)",
+                      "ratio": {
+                        "document": "",
+                        "grade": "20%",
+                        "gradeType": "교과",
+                        "attendance": "",
+                        "essay": "",
+                        "practical": "80%",
+                        "interview": ""
+                      },
+                      "note": "학생부 학년별 반영비율: 1학년 50% + 2학년 30% + 3학년 20%"
+                    }
+                  ]
+                }
+              ]
+            },
+            "jeongsi": {
+              "reference": false,
+              "quota": "5명",
+              "apply": {
+                "start": "2027-01-04",
+                "end": "2027-01-07",
+                "note": "2027-01-04 09:00 ~ 2027-01-07 23:59 인터넷(진학어플라이) 접수"
+              },
+              "announce": "2027-01-28",
+              "note": "예원예술대학교 정시 모집단위 중 유일하게 수능 성적을 20% 반영함 (수능최저 없음).",
+              "types": [
+                {
+                  "title": "실기전형",
+                  "name": "일반전형",
+                  "short": "가군 일반(실기)",
+                  "gun": "가군",
+                  "quota": "5명",
+                  "apply": {
+                    "start": "2027-01-04",
+                    "end": "2027-01-07",
+                    "note": ""
+                  },
+                  "competition": {
+                    "year": "2026학년도",
+                    "rate": "7.67 : 1",
+                    "note": "모집 6명, 지원 46명"
+                  },
+                  "stages": [
+                    {
+                      "label": "실기고사",
+                      "method": "칸만화, 상황표현, 발상과표현 중 택1 (4절/4시간)",
+                      "examDate": "2027-01-13",
+                      "examEnd": "2027-01-13",
+                      "announce": "2027-01-28",
+                      "kind": "실기",
+                      "ratio": {
+                        "suneung": "20%",
+                        "document": "",
+                        "grade": "",
+                        "gradeType": "",
+                        "attendance": "",
+                        "essay": "",
+                        "practical": "80%",
+                        "interview": ""
+                      },
+                      "note": "고사장: 경기드림캠퍼스(양주)"
+                    }
+                  ],
+                  "process": "수능 20% + 실기 80% 일괄합산 (수능최저 없음)",
+                  "ratio": {
+                    "suneung": "20%",
+                    "document": "",
+                    "grade": "",
+                    "gradeType": "",
+                    "attendance": "",
+                    "essay": "",
+                    "practical": "80%",
+                    "interview": ""
+                  },
+                  "note": "수능 반영영역: 국어 40% + 탐구(상위 2과목) 40% + 한국사 20%",
+                  "category": "실기",
+                  "description": "가군 일반전형으로 수능 20%(국어 40%, 탐구 상위 2개 40%, 한국사 20%)와 실기 80%(칸만화·상황표현·발상과표현 중 택1)를 합산해 선발합니다."
+                }
+              ]
+            },
+            "etc": []
+          }
+        },
+        {
+          "name": "게임애니메이션학과",
+          "short": "게임애니메이션",
+          "quota": "30명",
+          "category": [
+            "애니메이션",
+            "게임"
+          ],
+          "admission": {
+            "admissionUrl": "https://admission.yewon.ac.kr",
+            "track": [
+              "실기"
+            ],
+            "process": "수시 일반전형(실기 100%), 정시 다군 일반전형(실기 100%)",
+            "practical": "칸만화, 상황표현, 기초디자인, 발상과표현 중 택1 (켄트지 4절, 4시간, 주제 당일 제시)",
+            "note": "전북희망캠퍼스(임실) 소속이나 수시·정시 실기고사는 모두 경기드림캠퍼스(양주)에서 실시. 수시·정시 모두 학생부 및 수능 미반영(실기 100%).",
+            "susi": {
+              "reference": false,
+              "quota": "26명",
+              "note": "정원내 일반전형(실기위주) 26명 모집. 정원외 특별전형(농어촌·특성화고·기회균등제 등) 별도 모집.",
+              "rounds": [
+                {
+                  "round": 1,
+                  "label": "수시",
+                  "reference": false,
+                  "quota": "26명",
+                  "apply": {
+                    "start": "2026-09-07",
+                    "end": "2026-09-11",
+                    "note": "2026-09-07 ~ 2026-09-11 18:00 인터넷(진학어플라이) 접수"
+                  },
+                  "announce": "2026-11-09",
+                  "note": "학생부·수능 미반영, 수능최저학력기준 없음.",
+                  "types": [
+                    {
+                      "title": "실기위주전형",
+                      "name": "일반전형",
+                      "short": "일반(실기)",
+                      "quota": "26명",
+                      "apply": {
+                        "start": "2026-09-07",
+                        "end": "2026-09-11",
+                        "note": ""
+                      },
+                      "competition": {
+                        "year": "",
+                        "rate": "",
+                        "note": ""
+                      },
+                      "stages": [
+                        {
+                          "label": "실기고사",
+                          "method": "칸만화, 상황표현, 기초디자인, 발상과표현 중 택1 (4절/4시간)",
+                          "examDate": "2026-10-18",
+                          "examEnd": "2026-10-18",
+                          "announce": "2026-11-09",
+                          "kind": "실기",
+                          "ratio": {
+                            "document": "",
+                            "grade": "",
+                            "gradeType": "",
+                            "attendance": "",
+                            "essay": "",
+                            "practical": "100%",
+                            "interview": ""
+                          },
+                          "note": "고사장: 경기드림캠퍼스(양주)에서 실시"
+                        }
+                      ],
+                      "process": "실기 100% 일괄합산 (학생부·수능최저 없음)",
+                      "ratio": {
+                        "document": "",
+                        "grade": "",
+                        "gradeType": "",
+                        "attendance": "",
+                        "essay": "",
+                        "practical": "100%",
+                        "interview": ""
+                      },
+                      "note": "경기드림캠퍼스(양주) 고사장에서 실기고사 진행"
+                    }
+                  ]
+                }
+              ]
+            },
+            "jeongsi": {
+              "reference": false,
+              "quota": "4명",
+              "apply": {
+                "start": "2027-01-04",
+                "end": "2027-01-07",
+                "note": "2027-01-04 09:00 ~ 2027-01-07 23:59 인터넷(진학어플라이) 접수"
+              },
+              "announce": "2027-01-28",
+              "note": "수능 성적 미반영(실기 100%). 실기고사는 경기드림캠퍼스(양주)에서 실시.",
+              "types": [
+                {
+                  "title": "실기전형",
+                  "name": "일반전형",
+                  "short": "다군 일반(실기)",
+                  "gun": "다군",
+                  "quota": "4명",
+                  "apply": {
+                    "start": "2027-01-04",
+                    "end": "2027-01-07",
+                    "note": ""
+                  },
+                  "competition": {
+                    "year": "",
+                    "rate": "",
+                    "note": ""
+                  },
+                  "stages": [
+                    {
+                      "label": "실기고사",
+                      "method": "칸만화, 상황표현, 기초디자인, 발상과표현 중 택1 (4절/4시간)",
+                      "examDate": "2027-01-13",
+                      "examEnd": "2027-01-26",
+                      "announce": "2027-01-28",
+                      "kind": "실기",
+                      "ratio": {
+                        "suneung": "",
+                        "document": "",
+                        "grade": "",
+                        "gradeType": "",
+                        "attendance": "",
+                        "essay": "",
+                        "practical": "100%",
+                        "interview": ""
+                      },
+                      "note": "2027-01-13 / 01-19 / 01-26 중 학과별 지정일, 경기드림캠퍼스(양주)에서 실시"
+                    }
+                  ],
+                  "process": "실기 100% 일괄합산 (수능 미반영)",
+                  "ratio": {
+                    "suneung": "",
+                    "document": "",
+                    "grade": "",
+                    "gradeType": "",
+                    "attendance": "",
+                    "essay": "",
+                    "practical": "100%",
+                    "interview": ""
+                  },
+                  "note": "실기고사 장소는 경기드림캠퍼스(양주)",
+                  "category": "실기",
+                  "description": "다군 일반전형으로 수능 성적을 반영하지 않고 실기 100%(칸만화·상황표현·기초디자인·발상과표현 중 택1)로 선발합니다."
+                }
+              ]
+            },
+            "etc": []
+          }
         }
       ],
       "sources": [
