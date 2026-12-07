@@ -5681,6 +5681,476 @@
             },
             "etc": []
           }
+        },
+                {
+          "name": "디지털미디어디자인과",
+          "short": "디지털미디어디자인",
+          "quota": "80명",
+          "category": [
+            "애니메이션",
+            "게임"
+          ],
+          "admission": {
+            "admissionUrl": "https://ipsi.kaywon.ac.kr",
+            "track": [
+              "비실기"
+            ],
+            "process": "수시1차 학생부 100%, 수시2차 면접 100%, 정시 수능 100% (실기고사 미실시)",
+            "practical": "",
+            "note": "전문대학(3년제). 수시 6회 지원 제한 미적용 대학. 전 학과 이중지원 불가.",
+            "susi": {
+              "reference": false,
+              "quota": "78명",
+              "note": "정원내 수시1차 13명(학생부 100%), 수시2차 65명(면접 100%). 정원외 농어촌·기초생활수급자 등 별도 모집.",
+              "rounds": [
+                {
+                  "round": 1,
+                  "label": "수시 1차",
+                  "reference": false,
+                  "quota": "13명",
+                  "apply": {
+                    "start": "2026-09-07",
+                    "end": "2026-09-30",
+                    "note": "2026-09-07 ~ 2026-09-30 18:00 인터넷 접수"
+                  },
+                  "announce": "2026-10-30",
+                  "note": "학생부 100% 일괄합산 (면접·실기·수능최저 없음)",
+                  "types": [
+                    {
+                      "title": "학생부위주",
+                      "name": "일반전형(학생부위주)",
+                      "short": "일반(학생부)",
+                      "quota": "13명",
+                      "apply": {
+                        "start": "2026-09-07",
+                        "end": "2026-09-30",
+                        "note": ""
+                      },
+                      "competition": {
+                        "year": "2026학년도",
+                        "rate": "10.30 : 1",
+                        "note": "모집 10명 / 평균 2.2등급, 최저 3.5등급"
+                      },
+                      "stages": [],
+                      "process": "학생부 100% 일괄합산",
+                      "ratio": {
+                        "document": "",
+                        "grade": "100%",
+                        "gradeType": "교과",
+                        "attendance": "",
+                        "essay": "",
+                        "practical": "",
+                        "interview": ""
+                      },
+                      "note": "학생부 성적만 반영 (실기·면접 없음)"
+                    }
+                  ]
+                },
+                {
+                  "round": 2,
+                  "label": "수시 2차",
+                  "reference": false,
+                  "quota": "65명",
+                  "apply": {
+                    "start": "2026-11-11",
+                    "end": "2026-11-25",
+                    "note": "2026-11-11 ~ 2026-11-25 18:00 인터넷 접수"
+                  },
+                  "announce": "2026-12-18",
+                  "note": "면접고사 2026-12-04 ~ 2026-12-13 중 학과별 지정일 실시 (학생부 미반영)",
+                  "types": [
+                    {
+                      "title": "면접위주",
+                      "name": "일반전형(면접위주)",
+                      "short": "일반(면접)",
+                      "quota": "65명",
+                      "apply": {
+                        "start": "2026-11-11",
+                        "end": "2026-11-25",
+                        "note": ""
+                      },
+                      "competition": {
+                        "year": "2026학년도",
+                        "rate": "2.60 : 1",
+                        "note": "학생부 및 포트폴리오 미반영, 면접 100% 선발"
+                      },
+                      "stages": [],
+                      "process": "면접 100% 일괄합산 (학생부·실기 미반영)",
+                      "ratio": {
+                        "document": "",
+                        "grade": "",
+                        "gradeType": "",
+                        "attendance": "",
+                        "essay": "",
+                        "practical": "",
+                        "interview": "100%"
+                      },
+                      "note": "2027학년도 시행계획 기준 면접위주 일반전형으로 선발"
+                    }
+                  ]
+                }
+              ]
+            },
+            "jeongsi": {
+              "reference": false,
+              "quota": "2명",
+              "apply": {
+                "start": "2027-01-04",
+                "end": "2027-01-20",
+                "note": "2027-01-04 ~ 2027-01-20 인터넷 접수 (전문대학 모집군 미적용)"
+              },
+              "announce": "2027-02-05",
+              "note": "등록기간: 2027-02-10 ~ 2027-02-12",
+              "types": [
+                {
+                  "title": "수능위주",
+                  "name": "일반전형(수능위주)",
+                  "short": "정시 일반",
+                  "gun": "",
+                  "quota": "2명",
+                  "apply": {
+                    "start": "2027-01-04",
+                    "end": "2027-01-20",
+                    "note": ""
+                  },
+                  "competition": {
+                    "year": "2025학년도",
+                    "rate": "12.27 : 1",
+                    "note": "모집 15명 / 백분위 평균 83.75, 최저 80.98"
+                  },
+                  "stages": [],
+                  "process": "수능 100% 일괄합산 (국·수·영·탐 중 우수 3개 영역 반영)",
+                  "ratio": {
+                    "suneung": "100%",
+                    "document": "",
+                    "grade": "",
+                    "gradeType": "",
+                    "attendance": "",
+                    "essay": "",
+                    "practical": "",
+                    "interview": ""
+                  },
+                  "note": "수시 미충원 이월 인원 발생 시 정시 모집인원 증가 가능",
+                  "category": "수능",
+                  "description": "정시 일반전형(수능위주)으로 실기·면접 없이 수능 100%로 선발합니다."
+                }
+              ]
+            },
+            "etc": []
+          }
+        },
+        {
+          "name": "영상디자인과",
+          "short": "영상디자인",
+          "quota": "57명",
+          "category": [
+            "애니메이션"
+          ],
+          "admission": {
+            "admissionUrl": "https://ipsi.kaywon.ac.kr",
+            "track": [
+              "비실기"
+            ],
+            "process": "수시1차 학생부 100%, 수시2차 면접 100%, 정시 수능 100% (실기고사 미실시)",
+            "practical": "",
+            "note": "전문대학(3년제). 수시 6회 지원 제한 미적용 대학. 전 학과 이중지원 불가.",
+            "susi": {
+              "reference": false,
+              "quota": "54명",
+              "note": "정원내 수시1차 2명(학생부 100%), 수시2차 52명(면접 100%). 정원외 농어촌·기초생활수급자 등 별도 모집.",
+              "rounds": [
+                {
+                  "round": 1,
+                  "label": "수시 1차",
+                  "reference": false,
+                  "quota": "2명",
+                  "apply": {
+                    "start": "2026-09-07",
+                    "end": "2026-09-30",
+                    "note": "2026-09-07 ~ 2026-09-30 18:00 인터넷 접수"
+                  },
+                  "announce": "2026-10-30",
+                  "note": "학생부 100% 일괄합산 (면접·실기·수능최저 없음)",
+                  "types": [
+                    {
+                      "title": "학생부위주",
+                      "name": "일반전형(학생부위주)",
+                      "short": "일반(학생부)",
+                      "quota": "2명",
+                      "apply": {
+                        "start": "2026-09-07",
+                        "end": "2026-09-30",
+                        "note": ""
+                      },
+                      "competition": {
+                        "year": "2026학년도",
+                        "rate": "30.50 : 1",
+                        "note": "모집 2명 / 평균 2.1등급, 최저 2.8등급"
+                      },
+                      "stages": [],
+                      "process": "학생부 100% 일괄합산",
+                      "ratio": {
+                        "document": "",
+                        "grade": "100%",
+                        "gradeType": "교과",
+                        "attendance": "",
+                        "essay": "",
+                        "practical": "",
+                        "interview": ""
+                      },
+                      "note": "학생부 성적만 반영 (실기·면접 없음)"
+                    }
+                  ]
+                },
+                {
+                  "round": 2,
+                  "label": "수시 2차",
+                  "reference": false,
+                  "quota": "52명",
+                  "apply": {
+                    "start": "2026-11-11",
+                    "end": "2026-11-25",
+                    "note": "2026-11-11 ~ 2026-11-25 18:00 인터넷 접수"
+                  },
+                  "announce": "2026-12-18",
+                  "note": "면접고사 2026-12-04 ~ 2026-12-13 중 학과별 지정일 실시 (학생부 미반영)",
+                  "types": [
+                    {
+                      "title": "면접위주",
+                      "name": "일반전형(면접위주)",
+                      "short": "일반(면접)",
+                      "quota": "52명",
+                      "apply": {
+                        "start": "2026-11-11",
+                        "end": "2026-11-25",
+                        "note": ""
+                      },
+                      "competition": {
+                        "year": "2026학년도",
+                        "rate": "3.60 : 1",
+                        "note": "모집 52명 / 면접 100% 선발"
+                      },
+                      "stages": [],
+                      "process": "면접 100% 일괄합산 (학생부·실기 미반영)",
+                      "ratio": {
+                        "document": "",
+                        "grade": "",
+                        "gradeType": "",
+                        "attendance": "",
+                        "essay": "",
+                        "practical": "",
+                        "interview": "100%"
+                      },
+                      "note": "2027학년도 시행계획 기준 면접위주 일반전형으로 선발"
+                    }
+                  ]
+                }
+              ]
+            },
+            "jeongsi": {
+              "reference": false,
+              "quota": "3명",
+              "apply": {
+                "start": "2027-01-04",
+                "end": "2027-01-20",
+                "note": "2027-01-04 ~ 2027-01-20 인터넷 접수 (전문대학 모집군 미적용)"
+              },
+              "announce": "2027-02-05",
+              "note": "등록기간: 2027-02-10 ~ 2027-02-12",
+              "types": [
+                {
+                  "title": "수능위주",
+                  "name": "일반전형(수능위주)",
+                  "short": "정시 일반",
+                  "gun": "",
+                  "quota": "3명",
+                  "apply": {
+                    "start": "2027-01-04",
+                    "end": "2027-01-20",
+                    "note": ""
+                  },
+                  "competition": {
+                    "year": "",
+                    "rate": "",
+                    "note": ""
+                  },
+                  "stages": [],
+                  "process": "수능 100% 일괄합산 (국·수·영·탐 중 우수 3개 영역 반영)",
+                  "ratio": {
+                    "suneung": "100%",
+                    "document": "",
+                    "grade": "",
+                    "gradeType": "",
+                    "attendance": "",
+                    "essay": "",
+                    "practical": "",
+                    "interview": ""
+                  },
+                  "note": "수시 미충원 이월 인원 발생 시 정시 모집인원 증가 가능",
+                  "category": "수능",
+                  "description": "정시 일반전형(수능위주)으로 실기·면접 없이 수능 100%로 선발합니다."
+                }
+              ]
+            },
+            "etc": []
+          }
+        },
+        {
+          "name": "미래디자인학부",
+          "short": "미래디자인",
+          "quota": "55명",
+          "category": [
+            "애니메이션",
+            "게임"
+          ],
+          "admission": {
+            "admissionUrl": "https://ipsi.kaywon.ac.kr",
+            "track": [
+              "비실기"
+            ],
+            "process": "수시1차 학생부 100%, 수시2차 면접 100%, 정시 수능 100% (실기고사 미실시)",
+            "practical": "",
+            "note": "전문대학(3년제). 수시 6회 지원 제한 미적용 대학. 전 학과 이중지원 불가.",
+            "susi": {
+              "reference": false,
+              "quota": "53명",
+              "note": "정원내 수시1차 15명(학생부 100%), 수시2차 38명(면접 100%). 정원외 농어촌·기초생활수급자 등 별도 모집.",
+              "rounds": [
+                {
+                  "round": 1,
+                  "label": "수시 1차",
+                  "reference": false,
+                  "quota": "15명",
+                  "apply": {
+                    "start": "2026-09-07",
+                    "end": "2026-09-30",
+                    "note": "2026-09-07 ~ 2026-09-30 18:00 인터넷 접수"
+                  },
+                  "announce": "2026-10-30",
+                  "note": "학생부 100% 일괄합산 (면접·실기·수능최저 없음)",
+                  "types": [
+                    {
+                      "title": "학생부위주",
+                      "name": "일반전형(학생부위주)",
+                      "short": "일반(학생부)",
+                      "quota": "15명",
+                      "apply": {
+                        "start": "2026-09-07",
+                        "end": "2026-09-30",
+                        "note": ""
+                      },
+                      "competition": {
+                        "year": "2026학년도",
+                        "rate": "6.67 : 1",
+                        "note": "모집 15명 / 평균 4.1등급, 최저 5.1등급"
+                      },
+                      "stages": [],
+                      "process": "학생부 100% 일괄합산",
+                      "ratio": {
+                        "document": "",
+                        "grade": "100%",
+                        "gradeType": "교과",
+                        "attendance": "",
+                        "essay": "",
+                        "practical": "",
+                        "interview": ""
+                      },
+                      "note": "학생부 성적만 반영 (실기·면접 없음)"
+                    }
+                  ]
+                },
+                {
+                  "round": 2,
+                  "label": "수시 2차",
+                  "reference": false,
+                  "quota": "38명",
+                  "apply": {
+                    "start": "2026-11-11",
+                    "end": "2026-11-25",
+                    "note": "2026-11-11 ~ 2026-11-25 18:00 인터넷 접수"
+                  },
+                  "announce": "2026-12-18",
+                  "note": "면접고사 2026-12-04 ~ 2026-12-13 중 학과별 지정일 실시 (학생부 미반영)",
+                  "types": [
+                    {
+                      "title": "면접위주",
+                      "name": "일반전형(면접위주)",
+                      "short": "일반(면접)",
+                      "quota": "38명",
+                      "apply": {
+                        "start": "2026-11-11",
+                        "end": "2026-11-25",
+                        "note": ""
+                      },
+                      "competition": {
+                        "year": "2025학년도",
+                        "rate": "1.87 : 1",
+                        "note": "학생부 및 포트폴리오 미반영, 면접 100% 선발"
+                      },
+                      "stages": [],
+                      "process": "면접 100% 일괄합산 (학생부·실기 미반영)",
+                      "ratio": {
+                        "document": "",
+                        "grade": "",
+                        "gradeType": "",
+                        "attendance": "",
+                        "essay": "",
+                        "practical": "",
+                        "interview": "100%"
+                      },
+                      "note": "2027학년도 시행계획 기준 면접위주 일반전형으로 선발"
+                    }
+                  ]
+                }
+              ]
+            },
+            "jeongsi": {
+              "reference": false,
+              "quota": "2명",
+              "apply": {
+                "start": "2027-01-04",
+                "end": "2027-01-20",
+                "note": "2027-01-04 ~ 2027-01-20 인터넷 접수 (전문대학 모집군 미적용)"
+              },
+              "announce": "2027-02-05",
+              "note": "등록기간: 2027-02-10 ~ 2027-02-12",
+              "types": [
+                {
+                  "title": "수능위주",
+                  "name": "일반전형(수능위주)",
+                  "short": "정시 일반",
+                  "gun": "",
+                  "quota": "2명",
+                  "apply": {
+                    "start": "2027-01-04",
+                    "end": "2027-01-20",
+                    "note": ""
+                  },
+                  "competition": {
+                    "year": "2025학년도",
+                    "rate": "7.88 : 1",
+                    "note": "모집 5명 / 백분위 평균 80.06, 최저 76.65"
+                  },
+                  "stages": [],
+                  "process": "수능 100% 일괄합산 (국·수·영·탐 중 우수 3개 영역 반영)",
+                  "ratio": {
+                    "suneung": "100%",
+                    "document": "",
+                    "grade": "",
+                    "gradeType": "",
+                    "attendance": "",
+                    "essay": "",
+                    "practical": "",
+                    "interview": ""
+                  },
+                  "note": "수시 미충원 이월 인원 발생 시 정시 모집인원 증가 가능",
+                  "category": "수능",
+                  "description": "정시 일반전형(수능위주)으로 실기·면접 없이 수능 100%로 선발합니다."
+                }
+              ]
+            },
+            "etc": []
+          }
         }
       ],
       "sources": [
