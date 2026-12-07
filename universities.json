@@ -21597,6 +21597,213 @@
             },
             "etc": []
           }
+        },
+          {
+          "name": "디지털미디어디자인학과",
+          "short": "디지털미디어디자인",
+          "quota": "25명",
+          "category": [
+            "애니메이션",
+            "게임"
+          ],
+          "admission": {
+            "admissionUrl": "https://enter.anyang.ac.kr",
+            "track": [
+              "비실기"
+            ],
+            "process": "수시 학생부교과(아리학생부교과·아리학생부면접)·학생부종합(아리학생부종합), 정시 나군 수능 100%",
+            "practical": "",
+            "note": "안양캠퍼스 예술대학 소속(영상트랙, UI/UX 트랙, 디지털퍼블리싱 트랙 운영). 실기고사 없이 비실기로 선발하며 수시·정시 전 전형 수능최저학력기준 미적용.",
+            "susi": {
+              "reference": false,
+              "quota": "22명",
+              "note": "정원내 22명 모집(아리학생부교과 10명, 아리학생부면접 8명, 아리학생부종합 4명). 정원외 농어촌학생·특성화고교졸업자·기회균형·특성화고재직자 별도 모집.",
+              "rounds": [
+                {
+                  "round": 1,
+                  "label": "수시",
+                  "reference": false,
+                  "quota": "22명",
+                  "apply": {
+                    "start": "2026-09-07",
+                    "end": "2026-09-11",
+                    "note": "2026-09-07 ~ 2026-09-11 인터넷 접수"
+                  },
+                  "announce": "2026-11-13",
+                  "note": "최종 합격자 발표: 2026-11-13 14:00 (문서등록 2026-12-21 ~ 2026-12-23 18:00)",
+                  "types": [
+                    {
+                      "title": "학생부교과전형",
+                      "name": "아리학생부교과전형",
+                      "short": "교과",
+                      "quota": "10명",
+                      "apply": {
+                        "start": "",
+                        "end": "",
+                        "note": ""
+                      },
+                      "competition": {
+                        "year": "2026학년도",
+                        "rate": "4.60 : 1",
+                        "note": "모집 10명 / 70%컷 5.00등급, 50%컷 4.09등급 (충원 15번)"
+                      },
+                      "stages": [],
+                      "process": "학생부 교과 100% 일괄합산 (수능최저 없음)",
+                      "ratio": {
+                        "document": "",
+                        "grade": "100%",
+                        "gradeType": "교과",
+                        "attendance": "",
+                        "essay": "",
+                        "practical": "",
+                        "interview": ""
+                      },
+                      "note": "수능최저학력기준 미적용"
+                    },
+                    {
+                      "title": "학생부교과전형",
+                      "name": "아리학생부면접전형",
+                      "short": "면접",
+                      "quota": "8명",
+                      "apply": {
+                        "start": "",
+                        "end": "",
+                        "note": ""
+                      },
+                      "competition": {
+                        "year": "2026학년도",
+                        "rate": "11.40 : 1",
+                        "note": "모집 5명 / 70%컷 2.45등급 (2027학년도 수시 경쟁률 8.63 : 1)"
+                      },
+                      "stages": [
+                        {
+                          "label": "1단계",
+                          "method": "학생부 교과 100% (6배수 선발)",
+                          "examDate": "",
+                          "examEnd": "",
+                          "announce": "2026-10-02",
+                          "kind": "서류",
+                          "ratio": {
+                            "document": "",
+                            "grade": "100%",
+                            "gradeType": "교과",
+                            "attendance": "",
+                            "essay": "",
+                            "practical": "",
+                            "interview": ""
+                          },
+                          "note": ""
+                        },
+                        {
+                          "label": "2단계",
+                          "method": "1단계 성적 60% + 면접 40%",
+                          "examDate": "2026-10-10",
+                          "examEnd": "2026-10-11",
+                          "announce": "2026-11-13",
+                          "kind": "면접",
+                          "ratio": {
+                            "document": "",
+                            "grade": "60%",
+                            "gradeType": "교과",
+                            "attendance": "",
+                            "essay": "",
+                            "practical": "",
+                            "interview": "40%"
+                          },
+                          "note": "면접고사 2026-10-10 ~ 2026-10-11 중 실시 (수능최저 없음)"
+                        }
+                      ],
+                      "process": "1단계 학생부 교과 100%(6배수), 2단계 1단계 성적 60% + 면접 40%",
+                      "ratio": {
+                        "document": "",
+                        "grade": "60%",
+                        "gradeType": "교과",
+                        "attendance": "",
+                        "essay": "",
+                        "practical": "",
+                        "interview": "40%"
+                      },
+                      "note": "수능최저학력기준 미적용"
+                    },
+                    {
+                      "title": "학생부종합전형",
+                      "name": "아리학생부종합전형",
+                      "short": "종합",
+                      "quota": "4명",
+                      "apply": {
+                        "start": "",
+                        "end": "",
+                        "note": ""
+                      },
+                      "competition": {
+                        "year": "2026학년도",
+                        "rate": "29.33 : 1",
+                        "note": "2026학년도 아리학생부종합Ⅱ 기준(모집 6명, 지원 176명)"
+                      },
+                      "stages": [],
+                      "process": "서류(학생부) 100% 일괄합산 (면접·수능최저 없음)",
+                      "ratio": {
+                        "document": "100%",
+                        "grade": "",
+                        "gradeType": "종합",
+                        "attendance": "",
+                        "essay": "",
+                        "practical": "",
+                        "interview": ""
+                      },
+                      "note": "학교생활기록부 종합평가, 수능최저학력기준 미적용"
+                    }
+                  ]
+                }
+              ]
+            },
+            "jeongsi": {
+              "reference": false,
+              "quota": "3명",
+              "apply": {
+                "start": "2027-01-04",
+                "end": "2027-01-07",
+                "note": "2027-01-04 ~ 2027-01-07 18:00 인터넷 접수"
+              },
+              "announce": "2027-02-05",
+              "note": "수시모집 미충원 인원 발생 시 나군 일반학생전형으로 이월 선발 (등록 2027-02-10 ~ 2027-02-12 16:00)",
+              "types": [
+                {
+                  "title": "수능전형",
+                  "name": "일반학생전형",
+                  "short": "나군 일반",
+                  "gun": "나군",
+                  "quota": "3명",
+                  "apply": {
+                    "start": "2027-01-04",
+                    "end": "2027-01-07",
+                    "note": ""
+                  },
+                  "competition": {
+                    "year": "2026학년도",
+                    "rate": "8.75 : 1",
+                    "note": "모집 4명 / 백분위 평균 82.20, 최저 81.24, 충원 4명(100%)"
+                  },
+                  "stages": [],
+                  "process": "수능 100% 일괄합산",
+                  "ratio": {
+                    "suneung": "100%",
+                    "document": "",
+                    "grade": "",
+                    "gradeType": "",
+                    "attendance": "",
+                    "essay": "",
+                    "practical": "",
+                    "interview": ""
+                  },
+                  "note": "수시 이월 인원 반영 시 최종 모집인원 변동 가능",
+                  "category": "수능",
+                  "description": "나군 일반학생전형으로 실기고사 없이 수능 성적 100%로 선발합니다."
+                }
+              ]
+            },
+            "etc": []
+          }
         }
       ],
       "sources": [
