@@ -21856,7 +21856,396 @@
             },
             "etc": []
           }
+        },
+        {
+        "name": "디자인학부 커뮤니케이션디자인",
+        "short": "커뮤니케이션디자인",
+        "quota": "30명",
+        "category": [],
+        "admission": {
+          "admissionUrl": "https://www.pcu.ac.kr/enter",
+          "track": [
+            "비실기",
+            "실기"
+          ],
+          "process": "수시는 실기/실적위주(예술인재전형, 실기 90% + 학생부교과 10%) 25명, 학생부교과(교과전형, 학생부교과 100%) 5명으로 총 30명 선발하며, 정시는 수시 미충원 이월인원 발생 시 모집(수능최저학력기준 미적용)",
+          "practical": "수시 예술인재전형 실기고사 택1: 기초디자인(4절, 4시간) 또는 발상과 표현(4절, 4시간) — 공개된 과제별 문제은행 5개 문항 중 고사 당일 추첨 출제",
+          "note": "대전 서구 캠퍼스 소속. 수시 전 전형 수능최저학력기준 미적용. 1학년 2학기부터 전과 100% 허용(일부 학과 제외) 및 2학년 1학기부터 복수전공 가능.",
+          "susi": {
+            "reference": false,
+            "quota": "30명",
+            "note": "정원내 30명(예술인재전형 25명 + 교과전형 5명) 선발. 전 전형 수능최저학력기준 미적용.",
+            "rounds": [
+              {
+                "round": 1,
+                "label": "수시",
+                "reference": false,
+                "quota": "30명",
+                "apply": {
+                  "start": "2026-09-07",
+                  "end": "2026-09-11",
+                  "note": "2026-09-07 09:00 ~ 2026-09-11 21:00"
+                },
+                "announce": "2026-11-16",
+                "note": "수시모집 최초합격자 발표 2026-11-16",
+                "types": [
+                  {
+                    "title": "실기/실적위주",
+                    "name": "예술인재전형",
+                    "short": "예술인재",
+                    "quota": "25명",
+                    "apply": {
+                      "start": "2026-09-07",
+                      "end": "2026-09-11",
+                      "note": "원서접수 시 기초디자인(4절) 또는 발상과 표현(4절) 중 1과목 선택"
+                    },
+                    "competition": {
+                      "year": "2026학년도",
+                      "rate": "5.40 : 1",
+                      "note": "모집 25명 / 지원 135명 (최종등록자 70%컷 5.20등급, 평균 4.58등급)"
+                    },
+                    "stages": [
+                      {
+                        "label": "일괄합산",
+                        "method": "실기 90% + 학생부교과 10%",
+                        "examDate": "2026-11-01",
+                        "examEnd": "",
+                        "announce": "2026-11-16",
+                        "kind": "실기",
+                        "ratio": {
+                          "document": "",
+                          "grade": "10%",
+                          "gradeType": "교과",
+                          "attendance": "",
+                          "essay": "",
+                          "practical": "90%",
+                          "interview": ""
+                        },
+                        "note": "실기고사 2026-11-01(일) 시행. 기초디자인(4절/4시간) 또는 발상과 표현(4절/4시간) 택1 (문제은행 5개 문항 중 당일 추첨)."
+                      }
+                    ],
+                    "process": "실기 90% + 학생부교과 10% 일괄합산 (수능최저 없음)",
+                    "ratio": {
+                      "document": "",
+                      "grade": "10%",
+                      "gradeType": "교과",
+                      "attendance": "",
+                      "essay": "",
+                      "practical": "90%",
+                      "interview": ""
+                    },
+                    "note": "문제은행식 출제(사전 공개된 5문제 중 고사 당일 추첨)"
+                  },
+                  {
+                    "title": "학생부교과전형",
+                    "name": "교과전형",
+                    "short": "교과 일반",
+                    "quota": "5명",
+                    "apply": {
+                      "start": "2026-09-07",
+                      "end": "2026-09-11",
+                      "note": ""
+                    },
+                    "competition": {
+                      "year": "2026학년도",
+                      "rate": "8.60 : 1",
+                      "note": "모집 5명 / 지원 43명 (충원 16번까지 합격)"
+                    },
+                    "stages": [
+                      {
+                        "label": "일괄합산",
+                        "method": "학생부교과 100%",
+                        "examDate": "",
+                        "examEnd": "",
+                        "announce": "2026-11-16",
+                        "kind": "서류",
+                        "ratio": {
+                          "document": "",
+                          "grade": "100%",
+                          "gradeType": "교과",
+                          "attendance": "",
+                          "essay": "",
+                          "practical": "",
+                          "interview": ""
+                        },
+                        "note": "면접·실기 및 수능최저학력기준 없이 학생부교과 100% 반영"
+                      }
+                    ],
+                    "process": "학생부교과 100% 일괄합산 (비실기, 수능최저 없음)",
+                    "ratio": {
+                      "document": "",
+                      "grade": "100%",
+                      "gradeType": "교과",
+                      "attendance": "",
+                      "essay": "",
+                      "practical": "",
+                      "interview": ""
+                    },
+                    "note": "비실기 교과전형"
+                  }
+                ]
+              }
+            ]
+          },
+          "jeongsi": {
+            "reference": false,
+            "quota": "",
+            "apply": {
+              "start": "2027-01-04",
+              "end": "2027-01-07",
+              "note": "수시모집 미충원 이월인원 발생 시 정시모집에서 이월선발"
+            },
+            "note": "정시 모집인원은 수시모집 문서등록 마감 후 미충원 이월인원 발생 시 확정 공고(2027-01-04 이전 입학안내 홈페이지 공지)",
+            "types": [],
+            "announce": ""
+          },
+          "etc": []
         }
+      },
+     {
+        "name": "자율전공학부",
+        "short": "자율전공",
+        "quota": "30명",
+        "category": [],
+        "admission": {
+          "admissionUrl": "https://www.pcu.ac.kr/enter",
+          "track": [
+            "비실기"
+          ],
+          "process": "수시는 학생부교과(교과전형, 일반고교과전형, 지역인재전형 등 학생부교과 100%)로 정원내 30명 선발하며, 정시는 수시 미충원 이월인원 발생 시 다군 수능위주(일반전형, 수능 100%)로 선발(수능최저학력기준 미적용)",
+          "practical": "실기 및 면접고사 없음 (전 전형 비실기 선발)",
+          "note": "아펜젤러 공유대학 소속. 입학 후 지도교수와 1:1 진로상담을 통해 희망 전공(아트앤웹툰학부, 디자인학부 등 포함) 자율 선택 가능(단, 유아교육과·간호학과·건축학과 제외). 복수전공(듀얼디그리) 및 전과 100% 가능.",
+          "susi": {
+            "reference": false,
+            "quota": "30명",
+            "note": "정원내 30명 선발. 전 전형 면접·실기 및 수능최저학력기준 미적용(국어·영어·수학 상위 5과목 50% + 한국사·사회·과학·제2외국어/한문 상위 5과목 50% 반영).",
+            "rounds": [
+              {
+                "round": 1,
+                "label": "수시",
+                "reference": false,
+                "quota": "30명",
+                "apply": {
+                  "start": "2026-09-07",
+                  "end": "2026-09-11",
+                  "note": "2026-09-07 09:00 ~ 2026-09-11 21:00"
+                },
+                "announce": "2026-11-16",
+                "note": "수시모집 최초합격자 발표 2026-11-16 15:00",
+                "types": [
+                  {
+                    "title": "학생부교과전형",
+                    "name": "교과전형",
+                    "short": "교과 일반",
+                    "quota": "",
+                    "apply": {
+                      "start": "2026-09-07",
+                      "end": "2026-09-11",
+                      "note": ""
+                    },
+                    "competition": {
+                      "year": "2026학년도",
+                      "rate": "13.43 : 1",
+                      "note": "모집 53명 / 지원 712명 (최종등록자 평균 2.70등급, 최고 2.00등급, 최저 4.17등급)"
+                    },
+                    "stages": [
+                      {
+                        "label": "일괄합산",
+                        "method": "학생부교과 100%",
+                        "examDate": "",
+                        "examEnd": "",
+                        "announce": "2026-11-16",
+                        "kind": "서류",
+                        "ratio": {
+                          "document": "",
+                          "grade": "100%",
+                          "gradeType": "교과",
+                          "attendance": "",
+                          "essay": "",
+                          "practical": "",
+                          "interview": ""
+                        },
+                        "note": "면접·실기 및 수능최저학력기준 없이 학생부교과 100% 반영"
+                      }
+                    ],
+                    "process": "학생부교과 100% 일괄합산 (비실기, 수능최저 없음)",
+                    "ratio": {
+                      "document": "",
+                      "grade": "100%",
+                      "gradeType": "교과",
+                      "attendance": "",
+                      "essay": "",
+                      "practical": "",
+                      "interview": ""
+                    },
+                    "note": "국내 고교 졸업(예정)자 및 검정고시 출신자 등 지원 가능"
+                  },
+                  {
+                    "title": "학생부교과전형",
+                    "name": "일반고교과전형",
+                    "short": "일반고교과",
+                    "quota": "15명",
+                    "apply": {
+                      "start": "2026-09-07",
+                      "end": "2026-09-11",
+                      "note": "일반고·자율고·종합고(일반과정) 졸업(예정)자 대상"
+                    },
+                    "competition": {
+                      "year": "2027학년도",
+                      "rate": "4.53 : 1",
+                      "note": "모집 15명 / 지원 68명"
+                    },
+                    "stages": [
+                      {
+                        "label": "일괄합산",
+                        "method": "학생부교과 100%",
+                        "examDate": "",
+                        "examEnd": "",
+                        "announce": "2026-11-16",
+                        "kind": "서류",
+                        "ratio": {
+                          "document": "",
+                          "grade": "100%",
+                          "gradeType": "교과",
+                          "attendance": "",
+                          "essay": "",
+                          "practical": "",
+                          "interview": ""
+                        },
+                        "note": "면접·실기 및 수능최저학력기준 없음"
+                      }
+                    ],
+                    "process": "학생부교과 100% 일괄합산 (비실기, 수능최저 없음)",
+                    "ratio": {
+                      "document": "",
+                      "grade": "100%",
+                      "gradeType": "교과",
+                      "attendance": "",
+                      "essay": "",
+                      "practical": "",
+                      "interview": ""
+                    },
+                    "note": "일반고등학교 계열 대상 비실기 전형"
+                  },
+                  {
+                    "title": "학생부교과전형",
+                    "name": "지역인재전형",
+                    "short": "교과 지역인재",
+                    "quota": "",
+                    "apply": {
+                      "start": "2026-09-07",
+                      "end": "2026-09-11",
+                      "note": "충청권(대전·세종·충남·충북) 소재 고교 입학~졸업 전 과정 이수자"
+                    },
+                    "competition": {
+                      "year": "",
+                      "rate": "",
+                      "note": ""
+                    },
+                    "stages": [
+                      {
+                        "label": "일괄합산",
+                        "method": "학생부교과 100%",
+                        "examDate": "",
+                        "examEnd": "",
+                        "announce": "2026-11-16",
+                        "kind": "서류",
+                        "ratio": {
+                          "document": "",
+                          "grade": "100%",
+                          "gradeType": "교과",
+                          "attendance": "",
+                          "essay": "",
+                          "practical": "",
+                          "interview": ""
+                        },
+                        "note": "면접·실기 및 수능최저학력기준 없음"
+                      }
+                    ],
+                    "process": "학생부교과 100% 일괄합산 (충청권 지역인재, 비실기)",
+                    "ratio": {
+                      "document": "",
+                      "grade": "100%",
+                      "gradeType": "교과",
+                      "attendance": "",
+                      "essay": "",
+                      "practical": "",
+                      "interview": ""
+                    },
+                    "note": "충청권 고교 출신자 대상"
+                  }
+                ]
+              }
+            ]
+          },
+          "jeongsi": {
+            "reference": false,
+            "quota": "",
+            "apply": {
+              "start": "2027-01-04",
+              "end": "2027-01-07",
+              "note": "수시모집 미충원 이월인원 발생 시 정시 다군에서 이월선발"
+            },
+            "note": "정시 모집인원은 수시모집 문서등록 마감 후 미충원 이월인원 발생 시 확정 공고(2027-01-04 이전 입학안내 홈페이지 공지)",
+            "types": [
+              {
+                "title": "수능전형",
+                "name": "수능(일반전형)",
+                "short": "정시 다군",
+                "gun": "다군",
+                "quota": "",
+                "apply": {
+                  "start": "2027-01-04",
+                  "end": "2027-01-07",
+                  "note": "수시 이월인원 발생 시 모집"
+                },
+                "competition": {
+                  "year": "2026학년도",
+                  "rate": "13.50 : 1",
+                  "note": "이월 모집 4명 / 지원 54명 (최종등록자 평균 3.38등급)"
+                },
+                "stages": [
+                  {
+                    "label": "일괄합산",
+                    "method": "수능 100%",
+                    "examDate": "",
+                    "examEnd": "",
+                    "announce": "2027-02-02",
+                    "kind": "수능",
+                    "ratio": {
+                      "suneung": "100%",
+                      "document": "",
+                      "grade": "",
+                      "gradeType": "",
+                      "attendance": "",
+                      "essay": "",
+                      "practical": "",
+                      "interview": ""
+                    },
+                    "note": "실기·면접고사 없음 (국어·수학·영어·탐구 중 상위 2개 영역 백분위 합 × 5 반영)"
+                  }
+                ],
+                "process": "수능 100% 일괄합산 (비실기)",
+                "ratio": {
+                  "suneung": "100%",
+                  "document": "",
+                  "grade": "",
+                  "gradeType": "",
+                  "attendance": "",
+                  "essay": "",
+                  "practical": "",
+                  "interview": ""
+                },
+                "note": "수시 미충원 이월인원 발생 시 정시 다군 선발",
+                "category": "수능",
+                "description": "수시 미충원 이월인원 발생 시 정시 다군에서 실기나 면접 없이 수능 성적 100%(국어·수학·영어·탐구 중 우수 2개 영역 백분위 합산)로 선발합니다."
+              }
+            ],
+            "announce": "2027-02-02"
+          },
+          "etc": []
+        }
+      }
       ],
       "sources": [
         [
