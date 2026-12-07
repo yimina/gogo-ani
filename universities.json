@@ -33971,7 +33971,286 @@
           "https://admission.yonsei.ac.kr/seoul/upload/guide/20260901184445WSGU8N.PDF"
         ]
       ]
+    },
+  {
+  "name": "이화여자대학교",
+  "type": "4년제",
+  "region": "서울",
+  "address": "서울특별시 서대문구 이화여대길 52",
+  "url": "https://www.ewha.ac.kr/",
+  "short": "이화여대",
+  "departments": [
+    {
+      "name": "디자인학부",
+      "short": "디자인",
+      "quota": "80명",
+      "category": [],
+      "admission": {
+        "admissionUrl": "https://admission.ewha.ac.kr/",
+        "track": [
+          "실기",
+          "비실기"
+        ],
+        "process": "수시: 예체능서류전형(1단계 서류 100% 4배수 → 2단계 서류 80% + 면접 20%, 수능 최저 적용) / 정시 가군: 수능(예체능실기전형)(1단계 수능 100% 4배수 → 2단계 수능 60% + 실기 40%), 실기/실적(예체능실기전형)(1단계 수능 100% 8배수 → 2단계 수능 40% + 실기 60%)",
+        "practical": "정시 통합실기 (문제 2개 / 제시된 대상과 주제를 다양한 재료로 표현 / 켄트지 2절, 5시간)",
+        "note": "조형예술대학 소속. 입학 시 디자인학부로 통합 선발 후 공간디자인·시각디자인·산업디자인·영상디자인전공 결정. 모집인원은 정원 내 기준.",
+        "susi": {
+          "reference": false,
+          "quota": "24명",
+          "note": "2027학년도 수시모집 정원 내 기준. 수시 예체능실기·고른기회·사회기여자전형은 디자인학부 미실시.",
+          "rounds": [
+            {
+              "round": 1,
+              "label": "수시",
+              "reference": false,
+              "quota": "24명",
+              "apply": {
+                "start": "2026-09-08",
+                "end": "2026-09-10",
+                "note": "10:00 ~ 17:00 (인터넷 접수)"
+              },
+              "announce": "2026-12-17",
+              "note": "수능 최저학력기준 적용으로 12월 중순 최종 합격자 발표",
+              "types": [
+                {
+                  "title": "학생부종합전형",
+                  "name": "예체능서류전형",
+                  "short": "예체능서류",
+                  "quota": "24명",
+                  "apply": {
+                    "start": "",
+                    "end": "",
+                    "note": ""
+                  },
+                  "competition": {
+                    "year": "2026학년도",
+                    "rate": "15.79 : 1",
+                    "note": "24명 모집 / 379명 지원"
+                  },
+                  "stages": [
+                    {
+                      "label": "1단계",
+                      "method": "서류평가 100% (모집인원의 4배수 선발)",
+                      "examDate": "",
+                      "examEnd": "",
+                      "announce": "2026-11-12",
+                      "kind": "서류",
+                      "ratio": {
+                        "document": "100%",
+                        "grade": "",
+                        "gradeType": "종합",
+                        "attendance": "",
+                        "essay": "",
+                        "practical": "",
+                        "interview": ""
+                      },
+                      "note": "학교생활기록부 기반 학업역량·교내 조형예술 활동 우수성·기초소양 및 발전가능성 종합평가"
+                    },
+                    {
+                      "label": "2단계",
+                      "method": "1단계 성적 80% + 면접고사 20%",
+                      "examDate": "2026-11-21",
+                      "examEnd": "",
+                      "announce": "2026-12-17",
+                      "kind": "면접",
+                      "ratio": {
+                        "document": "80%",
+                        "grade": "",
+                        "gradeType": "종합",
+                        "attendance": "",
+                        "essay": "",
+                        "practical": "",
+                        "interview": "20%"
+                      },
+                      "note": "제출서류 기반 면접 (자기주도성·전공 잠재력·발전가능성 평가)"
+                    }
+                  ],
+                  "process": "1단계 서류 100%(4배수) → 2단계 1단계 성적 80% + 면접 20% (수능 최저학력기준 적용)",
+                  "ratio": {
+                    "document": "",
+                    "grade": "",
+                    "gradeType": "",
+                    "attendance": "",
+                    "essay": "",
+                    "practical": "",
+                    "interview": ""
+                  },
+                  "note": "비실기 전형 / 수능 최저학력기준: 국어·수학·영어·탐구(사/과 상위 1과목) 4개 영역 중 2개 영역 등급 합 7 이내"
+                }
+              ]
+            }
+          ]
+        },
+        "jeongsi": {
+          "reference": false,
+          "quota": "56명",
+          "apply": {
+            "start": "2027-01-04",
+            "end": "2027-01-06",
+            "note": "10:00 ~ 17:00 (인터넷 접수)"
+          },
+          "announce": "2027-02-04",
+          "note": "2027학년도 정시 가군 선발. 두 전형 모두 1단계 수능 100% 후 2단계 통합실기를 실시하며, 동일 가군이므로 택1 지원. 수시 이월 인원 발생 시 최종 모집인원 변동 가능.",
+          "types": [
+            {
+              "title": "수능전형",
+              "name": "수능(예체능실기전형)",
+              "short": "수능+실기",
+              "gun": "가군",
+              "quota": "36명",
+              "apply": {
+                "start": "",
+                "end": "",
+                "note": ""
+              },
+              "competition": {
+                "year": "2026학년도",
+                "rate": "4.31 : 1",
+                "note": "36명 모집 / 155명 지원"
+              },
+              "stages": [
+                {
+                  "label": "1단계",
+                  "method": "수능 100% (모집인원의 4배수 선발)",
+                  "examDate": "",
+                  "examEnd": "",
+                  "announce": "2027-01-14",
+                  "kind": "수능",
+                  "ratio": {
+                    "suneung": "100%",
+                    "document": "",
+                    "grade": "",
+                    "gradeType": "",
+                    "attendance": "",
+                    "essay": "",
+                    "practical": "",
+                    "interview": ""
+                  },
+                  "note": "국어·수학·탐구(사/과 2과목) 중 상위 2개 영역 동일 비율 반영 + 영어 등급별 가산점(1등급 5점)"
+                },
+                {
+                  "label": "2단계",
+                  "method": "1단계 성적 60% + 실기고사 40% (통합실기 2문항 / 켄트지 2절, 5시간)",
+                  "examDate": "2027-01-17",
+                  "examEnd": "",
+                  "announce": "2027-02-04",
+                  "kind": "실기",
+                  "ratio": {
+                    "suneung": "60%",
+                    "document": "",
+                    "grade": "",
+                    "gradeType": "",
+                    "attendance": "",
+                    "essay": "",
+                    "practical": "40%",
+                    "interview": ""
+                  },
+                  "note": "제시된 대상과 주제를 다양한 재료로 표현 (각 문제별 별도 배점 비율 없이 종합 평가)"
+                }
+              ],
+              "process": "1단계 수능 100%(4배수) → 2단계 1단계 성적 60% + 실기 40%",
+              "ratio": {
+                "suneung": "",
+                "document": "",
+                "grade": "",
+                "gradeType": "",
+                "attendance": "",
+                "essay": "",
+                "practical": "",
+                "interview": ""
+              },
+              "note": "국어·수학·탐구 중 2개 영역 이상 응시 필수 / 영어는 등급별 가산점 부여",
+              "category": "수능",
+              "description": "정시 가군 수능 중심 예체능실기전형으로, 1단계에서 수능 100%(4배수)를 선발한 뒤 2단계에서 수능 60%와 통합실기 40%를 합산합니다."
+            },
+            {
+              "title": "실기전형",
+              "name": "실기/실적(예체능실기전형)",
+              "short": "실기 중심",
+              "gun": "가군",
+              "quota": "20명",
+              "apply": {
+                "start": "",
+                "end": "",
+                "note": ""
+              },
+              "competition": {
+                "year": "2026학년도",
+                "rate": "12.55 : 1",
+                "note": "20명 모집"
+              },
+              "stages": [
+                {
+                  "label": "1단계",
+                  "method": "수능 100% (모집인원의 8배수 선발)",
+                  "examDate": "",
+                  "examEnd": "",
+                  "announce": "2027-01-14",
+                  "kind": "수능",
+                  "ratio": {
+                    "suneung": "100%",
+                    "document": "",
+                    "grade": "",
+                    "gradeType": "",
+                    "attendance": "",
+                    "essay": "",
+                    "practical": "",
+                    "interview": ""
+                  },
+                  "note": "국어·수학·탐구(사/과 2과목) 중 상위 2개 영역 동일 비율 반영 + 영어 등급별 가산점(1등급 5점)"
+                },
+                {
+                  "label": "2단계",
+                  "method": "1단계 성적 40% + 실기고사 60% (통합실기 2문항 / 켄트지 2절, 5시간)",
+                  "examDate": "2027-01-17",
+                  "examEnd": "",
+                  "announce": "2027-02-04",
+                  "kind": "실기",
+                  "ratio": {
+                    "suneung": "40%",
+                    "document": "",
+                    "grade": "",
+                    "gradeType": "",
+                    "attendance": "",
+                    "essay": "",
+                    "practical": "60%",
+                    "interview": ""
+                  },
+                  "note": "제시된 대상과 주제를 다양한 재료로 표현 (각 문제별 별도 배점 비율 없이 종합 평가)"
+                }
+              ],
+              "process": "1단계 수능 100%(8배수) → 2단계 1단계 성적 40% + 실기 60%",
+              "ratio": {
+                "suneung": "",
+                "document": "",
+                "grade": "",
+                "gradeType": "",
+                "attendance": "",
+                "essay": "",
+                "practical": "",
+                "interview": ""
+              },
+              "note": "국어·수학·탐구 중 2개 영역 이상 응시 필수 / 영어는 등급별 가산점 부여",
+              "category": "실기",
+              "description": "정시 가군 실기 중심 예체능실기전형으로, 1단계에서 수능 100%(8배수)를 선발한 뒤 2단계에서 수능 40%와 통합실기 60%를 합산합니다."
+            }
+          ]
+        },
+        "etc": []
+      }
     }
+  ],
+  "sources": [
+    [
+      "이화여자대학교 입학처",
+      "https://admission.ewha.ac.kr/"
+    ],
+    [
+      "이화여자대학교 홈페이지",
+      "https://www.ewha.ac.kr/"
+    ]
+  ]
+}
   
   ],
   "_학교템플릿": {
