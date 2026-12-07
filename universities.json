@@ -33392,6 +33392,278 @@
           "https://jinhak.com"
         ]
       ]
+    },
+  {
+      "name": "연세대학교",
+      "type": "일반대학",
+      "region": "서울",
+      "address": "서울특별시 서대문구 연세로 50 (신촌동)",
+      "url": "https://www.yonsei.ac.kr",
+      "short": "연세대",
+      "departments": [
+        {
+          "name": "통합디자인학과",
+          "short": "통합디자인",
+          "quota": "25명",
+          "category": [
+            "애니메이션",
+            "게임"
+          ],
+          "admission": {
+            "admissionUrl": "https://admission.yonsei.ac.kr",
+            "track": [
+              "비실기"
+            ],
+            "process": "수시 학생부교과(추천형)·학생부종합(활동우수형·기회균형), 정시 가군 수능 95% + 학생부교과 5%",
+            "practical": "",
+            "note": "생활과학대학 소속(신촌캠퍼스). 실기고사 없이 비실기로만 선발하며, 수시 전형 간 중복지원이 가능합니다.",
+            "susi": {
+              "reference": false,
+              "quota": "16명",
+              "note": "정원내 16명 모집(추천형 5명, 활동우수형 9명, 기회균형 2명). 기회균형전형은 수시 전체 180명 모집단위별 최대 선발인원(2명) 제한 방식 적용.",
+              "rounds": [
+                {
+                  "round": 1,
+                  "label": "수시",
+                  "reference": false,
+                  "quota": "16명",
+                  "apply": {
+                    "start": "2026-09-07",
+                    "end": "2026-09-09",
+                    "note": "2026-09-07 10:00 ~ 2026-09-09 17:00 인터넷 접수"
+                  },
+                  "announce": "2026-12-18",
+                  "note": "최초합격자 발표: 2026-12-18 18:00 예정",
+                  "types": [
+                    {
+                      "title": "학생부교과전형",
+                      "name": "추천형",
+                      "short": "추천형",
+                      "quota": "5명",
+                      "apply": {
+                        "start": "2026-09-07",
+                        "end": "2026-09-09",
+                        "note": ""
+                      },
+                      "competition": {
+                        "year": "2026학년도",
+                        "rate": "5.80 : 1",
+                        "note": "모집 5명 / 70%컷 1.42등급, 50%컷 1.24등급 (2027학년도 수시 경쟁률 3.80 : 1)"
+                      },
+                      "stages": [],
+                      "process": "학생부 교과 100% 일괄합산 (면접 없음, 수능최저 적용)",
+                      "ratio": {
+                        "document": "",
+                        "grade": "100%",
+                        "gradeType": "교과",
+                        "attendance": "",
+                        "essay": "",
+                        "practical": "",
+                        "interview": ""
+                      },
+                      "note": "학교장 추천 필요. 수능최저: 국·수 중 1개 포함 2개 영역 등급 합 4 이내(또는 수학 포함 2개 합 5 이내) 및 영어 3등급·한국사 4등급 이내."
+                    },
+                    {
+                      "title": "학생부종합전형",
+                      "name": "활동우수형",
+                      "short": "활동우수형",
+                      "quota": "9명",
+                      "apply": {
+                        "start": "2026-09-07",
+                        "end": "2026-09-09",
+                        "note": ""
+                      },
+                      "competition": {
+                        "year": "2026학년도",
+                        "rate": "10.22 : 1",
+                        "note": "모집 9명 / 70%컷 2.03등급, 50%컷 1.78등급, 충원 4번"
+                      },
+                      "stages": [
+                        {
+                          "label": "1단계",
+                          "method": "서류 100% (4배수 선발)",
+                          "examDate": "",
+                          "examEnd": "",
+                          "announce": "",
+                          "kind": "서류",
+                          "ratio": {
+                            "document": "100%",
+                            "grade": "",
+                            "gradeType": "종합",
+                            "attendance": "",
+                            "essay": "",
+                            "practical": "",
+                            "interview": ""
+                          },
+                          "note": "학교생활기록부 종합평가"
+                        },
+                        {
+                          "label": "2단계",
+                          "method": "1단계 성적 60% + 면접 40%",
+                          "examDate": "",
+                          "examEnd": "",
+                          "announce": "2026-12-18",
+                          "kind": "면접",
+                          "ratio": {
+                            "document": "60%",
+                            "grade": "",
+                            "gradeType": "종합",
+                            "attendance": "",
+                            "essay": "",
+                            "practical": "",
+                            "interview": "40%"
+                          },
+                          "note": "제시문 기반 면접 평가 (수능최저 적용)"
+                        }
+                      ],
+                      "process": "1단계 서류 100%(4배수), 2단계 1단계 성적 60% + 면접 40% (수능최저 적용)",
+                      "ratio": {
+                        "document": "60%",
+                        "grade": "",
+                        "gradeType": "종합",
+                        "attendance": "",
+                        "essay": "",
+                        "practical": "",
+                        "interview": "40%"
+                      },
+                      "note": "수능최저: 국·수 중 1개 포함 2개 영역 등급 합 4 이내(또는 수학 포함 2개 합 5 이내) 및 영어 3등급·한국사 4등급 이내."
+                    },
+                    {
+                      "title": "학생부종합전형",
+                      "name": "기회균형전형",
+                      "short": "기회균형",
+                      "quota": "2명",
+                      "apply": {
+                        "start": "2026-09-07",
+                        "end": "2026-09-09",
+                        "note": ""
+                      },
+                      "competition": {
+                        "year": "",
+                        "rate": "",
+                        "note": "모집단위별 최대 2명 이내 선발"
+                      },
+                      "stages": [
+                        {
+                          "label": "1단계",
+                          "method": "서류 100% (일정 배수 선발)",
+                          "examDate": "",
+                          "examEnd": "",
+                          "announce": "",
+                          "kind": "서류",
+                          "ratio": {
+                            "document": "100%",
+                            "grade": "",
+                            "gradeType": "종합",
+                            "attendance": "",
+                            "essay": "",
+                            "practical": "",
+                            "interview": ""
+                          },
+                          "note": ""
+                        },
+                        {
+                          "label": "2단계",
+                          "method": "1단계 성적 60% + 면접 40%",
+                          "examDate": "",
+                          "examEnd": "",
+                          "announce": "2026-12-18",
+                          "kind": "면접",
+                          "ratio": {
+                            "document": "60%",
+                            "grade": "",
+                            "gradeType": "종합",
+                            "attendance": "",
+                            "essay": "",
+                            "practical": "",
+                            "interview": "40%"
+                          },
+                          "note": "수능최저학력기준 미적용"
+                        }
+                      ],
+                      "process": "1단계 서류 100%, 2단계 1단계 성적 60% + 면접 40% (수능최저 없음)",
+                      "ratio": {
+                        "document": "60%",
+                        "grade": "",
+                        "gradeType": "종합",
+                        "attendance": "",
+                        "essay": "",
+                        "practical": "",
+                        "interview": "40%"
+                      },
+                      "note": "수능최저학력기준 미적용"
+                    }
+                  ]
+                }
+              ]
+            },
+            "jeongsi": {
+              "reference": false,
+              "quota": "9명",
+              "apply": {
+                "start": "2027-01-04",
+                "end": "2027-01-06",
+                "note": "2027-01-04 10:00 ~ 2027-01-06 17:00 인터넷 접수"
+              },
+              "announce": "2027-02-05",
+              "note": "최초합격자 발표: 2027-02-05 14:00 예정",
+              "types": [
+                {
+                  "title": "수능전형",
+                  "name": "일반전형(일반계열)",
+                  "short": "가군 일반",
+                  "gun": "가군",
+                  "quota": "9명",
+                  "apply": {
+                    "start": "2027-01-04",
+                    "end": "2027-01-06",
+                    "note": ""
+                  },
+                  "competition": {
+                    "year": "2026학년도",
+                    "rate": "3.08 : 1",
+                    "note": "70%컷 환산점수 723.09점 (평균 백분위 92)"
+                  },
+                  "stages": [],
+                  "process": "수능 95% + 학생부교과 5% 일괄합산 (유형 Ⅲ 통합계열 반영)",
+                  "ratio": {
+                    "suneung": "95%",
+                    "document": "",
+                    "grade": "5%",
+                    "gradeType": "교과",
+                    "attendance": "",
+                    "essay": "",
+                    "practical": "",
+                    "interview": ""
+                  },
+                  "note": "2027학년도부터 한국사 반영 방식이 등급별 가산점에서 등급별 감점(5등급부터 0.2점씩 감점)으로 변경됨.",
+                  "category": "수능",
+                  "description": "가군 일반전형(유형 Ⅲ 통합계열)으로 실기 없이 수능 95% + 학생부 교과 5%를 합산해 선발합니다. 국어 200, 수학 200, 탐구(2과목) 100, 영어 등급별 점수를 반영합니다."
+                }
+              ]
+            },
+            "etc": []
+          }
+        }
+      ],
+      "sources": [
+        [
+          "연세대학교 입학처",
+          "https://admission.yonsei.ac.kr"
+        ],
+        [
+          "연세대학교 통합디자인학과",
+          "https://yid.yonsei.ac.kr"
+        ],
+        [
+          "연세대학교 2027학년도 서울캠퍼스 수시모집요강",
+          "https://admission.yonsei.ac.kr/seoul/upload/guide/20260529204109T8NZNJ.PDF"
+        ],
+        [
+          "연세대학교 2027학년도 서울캠퍼스 정시모집요강",
+          "https://admission.yonsei.ac.kr/seoul/upload/guide/20260901184445WSGU8N.PDF"
+        ]
+      ]
     }
   
   ],
