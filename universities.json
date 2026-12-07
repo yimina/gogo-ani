@@ -32504,7 +32504,242 @@
         "https://wise.dongguk.ac.kr"
       ]
     ]
-    }
+    },
+ {
+    "name": "서울여자대학교",
+    "type": "4년제",
+    "region": "서울",
+    "address": "서울특별시 노원구 화랑로 621",
+    "url": "https://www.swu.ac.kr",
+    "short": "서울여대",
+    "departments": [
+      {
+        "name": "아트앤디자인스쿨 첨단미디어디자인전공",
+        "short": "첨단미디어디자인",
+        "quota": "31명",
+        "category": [],
+        "admission": {
+          "admissionUrl": "https://admission.swu.ac.kr",
+          "track": [
+            "비실기"
+          ],
+          "process": "아트앤디자인스쿨 소속 비실기 모집단위. 수시는 학생부종합전형(바롬인재서류전형 5명, 바롬인재면접전형 16명)으로 정원내 21명을 선발하며, 정시는 다군 일반학생전형(10명, 수능 100%)으로 선발",
+          "practical": "실기고사 없음 (전 전형 비실기 선발)",
+          "note": "아트앤디자인스쿨 내 유일한 비실기 전공. 전 전형 수능최저학력기준 미적용. 정시 수능 반영비율은 국어·수학·영어·탐구(상위 1과목) 우수 영역 순으로 35%·30%·20%·15% 반영.",
+          "susi": {
+            "reference": false,
+            "quota": "21명",
+            "note": "정원내 21명(바롬인재서류전형 5명, 바롬인재면접전형 16명) 선발. 전 전형 실기 및 수능최저학력기준 미적용.",
+            "rounds": [
+              {
+                "round": 1,
+                "label": "수시",
+                "reference": false,
+                "quota": "21명",
+                "apply": {
+                  "start": "2026-09-07",
+                  "end": "2026-09-11",
+                  "note": "2026-09-07 ~ 2026-09-11 18:00"
+                },
+                "announce": "2026-12-18",
+                "note": "수시모집 최초합격자 발표 2026-12-18 18:00",
+                "types": [
+                  {
+                    "title": "학생부종합전형",
+                    "name": "바롬인재서류전형",
+                    "short": "학종 바롬서류",
+                    "quota": "5명",
+                    "apply": {
+                      "start": "2026-09-07",
+                      "end": "2026-09-11",
+                      "note": ""
+                    },
+                    "competition": {
+                      "year": "2027학년도",
+                      "rate": "12.60 : 1",
+                      "note": "모집 5명 / 지원 63명 (2026학년도 경쟁률 11.40 : 1)"
+                    },
+                    "stages": [
+                      {
+                        "label": "일괄합산",
+                        "method": "서류평가 100%",
+                        "examDate": "",
+                        "examEnd": "",
+                        "announce": "2026-12-18",
+                        "kind": "서류",
+                        "ratio": {
+                          "document": "100%",
+                          "grade": "",
+                          "gradeType": "",
+                          "attendance": "",
+                          "essay": "",
+                          "practical": "",
+                          "interview": ""
+                        },
+                        "note": "면접·실기 및 수능최저학력기준 없이 학교생활기록부 서류평가 100%(학업역량 40% + 진로역량 35% + 공동체역량 25%) 일괄합산"
+                      }
+                    ],
+                    "process": "서류평가 100% 일괄합산 (비실기, 면접·수능최저 없음)",
+                    "ratio": {
+                      "document": "100%",
+                      "grade": "",
+                      "gradeType": "",
+                      "attendance": "",
+                      "essay": "",
+                      "practical": "",
+                      "interview": ""
+                    },
+                    "note": "비실기 학생부종합 서류형 전형"
+                  },
+                  {
+                    "title": "학생부종합전형",
+                    "name": "바롬인재면접전형",
+                    "short": "학종 바롬면접",
+                    "quota": "16명",
+                    "apply": {
+                      "start": "2026-09-07",
+                      "end": "2026-09-11",
+                      "note": ""
+                    },
+                    "competition": {
+                      "year": "",
+                      "rate": "",
+                      "note": "모집 16명"
+                    },
+                    "stages": [
+                      {
+                        "label": "1단계",
+                        "method": "서류평가 100% (5배수 선발)",
+                        "examDate": "",
+                        "examEnd": "",
+                        "announce": "2026-11-25",
+                        "kind": "서류",
+                        "ratio": {
+                          "document": "100%",
+                          "grade": "",
+                          "gradeType": "",
+                          "attendance": "",
+                          "essay": "",
+                          "practical": "",
+                          "interview": ""
+                        },
+                        "note": "1단계 합격자 및 면접 고사장 발표 2026-11-25 14:55"
+                      },
+                      {
+                        "label": "2단계",
+                        "method": "1단계 서류성적 50% + 면접고사 50%",
+                        "examDate": "2026-11-28",
+                        "examEnd": "2026-11-28",
+                        "announce": "2026-12-18",
+                        "kind": "면접",
+                        "ratio": {
+                          "document": "50%",
+                          "grade": "",
+                          "gradeType": "",
+                          "attendance": "",
+                          "essay": "",
+                          "practical": "",
+                          "interview": "50%"
+                        },
+                        "note": "면접고사 2026-11-28(토) 시행, 수능최저학력기준 없음"
+                      }
+                    ],
+                    "process": "1단계 서류 100%(5배수) → 2단계 서류 50% + 면접 50% (비실기, 수능최저 없음)",
+                    "ratio": {
+                      "document": "50%",
+                      "grade": "",
+                      "gradeType": "",
+                      "attendance": "",
+                      "essay": "",
+                      "practical": "",
+                      "interview": "50%"
+                    },
+                    "note": "비실기 학생부종합 단계별 면접형 전형"
+                  }
+                ]
+              }
+            ]
+          },
+          "jeongsi": {
+            "reference": false,
+            "quota": "10명",
+            "apply": {
+              "start": "2027-01-04",
+              "end": "2027-01-07",
+              "note": "2027-01-04 10:00 ~ 2027-01-07 18:00"
+            },
+            "note": "정시 다군 일반학생전형 10명 선발. 실기 없이 수능 100%(400점 만점)로 선발하며, 국어·수학·영어·탐구(상위 1과목) 4개 영역을 우수한 성적 순으로 35%·30%·20%·15% 반영.",
+            "types": [
+              {
+                "title": "수능전형",
+                "name": "수능(일반학생전형)",
+                "short": "정시 다군 수능",
+                "gun": "다군",
+                "quota": "10명",
+                "apply": {
+                  "start": "2027-01-04",
+                  "end": "2027-01-07",
+                  "note": ""
+                },
+                "competition": {
+                  "year": "",
+                  "rate": "",
+                  "note": ""
+                },
+                "stages": [
+                  {
+                    "label": "일괄합산",
+                    "method": "수능 100%",
+                    "examDate": "",
+                    "examEnd": "",
+                    "announce": "2027-02-05",
+                    "kind": "수능",
+                    "ratio": {
+                      "suneung": "100%",
+                      "document": "",
+                      "grade": "",
+                      "gradeType": "",
+                      "attendance": "",
+                      "essay": "",
+                      "practical": "",
+                      "interview": ""
+                    },
+                    "note": "실기·면접고사 없음 (국어·수학·영어·탐구 상위 1과목 중 우수 순 35%·30%·20%·15% 반영)"
+                  }
+                ],
+                "process": "수능 100% 일괄합산 (비실기)",
+                "ratio": {
+                  "suneung": "100%",
+                  "document": "",
+                  "grade": "",
+                  "gradeType": "",
+                  "attendance": "",
+                  "essay": "",
+                  "practical": "",
+                  "interview": ""
+                },
+                "note": "아트앤디자인스쿨 내 유일한 비실기 정시 모집단위",
+                "category": "수능",
+                "description": "정시 다군에서 실기나 면접 없이 수능 성적 100%(국어·수학·영어·탐구 1과목 우수 영역 순 35%·30%·20%·15%)로 선발합니다."
+              }
+            ],
+            "announce": "2027-02-05"
+          },
+          "etc": []
+        }
+      }
+    ],
+    "sources": [
+      [
+        "서울여자대학교 입학처 (2027학년도 수시·정시 모집요강)",
+        "https://admission.swu.ac.kr"
+      ],
+      [
+        "서울여자대학교 아트앤디자인스쿨",
+        "https://www.swu.ac.kr/swu/915/subview.do"
+      ]
+    ]
+  }    
     
   ],
   "_학교템플릿": {
