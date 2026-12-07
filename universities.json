@@ -33984,7 +33984,7 @@
       "name": "디자인학부",
       "short": "디자인",
       "quota": "80명",
-      "category": [],
+      "category": ["디자인"],
       "admission": {
         "admissionUrl": "https://admission.ewha.ac.kr/",
         "track": [
