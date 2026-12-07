@@ -6931,6 +6931,367 @@
       "url": "https://www.hongik.ac.kr",
       "short": "홍익대(세종)",
       "departments": [
+                {
+          "name": "세종캠퍼스자율전공(자연·예능 / 인문·예능)",
+          "short": "캠퍼스자율전공",
+          "quota": "350명",
+          "category": [
+            "만화",
+            "애니메이션",
+            "게임"
+          ],
+          "admission": {
+            "admissionUrl": "https://www.hongik.ac.kr/kr/admission/index.do",
+            "track": [
+              "비실기"
+            ],
+            "process": "수시 논술전형(인문·예능)·학생부교과(교과우수자)·학생부종합(학교생활우수자), 정시 다군 수능 100%",
+            "practical": "",
+            "note": "세종캠퍼스 자율전공(자연·예능 175명, 인문·예능 175명, 총 350명 기준). 입학 후 조형대학(디자인컨버전스학부·영상애니메이션학부), 게임학부, 과학기술대학, 상경대학 등 희망 학부/학과로 주전공 진입 가능.",
+            "susi": {
+              "reference": false,
+              "quota": "244명",
+              "note": "자연·예능(교과우수자·학교생활우수자 등) 및 인문·예능(논술전형 31명 신설·교과우수자·학교생활우수자 등) 모집.",
+              "rounds": [
+                {
+                  "round": 1,
+                  "label": "수시",
+                  "reference": false,
+                  "quota": "244명",
+                  "apply": {
+                    "start": "2026-09-07",
+                    "end": "2026-09-11",
+                    "note": "2026-09-07 10:00 ~ 2026-09-11 18:00 인터넷 접수"
+                  },
+                  "announce": "2026-12-18",
+                  "note": "최초합격자 온라인 문서등록: 2026-12-21 ~ 2026-12-23",
+                  "types": [
+                    {
+                      "title": "학생부교과전형",
+                      "name": "교과우수자전형",
+                      "short": "교과우수자",
+                      "quota": "",
+                      "apply": {
+                        "start": "2026-09-07",
+                        "end": "2026-09-11",
+                        "note": ""
+                      },
+                      "competition": {
+                        "year": "2027학년도",
+                        "rate": "14.06 : 1",
+                        "note": "자연·예능 14.06:1(31명 모집), 인문·예능 18.74:1(31명 모집)"
+                      },
+                      "stages": [],
+                      "process": "학생부 교과 100% 일괄합산 (수능최저 적용)",
+                      "ratio": {
+                        "document": "",
+                        "grade": "100%",
+                        "gradeType": "교과",
+                        "attendance": "",
+                        "essay": "",
+                        "practical": "",
+                        "interview": ""
+                      },
+                      "note": "자연·예능 및 인문·예능 각각 31명 모집, 수능최저학력기준 적용"
+                    },
+                    {
+                      "title": "학생부종합전형",
+                      "name": "학교생활우수자전형",
+                      "short": "학교생활우수자",
+                      "quota": "",
+                      "apply": {
+                        "start": "2026-09-07",
+                        "end": "2026-09-11",
+                        "note": ""
+                      },
+                      "competition": {
+                        "year": "2026학년도",
+                        "rate": "5.22 : 1",
+                        "note": "자연·예능 5.22:1(37명 모집), 인문·예능 7.54:1(37명 모집)"
+                      },
+                      "stages": [],
+                      "process": "서류(학생부) 100% 일괄합산 (면접·수능최저 없음)",
+                      "ratio": {
+                        "document": "100%",
+                        "grade": "",
+                        "gradeType": "종합",
+                        "attendance": "",
+                        "essay": "",
+                        "practical": "",
+                        "interview": ""
+                      },
+                      "note": "수능최저학력기준 미적용"
+                    },
+                    {
+                      "title": "논술전형",
+                      "name": "논술전형(인문·예능)",
+                      "short": "논술",
+                      "quota": "31명",
+                      "apply": {
+                        "start": "2026-09-07",
+                        "end": "2026-09-11",
+                        "note": ""
+                      },
+                      "competition": {
+                        "year": "2027학년도",
+                        "rate": "",
+                        "note": "2027학년도 신설 전형 (인문·예능 31명 모집)"
+                      },
+                      "stages": [],
+                      "process": "논술 90% + 학생부 교과 10% 일괄합산",
+                      "ratio": {
+                        "document": "",
+                        "grade": "10%",
+                        "gradeType": "교과",
+                        "attendance": "",
+                        "essay": "90%",
+                        "practical": "",
+                        "interview": ""
+                      },
+                      "note": "세종캠퍼스자율전공(인문·예능)에 한해 2027학년도 신설"
+                    }
+                  ]
+                }
+              ]
+            },
+            "jeongsi": {
+              "reference": false,
+              "quota": "106명",
+              "apply": {
+                "start": "2027-01-04",
+                "end": "2027-01-07",
+                "note": "2027-01-04 10:00 ~ 2027-01-07 18:00 인터넷 접수"
+              },
+              "announce": "2027-02-05",
+              "note": "다군 수능우수자전형으로 자연·예능 53명, 인문·예능 53명 모집.",
+              "types": [
+                {
+                  "title": "수능전형",
+                  "name": "수능우수자전형",
+                  "short": "다군 수능우수자",
+                  "gun": "다군",
+                  "quota": "106명",
+                  "apply": {
+                    "start": "2027-01-04",
+                    "end": "2027-01-07",
+                    "note": ""
+                  },
+                  "competition": {
+                    "year": "2026학년도",
+                    "rate": "9.16 : 1",
+                    "note": "자연·예능 9.16:1(56명 모집), 인문·예능 7.54:1(59명 모집)"
+                  },
+                  "stages": [],
+                  "process": "수능 100% 일괄합산",
+                  "ratio": {
+                    "suneung": "100%",
+                    "document": "",
+                    "grade": "",
+                    "gradeType": "",
+                    "attendance": "",
+                    "essay": "",
+                    "practical": "",
+                    "interview": ""
+                  },
+                  "note": "자연·예능(53명) 및 인문·예능(53명) 각각 선발",
+                  "category": "수능",
+                  "description": "다군 수능우수자전형으로 실기고사 없이 수능 성적 100%로 선발합니다."
+                }
+              ]
+            },
+            "etc": []
+          }
+        },
+        {
+          "name": "디자인컨버전스학부",
+          "short": "디자인컨버전스",
+          "quota": "144명",
+          "category": [
+            "애니메이션",
+            "게임"
+          ],
+          "admission": {
+            "admissionUrl": "https://www.hongik.ac.kr/kr/admission/index.do",
+            "track": [
+              "비실기"
+            ],
+            "process": "수시 미술우수자전형(1단계 학생부20%+서류80%, 2단계 서류40%+면접60%), 정시 가군 수능우수자전형(1단계 수능100%, 2단계 수능60%+서류40%)",
+            "practical": "실기고사 미실시 (학교생활기록부 및 미술활동보고서 기반 서류·면접 평가)",
+            "note": "조형대학 소속. 홍익대 세종캠퍼스 미술계열은 수시·정시 모두 실기고사를 치르지 않고 비실기(서류·면접) 전형으로 선발합니다.",
+            "susi": {
+              "reference": false,
+              "quota": "100명",
+              "note": "정원내 미술우수자전형 100명 모집 (정원외 농어촌학생전형 등 별도 모집).",
+              "rounds": [
+                {
+                  "round": 1,
+                  "label": "수시",
+                  "reference": false,
+                  "quota": "100명",
+                  "apply": {
+                    "start": "2026-09-07",
+                    "end": "2026-09-11",
+                    "note": "2026-09-07 10:00 ~ 2026-09-11 18:00 인터넷 접수"
+                  },
+                  "announce": "2026-12-18",
+                  "note": "최초합격자 온라인 문서등록: 2026-12-21 ~ 2026-12-23",
+                  "types": [
+                    {
+                      "title": "학생부종합전형",
+                      "name": "미술우수자전형",
+                      "short": "미술우수자",
+                      "quota": "100명",
+                      "apply": {
+                        "start": "2026-09-07",
+                        "end": "2026-09-11",
+                        "note": ""
+                      },
+                      "competition": {
+                        "year": "2027학년도",
+                        "rate": "5.49 : 1",
+                        "note": "모집 100명, 지원 549명 (2026학년도 경쟁률 6.51 : 1)"
+                      },
+                      "stages": [
+                        {
+                          "label": "1단계",
+                          "method": "학생부 교과 20% + 서류 80% (3배수 선발)",
+                          "examDate": "",
+                          "examEnd": "",
+                          "announce": "2026-11-07",
+                          "kind": "서류",
+                          "ratio": {
+                            "document": "80%",
+                            "grade": "20%",
+                            "gradeType": "교과",
+                            "attendance": "",
+                            "essay": "",
+                            "practical": "",
+                            "interview": ""
+                          },
+                          "note": "1단계 합격자 대상 미술활동보고서 온라인 입력 실시"
+                        },
+                        {
+                          "label": "2단계",
+                          "method": "서류 40% + 면접 60%",
+                          "examDate": "2026-11-28",
+                          "examEnd": "2026-11-28",
+                          "announce": "2026-12-18",
+                          "kind": "면접",
+                          "ratio": {
+                            "document": "40%",
+                            "grade": "",
+                            "gradeType": "종합",
+                            "attendance": "",
+                            "essay": "",
+                            "practical": "",
+                            "interview": "60%"
+                          },
+                          "note": "세종캠퍼스 면접고사 실시 (수능최저학력기준 미적용)"
+                        }
+                      ],
+                      "process": "1단계 학생부 20% + 서류 80%(3배수), 2단계 서류 40% + 면접 60%",
+                      "ratio": {
+                        "document": "40%",
+                        "grade": "",
+                        "gradeType": "종합",
+                        "attendance": "",
+                        "essay": "",
+                        "practical": "",
+                        "interview": "60%"
+                      },
+                      "note": "실기고사 미실시, 미술활동보고서 제출"
+                    }
+                  ]
+                }
+              ]
+            },
+            "jeongsi": {
+              "reference": false,
+              "quota": "44명",
+              "apply": {
+                "start": "2027-01-04",
+                "end": "2027-01-07",
+                "note": "2027-01-04 10:00 ~ 2027-01-07 18:00 인터넷 접수"
+              },
+              "announce": "2027-02-05",
+              "note": "가군 수능우수자전형(미술계열)으로 44명 모집. 1단계 합격자 대상 미술활동보고서 온라인 입력(2027-01-18 ~ 2027-01-20).",
+              "types": [
+                {
+                  "title": "수능전형",
+                  "name": "수능우수자전형",
+                  "short": "가군 수능우수자",
+                  "gun": "가군",
+                  "quota": "44명",
+                  "apply": {
+                    "start": "2027-01-04",
+                    "end": "2027-01-07",
+                    "note": ""
+                  },
+                  "competition": {
+                    "year": "2026학년도",
+                    "rate": "4.05 : 1",
+                    "note": "가군 수능우수자전형 기준"
+                  },
+                  "stages": [
+                    {
+                      "label": "1단계",
+                      "method": "수능 100% (4배수 선발)",
+                      "examDate": "",
+                      "examEnd": "",
+                      "announce": "2027-01-15",
+                      "kind": "서류",
+                      "ratio": {
+                        "suneung": "100%",
+                        "document": "",
+                        "grade": "",
+                        "gradeType": "",
+                        "attendance": "",
+                        "essay": "",
+                        "practical": "",
+                        "interview": ""
+                      },
+                      "note": "수능 표준점수 반영(국어·수학·탐구)"
+                    },
+                    {
+                      "label": "2단계",
+                      "method": "1단계 성적 60% + 서류 40%",
+                      "examDate": "",
+                      "examEnd": "",
+                      "announce": "2027-02-05",
+                      "kind": "서류",
+                      "ratio": {
+                        "suneung": "60%",
+                        "document": "40%",
+                        "grade": "",
+                        "gradeType": "종합",
+                        "attendance": "",
+                        "essay": "",
+                        "practical": "",
+                        "interview": ""
+                      },
+                      "note": "서류평가(학생부 + 미술활동보고서) 40% 반영, 실기·면접 미실시"
+                    }
+                  ],
+                  "process": "1단계 수능 100%(4배수), 2단계 1단계 성적 60% + 서류 40%",
+                  "ratio": {
+                    "suneung": "60%",
+                    "document": "40%",
+                    "grade": "",
+                    "gradeType": "종합",
+                    "attendance": "",
+                    "essay": "",
+                    "practical": "",
+                    "interview": ""
+                  },
+                  "note": "실기고사 없이 수능과 서류(학생부·미술활동보고서)로 선발",
+                  "category": "수능",
+                  "description": "가군 수능우수자전형으로 1단계에서 수능 100%로 4배수를 선발한 뒤, 2단계에서 1단계 성적 60%와 서류평가(학생부·미술활동보고서) 40%를 합산해 선발합니다."
+                }
+              ]
+            },
+            "etc": []
+          }
+        },
         {
           "name": "영상·애니메이션학부",
           "short": "영상애니",
