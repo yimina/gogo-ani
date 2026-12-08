@@ -6176,6 +6176,1046 @@
       "short": "백석예술대",
       "url": "https://www.bau.ac.kr/",
       "departments": [
+                {
+          "name": "디자인학부 시각디자인전공",
+          "short": "시각디자인",
+          "quota": "320명 (디자인학부 통합)",
+          "category": [],
+          "admission": {
+            "admissionUrl": "https://www.bau.ac.kr/admission/index.do",
+            "track": [
+              "실기",
+              "비실기"
+            ],
+            "process": "디자인학부 4개 전공 통합 선발. 수시 1차 실기(80%)/면접(60%), 수시 2차 면접(60%), 정시 실기(80%)",
+            "practical": "원서 접수 시 A·B·C 유형 중 택1 응시 (A유형: 기초디자인·발상과표현·상황표현 / B유형: 정밀묘사 등 / C유형: 인물수채화 등). 4절지(대학 제공), 4시간, 화판 및 채색·필기도구 개인 지참(참고자료·전자기기 금지).",
+            "note": "브랜드·편집·패키지·광고홍보 디자인 중심 전공. 디자인학부 4개 전공 통합 모집 후 입학하여 세부 전공 선택. 학생부는 고교 최우수 1개 학기 전 과목(7과목 이상 이수) 교과 100% 반영(비교과 미반영).",
+            "susi": {
+              "reference": false,
+              "quota": "200명 (학부 통합)",
+              "note": "디자인학부 4개 전공 통합 정원(수시 1차 150명 + 수시 2차 50명, 정원외 별도). 수시 1차 미충원 인원은 수시 2차로 이월.",
+              "rounds": [
+                {
+                  "round": 1,
+                  "label": "수시 1차",
+                  "reference": false,
+                  "quota": "150명 (학부 통합)",
+                  "apply": {
+                    "start": "2026-09-07",
+                    "end": "2026-09-30",
+                    "note": "서류제출 2026-09-07~2026-10-13 17:00 / 실기·면접 예약 2026-10-13 10:00~17:00"
+                  },
+                  "announce": "2026-11-09",
+                  "note": "실기·면접 세부 일정 공지 2026-10-15. 정원외 특별전형 별도 모집.",
+                  "types": [
+                    {
+                      "title": "일반전형",
+                      "name": "실기",
+                      "short": "수시1 실기",
+                      "quota": "100명 (학부 통합)",
+                      "apply": {
+                        "start": "",
+                        "end": "",
+                        "note": ""
+                      },
+                      "competition": {
+                        "year": "",
+                        "rate": "",
+                        "note": "입학처 공식 2026학년도 입시결과 확인 필요"
+                      },
+                      "stages": [
+                        {
+                          "label": "실기고사",
+                          "method": "학생부 20% + 실기 80% 일괄합산",
+                          "examDate": "2026-10-20",
+                          "examEnd": "2026-10-23",
+                          "announce": "2026-11-09",
+                          "kind": "실기",
+                          "ratio": {
+                            "document": "",
+                            "grade": "",
+                            "gradeType": "",
+                            "attendance": "",
+                            "essay": "",
+                            "practical": "",
+                            "interview": ""
+                          },
+                          "note": "고사 예약 2026-10-13 / 일정 공지 2026-10-15 / 4절지·4시간"
+                        }
+                      ],
+                      "process": "학생부 교과 20%(최우수 1개 학기) + 실기고사 80% 일괄합산",
+                      "ratio": {
+                        "document": "",
+                        "grade": "20%",
+                        "gradeType": "교과",
+                        "attendance": "",
+                        "essay": "",
+                        "practical": "80%",
+                        "interview": ""
+                      },
+                      "note": "A·B·C 실기 유형 중 택1 응시"
+                    },
+                    {
+                      "title": "특별전형",
+                      "name": "면접",
+                      "short": "수시1 면접",
+                      "quota": "50명 (학부 통합)",
+                      "apply": {
+                        "start": "",
+                        "end": "",
+                        "note": ""
+                      },
+                      "competition": {
+                        "year": "",
+                        "rate": "",
+                        "note": "입학처 공식 2026학년도 입시결과 확인 필요"
+                      },
+                      "stages": [
+                        {
+                          "label": "면접고사",
+                          "method": "학생부 40% + 면접 60% 일괄합산",
+                          "examDate": "2026-10-20",
+                          "examEnd": "2026-10-23",
+                          "announce": "2026-11-09",
+                          "kind": "면접",
+                          "ratio": {
+                            "document": "",
+                            "grade": "",
+                            "gradeType": "",
+                            "attendance": "",
+                            "essay": "",
+                            "practical": "",
+                            "interview": ""
+                          },
+                          "note": "면접 예약 2026-10-13 / 세부 일정 공지 2026-10-15"
+                        }
+                      ],
+                      "process": "학생부 교과 40%(최우수 1개 학기) + 면접고사 60% 일괄합산",
+                      "ratio": {
+                        "document": "",
+                        "grade": "40%",
+                        "gradeType": "교과",
+                        "attendance": "",
+                        "essay": "",
+                        "practical": "",
+                        "interview": "60%"
+                      },
+                      "note": "비실기 면접 전형 (지원동기, 전공 관심도, 태도 등 평가)"
+                    }
+                  ]
+                },
+                {
+                  "round": 2,
+                  "label": "수시 2차",
+                  "reference": false,
+                  "quota": "50명 (학부 통합)",
+                  "apply": {
+                    "start": "2026-11-11",
+                    "end": "2026-11-25",
+                    "note": "서류제출 2026-11-11~2026-12-01 17:00 / 면접 예약 2026-12-01 10:00~17:00"
+                  },
+                  "announce": "2026-12-18",
+                  "note": "디자인학부 수시 2차는 실기고사 미실시(면접고사만 실시). 문서등록 2026-12-21~2026-12-23.",
+                  "types": [
+                    {
+                      "title": "일반전형",
+                      "name": "면접",
+                      "short": "수시2 면접",
+                      "quota": "50명 (학부 통합)",
+                      "apply": {
+                        "start": "",
+                        "end": "",
+                        "note": ""
+                      },
+                      "competition": {
+                        "year": "",
+                        "rate": "",
+                        "note": "입학처 공식 2026학년도 입시결과 확인 필요"
+                      },
+                      "stages": [
+                        {
+                          "label": "면접고사",
+                          "method": "학생부 40% + 면접 60% 일괄합산",
+                          "examDate": "2026-12-10",
+                          "examEnd": "2026-12-12",
+                          "announce": "2026-12-18",
+                          "kind": "면접",
+                          "ratio": {
+                            "document": "",
+                            "grade": "",
+                            "gradeType": "",
+                            "attendance": "",
+                            "essay": "",
+                            "practical": "",
+                            "interview": ""
+                          },
+                          "note": "면접 예약 2026-12-01 / 비실기 구술 면접"
+                        }
+                      ],
+                      "process": "학생부 교과 40%(최우수 1개 학기) + 면접고사 60% 일괄합산",
+                      "ratio": {
+                        "document": "",
+                        "grade": "40%",
+                        "gradeType": "교과",
+                        "attendance": "",
+                        "essay": "",
+                        "practical": "",
+                        "interview": "60%"
+                      },
+                      "note": "수시 2차 디자인학부는 실기 없이 면접으로만 선발 (수시 1차 이월 인원 반영)"
+                    }
+                  ]
+                }
+              ]
+            },
+            "jeongsi": {
+              "reference": false,
+              "quota": "110명 (학부 통합)",
+              "apply": {
+                "start": "2027-01-04",
+                "end": "2027-01-20",
+                "note": "서류제출 2027-01-04~2027-01-23 17:00 / 실기 예약 2027-01-23 10:00~17:00"
+              },
+              "announce": "2027-02-05",
+              "note": "디자인학부 4개 전공 통합 모집. 수시 미충원 이월 인원 반영. 실기고사 일정 공지 2027-01-25.",
+              "types": [
+                {
+                  "title": "실기전형",
+                  "name": "일반전형",
+                  "short": "정시 실기",
+                  "gun": "",
+                  "quota": "110명 (학부 통합)",
+                  "apply": {
+                    "start": "",
+                    "end": "",
+                    "note": ""
+                  },
+                  "competition": {
+                    "year": "",
+                    "rate": "",
+                    "note": "입학처 공식 2026학년도 입시결과 확인 필요"
+                  },
+                  "stages": [
+                    {
+                      "label": "실기고사",
+                      "method": "수능 10% + 학생부 10% + 실기 80% 일괄합산",
+                      "examDate": "2027-01-27",
+                      "examEnd": "2027-01-30",
+                      "announce": "2027-02-05",
+                      "kind": "실기",
+                      "ratio": {
+                        "suneung": "",
+                        "document": "",
+                        "grade": "",
+                        "gradeType": "",
+                        "attendance": "",
+                        "essay": "",
+                        "practical": "",
+                        "interview": ""
+                      },
+                      "note": "고사 예약 2027-01-23 / 일정 공지 2027-01-25 / 4절지·4시간"
+                    }
+                  ],
+                  "process": "수능 10% + 학생부 교과 10% + 실기고사 80% 일괄합산",
+                  "ratio": {
+                    "suneung": "10%",
+                    "document": "",
+                    "grade": "10%",
+                    "gradeType": "교과",
+                    "attendance": "",
+                    "essay": "",
+                    "practical": "80%",
+                    "interview": ""
+                  },
+                  "note": "최종 정시 모집인원은 수시 이월 인원 확정 후 입학처 공지 확인 필요",
+                  "category": "실기",
+                  "description": "실기 비중이 80%인 실기 중심 정시 일반전형으로, 원서 접수 시 A·B·C 실기 유형 중 하나를 선택해 응시합니다."
+                }
+              ]
+            },
+            "etc": []
+          }
+        },
+        {
+          "name": "디자인학부 공간디자인전공",
+          "short": "공간디자인",
+          "quota": "320명 (디자인학부 통합)",
+          "category": [],
+          "admission": {
+            "admissionUrl": "https://www.bau.ac.kr/admission/index.do",
+            "track": [
+              "실기",
+              "비실기"
+            ],
+            "process": "디자인학부 4개 전공 통합 선발. 수시 1차 실기(80%)/면접(60%), 수시 2차 면접(60%), 정시 실기(80%)",
+            "practical": "원서 접수 시 A·B·C 유형 중 택1 응시 (A유형: 기초디자인·발상과표현·상황표현 / B유형: 정밀묘사 등 / C유형: 인물수채화 등). 4절지(대학 제공), 4시간, 화판 및 채색·필기도구 개인 지참(참고자료·전자기기 금지).",
+            "note": "실내건축·전시·무대·환경 디자인 중심 전공. 디자인학부 4개 전공 통합 모집 후 입학하여 세부 전공 선택. 학생부는 고교 최우수 1개 학기 전 과목(7과목 이상 이수) 교과 100% 반영(비교과 미반영).",
+            "susi": {
+              "reference": false,
+              "quota": "200명 (학부 통합)",
+              "note": "디자인학부 4개 전공 통합 정원(수시 1차 150명 + 수시 2차 50명, 정원외 별도). 수시 1차 미충원 인원은 수시 2차로 이월.",
+              "rounds": [
+                {
+                  "round": 1,
+                  "label": "수시 1차",
+                  "reference": false,
+                  "quota": "150명 (학부 통합)",
+                  "apply": {
+                    "start": "2026-09-07",
+                    "end": "2026-09-30",
+                    "note": "서류제출 2026-09-07~2026-10-13 17:00 / 실기·면접 예약 2026-10-13 10:00~17:00"
+                  },
+                  "announce": "2026-11-09",
+                  "note": "실기·면접 세부 일정 공지 2026-10-15. 정원외 특별전형 별도 모집.",
+                  "types": [
+                    {
+                      "title": "일반전형",
+                      "name": "실기",
+                      "short": "수시1 실기",
+                      "quota": "100명 (학부 통합)",
+                      "apply": {
+                        "start": "",
+                        "end": "",
+                        "note": ""
+                      },
+                      "competition": {
+                        "year": "",
+                        "rate": "",
+                        "note": "입학처 공식 2026학년도 입시결과 확인 필요"
+                      },
+                      "stages": [
+                        {
+                          "label": "실기고사",
+                          "method": "학생부 20% + 실기 80% 일괄합산",
+                          "examDate": "2026-10-20",
+                          "examEnd": "2026-10-23",
+                          "announce": "2026-11-09",
+                          "kind": "실기",
+                          "ratio": {
+                            "document": "",
+                            "grade": "",
+                            "gradeType": "",
+                            "attendance": "",
+                            "essay": "",
+                            "practical": "",
+                            "interview": ""
+                          },
+                          "note": "고사 예약 2026-10-13 / 일정 공지 2026-10-15 / 4절지·4시간"
+                        }
+                      ],
+                      "process": "학생부 교과 20%(최우수 1개 학기) + 실기고사 80% 일괄합산",
+                      "ratio": {
+                        "document": "",
+                        "grade": "20%",
+                        "gradeType": "교과",
+                        "attendance": "",
+                        "essay": "",
+                        "practical": "80%",
+                        "interview": ""
+                      },
+                      "note": "A·B·C 실기 유형 중 택1 응시"
+                    },
+                    {
+                      "title": "특별전형",
+                      "name": "면접",
+                      "short": "수시1 면접",
+                      "quota": "50명 (학부 통합)",
+                      "apply": {
+                        "start": "",
+                        "end": "",
+                        "note": ""
+                      },
+                      "competition": {
+                        "year": "",
+                        "rate": "",
+                        "note": "입학처 공식 2026학년도 입시결과 확인 필요"
+                      },
+                      "stages": [
+                        {
+                          "label": "면접고사",
+                          "method": "학생부 40% + 면접 60% 일괄합산",
+                          "examDate": "2026-10-20",
+                          "examEnd": "2026-10-23",
+                          "announce": "2026-11-09",
+                          "kind": "면접",
+                          "ratio": {
+                            "document": "",
+                            "grade": "",
+                            "gradeType": "",
+                            "attendance": "",
+                            "essay": "",
+                            "practical": "",
+                            "interview": ""
+                          },
+                          "note": "면접 예약 2026-10-13 / 세부 일정 공지 2026-10-15"
+                        }
+                      ],
+                      "process": "학생부 교과 40%(최우수 1개 학기) + 면접고사 60% 일괄합산",
+                      "ratio": {
+                        "document": "",
+                        "grade": "40%",
+                        "gradeType": "교과",
+                        "attendance": "",
+                        "essay": "",
+                        "practical": "",
+                        "interview": "60%"
+                      },
+                      "note": "비실기 면접 전형 (지원동기, 전공 관심도, 태도 등 평가)"
+                    }
+                  ]
+                },
+                {
+                  "round": 2,
+                  "label": "수시 2차",
+                  "reference": false,
+                  "quota": "50명 (학부 통합)",
+                  "apply": {
+                    "start": "2026-11-11",
+                    "end": "2026-11-25",
+                    "note": "서류제출 2026-11-11~2026-12-01 17:00 / 면접 예약 2026-12-01 10:00~17:00"
+                  },
+                  "announce": "2026-12-18",
+                  "note": "디자인학부 수시 2차는 실기고사 미실시(면접고사만 실시). 문서등록 2026-12-21~2026-12-23.",
+                  "types": [
+                    {
+                      "title": "일반전형",
+                      "name": "면접",
+                      "short": "수시2 면접",
+                      "quota": "50명 (학부 통합)",
+                      "apply": {
+                        "start": "",
+                        "end": "",
+                        "note": ""
+                      },
+                      "competition": {
+                        "year": "",
+                        "rate": "",
+                        "note": "입학처 공식 2026학년도 입시결과 확인 필요"
+                      },
+                      "stages": [
+                        {
+                          "label": "면접고사",
+                          "method": "학생부 40% + 면접 60% 일괄합산",
+                          "examDate": "2026-12-10",
+                          "examEnd": "2026-12-12",
+                          "announce": "2026-12-18",
+                          "kind": "면접",
+                          "ratio": {
+                            "document": "",
+                            "grade": "",
+                            "gradeType": "",
+                            "attendance": "",
+                            "essay": "",
+                            "practical": "",
+                            "interview": ""
+                          },
+                          "note": "면접 예약 2026-12-01 / 비실기 구술 면접"
+                        }
+                      ],
+                      "process": "학생부 교과 40%(최우수 1개 학기) + 면접고사 60% 일괄합산",
+                      "ratio": {
+                        "document": "",
+                        "grade": "40%",
+                        "gradeType": "교과",
+                        "attendance": "",
+                        "essay": "",
+                        "practical": "",
+                        "interview": "60%"
+                      },
+                      "note": "수시 2차 디자인학부는 실기 없이 면접으로만 선발 (수시 1차 이월 인원 반영)"
+                    }
+                  ]
+                }
+              ]
+            },
+            "jeongsi": {
+              "reference": false,
+              "quota": "110명 (학부 통합)",
+              "apply": {
+                "start": "2027-01-04",
+                "end": "2027-01-20",
+                "note": "서류제출 2027-01-04~2027-01-23 17:00 / 실기 예약 2027-01-23 10:00~17:00"
+              },
+              "announce": "2027-02-05",
+              "note": "디자인학부 4개 전공 통합 모집. 수시 미충원 이월 인원 반영. 실기고사 일정 공지 2027-01-25.",
+              "types": [
+                {
+                  "title": "실기전형",
+                  "name": "일반전형",
+                  "short": "정시 실기",
+                  "gun": "",
+                  "quota": "110명 (학부 통합)",
+                  "apply": {
+                    "start": "",
+                    "end": "",
+                    "note": ""
+                  },
+                  "competition": {
+                    "year": "",
+                    "rate": "",
+                    "note": "입학처 공식 2026학년도 입시결과 확인 필요"
+                  },
+                  "stages": [
+                    {
+                      "label": "실기고사",
+                      "method": "수능 10% + 학생부 10% + 실기 80% 일괄합산",
+                      "examDate": "2027-01-27",
+                      "examEnd": "2027-01-30",
+                      "announce": "2027-02-05",
+                      "kind": "실기",
+                      "ratio": {
+                        "suneung": "",
+                        "document": "",
+                        "grade": "",
+                        "gradeType": "",
+                        "attendance": "",
+                        "essay": "",
+                        "practical": "",
+                        "interview": ""
+                      },
+                      "note": "고사 예약 2027-01-23 / 일정 공지 2027-01-25 / 4절지·4시간"
+                    }
+                  ],
+                  "process": "수능 10% + 학생부 교과 10% + 실기고사 80% 일괄합산",
+                  "ratio": {
+                    "suneung": "10%",
+                    "document": "",
+                    "grade": "10%",
+                    "gradeType": "교과",
+                    "attendance": "",
+                    "essay": "",
+                    "practical": "80%",
+                    "interview": ""
+                  },
+                  "note": "최종 정시 모집인원은 수시 이월 인원 확정 후 입학처 공지 확인 필요",
+                  "category": "실기",
+                  "description": "실기 비중이 80%인 실기 중심 정시 일반전형으로, 원서 접수 시 A·B·C 실기 유형 중 하나를 선택해 응시합니다."
+                }
+              ]
+            },
+            "etc": []
+          }
+        },
+        {
+          "name": "디자인학부 디지털콘텐츠디자인전공",
+          "short": "디지털콘텐츠",
+          "quota": "320명 (디자인학부 통합)",
+          "category": [],
+          "admission": {
+            "admissionUrl": "https://www.bau.ac.kr/admission/index.do",
+            "track": [
+              "실기",
+              "비실기"
+            ],
+            "process": "디자인학부 4개 전공 통합 선발. 수시 1차 실기(80%)/면접(60%), 수시 2차 면접(60%), 정시 실기(80%)",
+            "practical": "원서 접수 시 A·B·C 유형 중 택1 응시 (A유형: 기초디자인·발상과표현·상황표현 / B유형: 정밀묘사 등 / C유형: 인물수채화 등). 4절지(대학 제공), 4시간, 화판 및 채색·필기도구 개인 지참(참고자료·전자기기 금지).",
+            "note": "웹·모바일 앱 디자인, UI/UX, 뉴미디어·디지털 콘텐츠 제작 중심 전공. 디자인학부 4개 전공 통합 모집 후 입학하여 세부 전공 선택. 학생부는 고교 최우수 1개 학기 전 과목(7과목 이상 이수) 교과 100% 반영(비교과 미반영).",
+            "susi": {
+              "reference": false,
+              "quota": "200명 (학부 통합)",
+              "note": "디자인학부 4개 전공 통합 정원(수시 1차 150명 + 수시 2차 50명, 정원외 별도). 수시 1차 미충원 인원은 수시 2차로 이월.",
+              "rounds": [
+                {
+                  "round": 1,
+                  "label": "수시 1차",
+                  "reference": false,
+                  "quota": "150명 (학부 통합)",
+                  "apply": {
+                    "start": "2026-09-07",
+                    "end": "2026-09-30",
+                    "note": "서류제출 2026-09-07~2026-10-13 17:00 / 실기·면접 예약 2026-10-13 10:00~17:00"
+                  },
+                  "announce": "2026-11-09",
+                  "note": "실기·면접 세부 일정 공지 2026-10-15. 정원외 특별전형 별도 모집.",
+                  "types": [
+                    {
+                      "title": "일반전형",
+                      "name": "실기",
+                      "short": "수시1 실기",
+                      "quota": "100명 (학부 통합)",
+                      "apply": {
+                        "start": "",
+                        "end": "",
+                        "note": ""
+                      },
+                      "competition": {
+                        "year": "",
+                        "rate": "",
+                        "note": "입학처 공식 2026학년도 입시결과 확인 필요"
+                      },
+                      "stages": [
+                        {
+                          "label": "실기고사",
+                          "method": "학생부 20% + 실기 80% 일괄합산",
+                          "examDate": "2026-10-20",
+                          "examEnd": "2026-10-23",
+                          "announce": "2026-11-09",
+                          "kind": "실기",
+                          "ratio": {
+                            "document": "",
+                            "grade": "",
+                            "gradeType": "",
+                            "attendance": "",
+                            "essay": "",
+                            "practical": "",
+                            "interview": ""
+                          },
+                          "note": "고사 예약 2026-10-13 / 일정 공지 2026-10-15 / 4절지·4시간"
+                        }
+                      ],
+                      "process": "학생부 교과 20%(최우수 1개 학기) + 실기고사 80% 일괄합산",
+                      "ratio": {
+                        "document": "",
+                        "grade": "20%",
+                        "gradeType": "교과",
+                        "attendance": "",
+                        "essay": "",
+                        "practical": "80%",
+                        "interview": ""
+                      },
+                      "note": "A·B·C 실기 유형 중 택1 응시"
+                    },
+                    {
+                      "title": "특별전형",
+                      "name": "면접",
+                      "short": "수시1 면접",
+                      "quota": "50명 (학부 통합)",
+                      "apply": {
+                        "start": "",
+                        "end": "",
+                        "note": ""
+                      },
+                      "competition": {
+                        "year": "",
+                        "rate": "",
+                        "note": "입학처 공식 2026학년도 입시결과 확인 필요"
+                      },
+                      "stages": [
+                        {
+                          "label": "면접고사",
+                          "method": "학생부 40% + 면접 60% 일괄합산",
+                          "examDate": "2026-10-20",
+                          "examEnd": "2026-10-23",
+                          "announce": "2026-11-09",
+                          "kind": "면접",
+                          "ratio": {
+                            "document": "",
+                            "grade": "",
+                            "gradeType": "",
+                            "attendance": "",
+                            "essay": "",
+                            "practical": "",
+                            "interview": ""
+                          },
+                          "note": "면접 예약 2026-10-13 / 세부 일정 공지 2026-10-15"
+                        }
+                      ],
+                      "process": "학생부 교과 40%(최우수 1개 학기) + 면접고사 60% 일괄합산",
+                      "ratio": {
+                        "document": "",
+                        "grade": "40%",
+                        "gradeType": "교과",
+                        "attendance": "",
+                        "essay": "",
+                        "practical": "",
+                        "interview": "60%"
+                      },
+                      "note": "비실기 면접 전형 (지원동기, 전공 관심도, 태도 등 평가)"
+                    }
+                  ]
+                },
+                {
+                  "round": 2,
+                  "label": "수시 2차",
+                  "reference": false,
+                  "quota": "50명 (학부 통합)",
+                  "apply": {
+                    "start": "2026-11-11",
+                    "end": "2026-11-25",
+                    "note": "서류제출 2026-11-11~2026-12-01 17:00 / 면접 예약 2026-12-01 10:00~17:00"
+                  },
+                  "announce": "2026-12-18",
+                  "note": "디자인학부 수시 2차는 실기고사 미실시(면접고사만 실시). 문서등록 2026-12-21~2026-12-23.",
+                  "types": [
+                    {
+                      "title": "일반전형",
+                      "name": "면접",
+                      "short": "수시2 면접",
+                      "quota": "50명 (학부 통합)",
+                      "apply": {
+                        "start": "",
+                        "end": "",
+                        "note": ""
+                      },
+                      "competition": {
+                        "year": "",
+                        "rate": "",
+                        "note": "입학처 공식 2026학년도 입시결과 확인 필요"
+                      },
+                      "stages": [
+                        {
+                          "label": "면접고사",
+                          "method": "학생부 40% + 면접 60% 일괄합산",
+                          "examDate": "2026-12-10",
+                          "examEnd": "2026-12-12",
+                          "announce": "2026-12-18",
+                          "kind": "면접",
+                          "ratio": {
+                            "document": "",
+                            "grade": "",
+                            "gradeType": "",
+                            "attendance": "",
+                            "essay": "",
+                            "practical": "",
+                            "interview": ""
+                          },
+                          "note": "면접 예약 2026-12-01 / 비실기 구술 면접"
+                        }
+                      ],
+                      "process": "학생부 교과 40%(최우수 1개 학기) + 면접고사 60% 일괄합산",
+                      "ratio": {
+                        "document": "",
+                        "grade": "40%",
+                        "gradeType": "교과",
+                        "attendance": "",
+                        "essay": "",
+                        "practical": "",
+                        "interview": "60%"
+                      },
+                      "note": "수시 2차 디자인학부는 실기 없이 면접으로만 선발 (수시 1차 이월 인원 반영)"
+                    }
+                  ]
+                }
+              ]
+            },
+            "jeongsi": {
+              "reference": false,
+              "quota": "110명 (학부 통합)",
+              "apply": {
+                "start": "2027-01-04",
+                "end": "2027-01-20",
+                "note": "서류제출 2027-01-04~2027-01-23 17:00 / 실기 예약 2027-01-23 10:00~17:00"
+              },
+              "announce": "2027-02-05",
+              "note": "디자인학부 4개 전공 통합 모집. 수시 미충원 이월 인원 반영. 실기고사 일정 공지 2027-01-25.",
+              "types": [
+                {
+                  "title": "실기전형",
+                  "name": "일반전형",
+                  "short": "정시 실기",
+                  "gun": "",
+                  "quota": "110명 (학부 통합)",
+                  "apply": {
+                    "start": "",
+                    "end": "",
+                    "note": ""
+                  },
+                  "competition": {
+                    "year": "",
+                    "rate": "",
+                    "note": "입학처 공식 2026학년도 입시결과 확인 필요"
+                  },
+                  "stages": [
+                    {
+                      "label": "실기고사",
+                      "method": "수능 10% + 학생부 10% + 실기 80% 일괄합산",
+                      "examDate": "2027-01-27",
+                      "examEnd": "2027-01-30",
+                      "announce": "2027-02-05",
+                      "kind": "실기",
+                      "ratio": {
+                        "suneung": "",
+                        "document": "",
+                        "grade": "",
+                        "gradeType": "",
+                        "attendance": "",
+                        "essay": "",
+                        "practical": "",
+                        "interview": ""
+                      },
+                      "note": "고사 예약 2027-01-23 / 일정 공지 2027-01-25 / 4절지·4시간"
+                    }
+                  ],
+                  "process": "수능 10% + 학생부 교과 10% + 실기고사 80% 일괄합산",
+                  "ratio": {
+                    "suneung": "10%",
+                    "document": "",
+                    "grade": "10%",
+                    "gradeType": "교과",
+                    "attendance": "",
+                    "essay": "",
+                    "practical": "80%",
+                    "interview": ""
+                  },
+                  "note": "최종 정시 모집인원은 수시 이월 인원 확정 후 입학처 공지 확인 필요",
+                  "category": "실기",
+                  "description": "실기 비중이 80%인 실기 중심 정시 일반전형으로, 원서 접수 시 A·B·C 실기 유형 중 하나를 선택해 응시합니다."
+                }
+              ]
+            },
+            "etc": []
+          }
+        },
+        {
+          "name": "디자인학부 일러스트레이션전공",
+          "short": "일러스트",
+          "quota": "320명 (디자인학부 통합)",
+          "category": [],
+          "admission": {
+            "admissionUrl": "https://www.bau.ac.kr/admission/index.do",
+            "track": [
+              "실기",
+              "비실기"
+            ],
+            "process": "디자인학부 4개 전공 통합 선발. 수시 1차 실기(80%)/면접(60%), 수시 2차 면접(60%), 정시 실기(80%)",
+            "practical": "원서 접수 시 A·B·C 유형 중 택1 응시 (A유형: 기초디자인·발상과표현·상황표현 / B유형: 정밀묘사 등 / C유형: 인물수채화 등). 4절지(대학 제공), 4시간, 화판 및 채색·필기도구 개인 지참(참고자료·전자기기 금지).",
+            "note": "2026학년도 신설 전공(전통 드로잉·디지털 아트웍·시각 일러스트레이션 중심). 디자인학부 4개 전공 통합 모집 후 입학하여 세부 전공 선택. 학생부는 고교 최우수 1개 학기 전 과목(7과목 이상 이수) 교과 100% 반영(비교과 미반영).",
+            "susi": {
+              "reference": false,
+              "quota": "200명 (학부 통합)",
+              "note": "디자인학부 4개 전공 통합 정원(수시 1차 150명 + 수시 2차 50명, 정원외 별도). 수시 1차 미충원 인원은 수시 2차로 이월.",
+              "rounds": [
+                {
+                  "round": 1,
+                  "label": "수시 1차",
+                  "reference": false,
+                  "quota": "150명 (학부 통합)",
+                  "apply": {
+                    "start": "2026-09-07",
+                    "end": "2026-09-30",
+                    "note": "서류제출 2026-09-07~2026-10-13 17:00 / 실기·면접 예약 2026-10-13 10:00~17:00"
+                  },
+                  "announce": "2026-11-09",
+                  "note": "실기·면접 세부 일정 공지 2026-10-15. 정원외 특별전형 별도 모집.",
+                  "types": [
+                    {
+                      "title": "일반전형",
+                      "name": "실기",
+                      "short": "수시1 실기",
+                      "quota": "100명 (학부 통합)",
+                      "apply": {
+                        "start": "",
+                        "end": "",
+                        "note": ""
+                      },
+                      "competition": {
+                        "year": "",
+                        "rate": "",
+                        "note": "입학처 공식 2026학년도 입시결과 확인 필요"
+                      },
+                      "stages": [
+                        {
+                          "label": "실기고사",
+                          "method": "학생부 20% + 실기 80% 일괄합산",
+                          "examDate": "2026-10-20",
+                          "examEnd": "2026-10-23",
+                          "announce": "2026-11-09",
+                          "kind": "실기",
+                          "ratio": {
+                            "document": "",
+                            "grade": "",
+                            "gradeType": "",
+                            "attendance": "",
+                            "essay": "",
+                            "practical": "",
+                            "interview": ""
+                          },
+                          "note": "고사 예약 2026-10-13 / 일정 공지 2026-10-15 / 4절지·4시간"
+                        }
+                      ],
+                      "process": "학생부 교과 20%(최우수 1개 학기) + 실기고사 80% 일괄합산",
+                      "ratio": {
+                        "document": "",
+                        "grade": "20%",
+                        "gradeType": "교과",
+                        "attendance": "",
+                        "essay": "",
+                        "practical": "80%",
+                        "interview": ""
+                      },
+                      "note": "A·B·C 실기 유형 중 택1 응시"
+                    },
+                    {
+                      "title": "특별전형",
+                      "name": "면접",
+                      "short": "수시1 면접",
+                      "quota": "50명 (학부 통합)",
+                      "apply": {
+                        "start": "",
+                        "end": "",
+                        "note": ""
+                      },
+                      "competition": {
+                        "year": "",
+                        "rate": "",
+                        "note": "입학처 공식 2026학년도 입시결과 확인 필요"
+                      },
+                      "stages": [
+                        {
+                          "label": "면접고사",
+                          "method": "학생부 40% + 면접 60% 일괄합산",
+                          "examDate": "2026-10-20",
+                          "examEnd": "2026-10-23",
+                          "announce": "2026-11-09",
+                          "kind": "면접",
+                          "ratio": {
+                            "document": "",
+                            "grade": "",
+                            "gradeType": "",
+                            "attendance": "",
+                            "essay": "",
+                            "practical": "",
+                            "interview": ""
+                          },
+                          "note": "면접 예약 2026-10-13 / 세부 일정 공지 2026-10-15"
+                        }
+                      ],
+                      "process": "학생부 교과 40%(최우수 1개 학기) + 면접고사 60% 일괄합산",
+                      "ratio": {
+                        "document": "",
+                        "grade": "40%",
+                        "gradeType": "교과",
+                        "attendance": "",
+                        "essay": "",
+                        "practical": "",
+                        "interview": "60%"
+                      },
+                      "note": "비실기 면접 전형 (지원동기, 전공 관심도, 태도 등 평가)"
+                    }
+                  ]
+                },
+                {
+                  "round": 2,
+                  "label": "수시 2차",
+                  "reference": false,
+                  "quota": "50명 (학부 통합)",
+                  "apply": {
+                    "start": "2026-11-11",
+                    "end": "2026-11-25",
+                    "note": "서류제출 2026-11-11~2026-12-01 17:00 / 면접 예약 2026-12-01 10:00~17:00"
+                  },
+                  "announce": "2026-12-18",
+                  "note": "디자인학부 수시 2차는 실기고사 미실시(면접고사만 실시). 문서등록 2026-12-21~2026-12-23.",
+                  "types": [
+                    {
+                      "title": "일반전형",
+                      "name": "면접",
+                      "short": "수시2 면접",
+                      "quota": "50명 (학부 통합)",
+                      "apply": {
+                        "start": "",
+                        "end": "",
+                        "note": ""
+                      },
+                      "competition": {
+                        "year": "",
+                        "rate": "",
+                        "note": "입학처 공식 2026학년도 입시결과 확인 필요"
+                      },
+                      "stages": [
+                        {
+                          "label": "면접고사",
+                          "method": "학생부 40% + 면접 60% 일괄합산",
+                          "examDate": "2026-12-10",
+                          "examEnd": "2026-12-12",
+                          "announce": "2026-12-18",
+                          "kind": "면접",
+                          "ratio": {
+                            "document": "",
+                            "grade": "",
+                            "gradeType": "",
+                            "attendance": "",
+                            "essay": "",
+                            "practical": "",
+                            "interview": ""
+                          },
+                          "note": "면접 예약 2026-12-01 / 비실기 구술 면접"
+                        }
+                      ],
+                      "process": "학생부 교과 40%(최우수 1개 학기) + 면접고사 60% 일괄합산",
+                      "ratio": {
+                        "document": "",
+                        "grade": "40%",
+                        "gradeType": "교과",
+                        "attendance": "",
+                        "essay": "",
+                        "practical": "",
+                        "interview": "60%"
+                      },
+                      "note": "수시 2차 디자인학부는 실기 없이 면접으로만 선발 (수시 1차 이월 인원 반영)"
+                    }
+                  ]
+                }
+              ]
+            },
+            "jeongsi": {
+              "reference": false,
+              "quota": "110명 (학부 통합)",
+              "apply": {
+                "start": "2027-01-04",
+                "end": "2027-01-20",
+                "note": "서류제출 2027-01-04~2027-01-23 17:00 / 실기 예약 2027-01-23 10:00~17:00"
+              },
+              "announce": "2027-02-05",
+              "note": "디자인학부 4개 전공 통합 모집. 수시 미충원 이월 인원 반영. 실기고사 일정 공지 2027-01-25.",
+              "types": [
+                {
+                  "title": "실기전형",
+                  "name": "일반전형",
+                  "short": "정시 실기",
+                  "gun": "",
+                  "quota": "110명 (학부 통합)",
+                  "apply": {
+                    "start": "",
+                    "end": "",
+                    "note": ""
+                  },
+                  "competition": {
+                    "year": "",
+                    "rate": "",
+                    "note": "입학처 공식 2026학년도 입시결과 확인 필요"
+                  },
+                  "stages": [
+                    {
+                      "label": "실기고사",
+                      "method": "수능 10% + 학생부 10% + 실기 80% 일괄합산",
+                      "examDate": "2027-01-27",
+                      "examEnd": "2027-01-30",
+                      "announce": "2027-02-05",
+                      "kind": "실기",
+                      "ratio": {
+                        "suneung": "",
+                        "document": "",
+                        "grade": "",
+                        "gradeType": "",
+                        "attendance": "",
+                        "essay": "",
+                        "practical": "",
+                        "interview": ""
+                      },
+                      "note": "고사 예약 2027-01-23 / 일정 공지 2027-01-25 / 4절지·4시간"
+                    }
+                  ],
+                  "process": "수능 10% + 학생부 교과 10% + 실기고사 80% 일괄합산",
+                  "ratio": {
+                    "suneung": "10%",
+                    "document": "",
+                    "grade": "10%",
+                    "gradeType": "교과",
+                    "attendance": "",
+                    "essay": "",
+                    "practical": "80%",
+                    "interview": ""
+                  },
+                  "note": "최종 정시 모집인원은 수시 이월 인원 확정 후 입학처 공지 확인 필요",
+                  "category": "실기",
+                  "description": "실기 비중이 80%인 실기 중심 정시 일반전형으로, 원서 접수 시 A·B·C 실기 유형 중 하나를 선택해 응시합니다."
+                }
+              ]
+            },
+            "etc": []
+          }
+        },
         {
           "name": "영상학부 만화애니메이션전공",
           "short": "만화애니메이션전공",
@@ -6456,7 +7496,7 @@
           }
         },
           {
-      "name": "게임그래픽디자인전공",
+      "name": "영상학부 게임그래픽디자인전공",
       "short": "게임그래픽",
       "quota": "",
       "category": [
@@ -6817,7 +7857,7 @@
       }
     },
     {
-      "name": "영상미디어전공",
+      "name": "영상학부 영상미디어전공",
       "short": "영상미디어",
       "quota": "",
       "category": [],
