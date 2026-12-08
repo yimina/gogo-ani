@@ -8214,6 +8214,365 @@
         },
         "etc": []
       }
+    },
+      {
+      "name": "영상학부 영화콘텐츠전공",
+      "short": "영화콘텐츠",
+      "quota": "",
+      "category": [],
+      "admission": {
+        "admissionUrl": "https://www.bau.ac.kr/admission/index.do",
+        "track": [
+          "실기",
+          "비실기"
+        ],
+        "process": "수시 1·2차: 실기전형(학생부 20% + 실기 80%), 면접전형 / 정시: 실기전형(학생부 10% + 수능 10% + 실기 80%), 면접전형(학생부 20% + 수능 20% + 면접 60%)",
+        "practical": "A유형(기초디자인 또는 상황표현 / 4절, 4시간), B유형(스토리보드·콘티 및 시놉시스), C유형(이야기구성·스토리텔링) 중 택1",
+        "note": "영상학부 소속. 영상미디어전공과 영상학부 통합 단위로 모집(두 전공 합산 정원 내 약 190명 규모)하므로 단독 정원은 미입력 상태. 학생부는 최우수 1개 학기 전 과목 반영(비교과 미반영).",
+        "susi": {
+          "reference": false,
+          "quota": "",
+          "note": "영상미디어·영화콘텐츠전공 통합 모집. 전형별 최종 모집인원은 입학처 모집요강 확인 필요.",
+          "rounds": [
+            {
+              "round": 1,
+              "label": "수시 1차",
+              "reference": false,
+              "quota": "",
+              "apply": {
+                "start": "2026-09-07",
+                "end": "2026-09-30",
+                "note": "인터넷 접수"
+              },
+              "announce": "2026-11-09",
+              "note": "최초합격자 발표 2026-11-09 10:00 예정",
+              "types": [
+                {
+                  "title": "실기전형",
+                  "name": "일반전형(실기)",
+                  "short": "수시1 실기",
+                  "quota": "",
+                  "apply": {
+                    "start": "",
+                    "end": "",
+                    "note": ""
+                  },
+                  "competition": {
+                    "year": "2026학년도",
+                    "rate": "6.95 : 1",
+                    "note": "영상학부(영상미디어·영화콘텐츠 통합) 실기전형 기준"
+                  },
+                  "stages": [
+                    {
+                      "label": "실기고사",
+                      "method": "A유형(기초디자인·상황표현), B유형(스토리보드), C유형(이야기구성) 중 택1",
+                      "examDate": "2026-10-20",
+                      "examEnd": "2026-10-23",
+                      "announce": "2026-11-09",
+                      "kind": "실기",
+                      "ratio": {
+                        "document": "",
+                        "grade": "",
+                        "gradeType": "",
+                        "attendance": "",
+                        "essay": "",
+                        "practical": "",
+                        "interview": ""
+                      },
+                      "note": "기간 내 지정일 실시 / 원서접수 시 유형 선택"
+                    }
+                  ],
+                  "process": "학생부 교과 20% + 실기고사 80% 일괄합산 (총점 1,000점 만점)",
+                  "ratio": {
+                    "document": "",
+                    "grade": "20%",
+                    "gradeType": "교과",
+                    "attendance": "",
+                    "essay": "",
+                    "practical": "80%",
+                    "interview": ""
+                  },
+                  "note": "학생부 최우수 1개 학기 전 과목 반영 (비교과 미반영)"
+                },
+                {
+                  "title": "면접전형",
+                  "name": "일반전형(면접)",
+                  "short": "수시1 면접",
+                  "quota": "",
+                  "apply": {
+                    "start": "",
+                    "end": "",
+                    "note": ""
+                  },
+                  "competition": {
+                    "year": "2026학년도",
+                    "rate": "11.39 : 1",
+                    "note": "영상학부(영상미디어·영화콘텐츠 통합) 44명 모집 / 501명 지원 기준"
+                  },
+                  "stages": [
+                    {
+                      "label": "면접고사",
+                      "method": "공통 면접 문항 기반 구술면접 (전공 적성·일반상식·가치관·인성 평가)",
+                      "examDate": "2026-10-20",
+                      "examEnd": "2026-10-23",
+                      "announce": "2026-11-09",
+                      "kind": "면접",
+                      "ratio": {
+                        "document": "",
+                        "grade": "",
+                        "gradeType": "",
+                        "attendance": "",
+                        "essay": "",
+                        "practical": "",
+                        "interview": ""
+                      },
+                      "note": "기간 내 지정일 실시 / 면접 결시 시 불합격 처리"
+                    }
+                  ],
+                  "process": "학생부 + 면접고사 일괄합산 (세부 반영비율은 최종 요강 확인 필요)",
+                  "ratio": {
+                    "document": "",
+                    "grade": "",
+                    "gradeType": "교과",
+                    "attendance": "",
+                    "essay": "",
+                    "practical": "",
+                    "interview": ""
+                  },
+                  "note": "비실기 전형 / 구술면접 실시"
+                }
+              ]
+            },
+            {
+              "round": 2,
+              "label": "수시 2차",
+              "reference": false,
+              "quota": "",
+              "apply": {
+                "start": "2026-11-11",
+                "end": "2026-11-25",
+                "note": "인터넷 접수"
+              },
+              "announce": "2026-12-18",
+              "note": "실기·면접 예약 2026-12-01 예정 / 최초합격자 발표 2026-12-18 10:00 예정",
+              "types": [
+                {
+                  "title": "실기전형",
+                  "name": "일반전형(실기)",
+                  "short": "수시2 실기",
+                  "quota": "",
+                  "apply": {
+                    "start": "",
+                    "end": "",
+                    "note": ""
+                  },
+                  "competition": {
+                    "year": "2026학년도",
+                    "rate": "9.32 : 1",
+                    "note": "영상학부(영상미디어·영화콘텐츠 통합) 실기전형 기준"
+                  },
+                  "stages": [
+                    {
+                      "label": "실기고사",
+                      "method": "A유형(기초디자인·상황표현), B유형(스토리보드), C유형(이야기구성) 중 택1",
+                      "examDate": "2026-12-10",
+                      "examEnd": "2026-12-12",
+                      "announce": "2026-12-18",
+                      "kind": "실기",
+                      "ratio": {
+                        "document": "",
+                        "grade": "",
+                        "gradeType": "",
+                        "attendance": "",
+                        "essay": "",
+                        "practical": "",
+                        "interview": ""
+                      },
+                      "note": "기간 내 지정일 실시"
+                    }
+                  ],
+                  "process": "학생부 교과 20% + 실기고사 80% 일괄합산 (총점 1,000점 만점)",
+                  "ratio": {
+                    "document": "",
+                    "grade": "20%",
+                    "gradeType": "교과",
+                    "attendance": "",
+                    "essay": "",
+                    "practical": "80%",
+                    "interview": ""
+                  },
+                  "note": "학생부 최우수 1개 학기 전 과목 반영 (비교과 미반영)"
+                },
+                {
+                  "title": "면접전형",
+                  "name": "일반전형(면접)",
+                  "short": "수시2 면접",
+                  "quota": "",
+                  "apply": {
+                    "start": "",
+                    "end": "",
+                    "note": ""
+                  },
+                  "competition": {
+                    "year": "",
+                    "rate": "",
+                    "note": ""
+                  },
+                  "stages": [
+                    {
+                      "label": "면접고사",
+                      "method": "공통 면접 문항 기반 구술면접 (전공 적성·일반상식·가치관·인성 평가)",
+                      "examDate": "2026-12-10",
+                      "examEnd": "2026-12-12",
+                      "announce": "2026-12-18",
+                      "kind": "면접",
+                      "ratio": {
+                        "document": "",
+                        "grade": "",
+                        "gradeType": "",
+                        "attendance": "",
+                        "essay": "",
+                        "practical": "",
+                        "interview": ""
+                      },
+                      "note": "기간 내 지정일 실시 / 면접 결시 시 불합격 처리"
+                    }
+                  ],
+                  "process": "학생부 + 면접고사 일괄합산 (세부 반영비율은 최종 요강 확인 필요)",
+                  "ratio": {
+                    "document": "",
+                    "grade": "",
+                    "gradeType": "교과",
+                    "attendance": "",
+                    "essay": "",
+                    "practical": "",
+                    "interview": ""
+                  },
+                  "note": "비실기 전형 / 구술면접 실시"
+                }
+              ]
+            }
+          ]
+        },
+        "jeongsi": {
+          "reference": false,
+          "quota": "",
+          "apply": {
+            "start": "2027-01-04",
+            "end": "2027-01-20",
+            "note": "인터넷 접수"
+          },
+          "announce": "2027-02-05",
+          "note": "2027학년도 정시모집. 영상미디어·영화콘텐츠전공 통합 모집. 최초합격자 발표 2027-02-05 10:00 예정.",
+          "types": [
+            {
+              "title": "실기전형",
+              "name": "일반전형(실기)",
+              "short": "정시 실기",
+              "gun": "",
+              "quota": "",
+              "apply": {
+                "start": "",
+                "end": "",
+                "note": ""
+              },
+              "competition": {
+                "year": "2026학년도",
+                "rate": "6.09 : 1",
+                "note": "영상학부(영상미디어·영화콘텐츠 통합) 32명 모집 / 195명 지원 기준"
+              },
+              "stages": [
+                {
+                  "label": "실기고사",
+                  "method": "A유형(기초디자인·상황표현), B유형(스토리보드), C유형(이야기구성) 중 택1",
+                  "examDate": "2027-01-27",
+                  "examEnd": "2027-01-30",
+                  "announce": "2027-02-05",
+                  "kind": "실기",
+                  "ratio": {
+                    "suneung": "",
+                    "document": "",
+                    "grade": "",
+                    "gradeType": "",
+                    "attendance": "",
+                    "essay": "",
+                    "practical": "",
+                    "interview": ""
+                  },
+                  "note": "기간 내 지정일 실시"
+                }
+              ],
+              "process": "학생부 10% + 수능 10% + 실기고사 80% 일괄합산 (총점 1,000점 만점)",
+              "ratio": {
+                "suneung": "10%",
+                "document": "",
+                "grade": "10%",
+                "gradeType": "교과",
+                "attendance": "",
+                "essay": "",
+                "practical": "80%",
+                "interview": ""
+              },
+              "note": "실기 비중 80% 중심 선발",
+              "category": "실기",
+              "description": "정시 실기위주 전형으로 학생부 10%, 수능 10%, 실기 80%를 일괄합산하여 선발합니다."
+            },
+            {
+              "title": "면접전형",
+              "name": "일반전형(면접)",
+              "short": "정시 면접",
+              "gun": "",
+              "quota": "",
+              "apply": {
+                "start": "",
+                "end": "",
+                "note": ""
+              },
+              "competition": {
+                "year": "",
+                "rate": "",
+                "note": ""
+              },
+              "stages": [
+                {
+                  "label": "면접고사",
+                  "method": "공통 면접 문항 기반 구술면접",
+                  "examDate": "2027-01-27",
+                  "examEnd": "2027-01-30",
+                  "announce": "2027-02-05",
+                  "kind": "면접",
+                  "ratio": {
+                    "suneung": "",
+                    "document": "",
+                    "grade": "",
+                    "gradeType": "",
+                    "attendance": "",
+                    "essay": "",
+                    "practical": "",
+                    "interview": ""
+                  },
+                  "note": "기간 내 지정일 실시 / 면접 결시 시 불합격 처리"
+                }
+              ],
+              "process": "학생부 20% + 수능 20% + 면접고사 60% 일괄합산 (총점 1,000점 만점)",
+              "ratio": {
+                "suneung": "20%",
+                "document": "",
+                "grade": "20%",
+                "gradeType": "교과",
+                "attendance": "",
+                "essay": "",
+                "practical": "",
+                "interview": "60%"
+              },
+              "note": "비실기 면접 중심 선발",
+              "category": "면접",
+              "description": "정시 면접위주 전형으로 학생부 20%, 수능 20%, 면접 60%를 일괄합산하여 선발합니다."
+            }
+          ]
+        },
+        "etc": []
+      }
     }
     
       ],
