@@ -335,7 +335,7 @@
   .rp-f select, .rp-f textarea, .rp-f input { display: block; width: 100%; margin-top: 5px; padding: 9px 11px; font: inherit; font-size: 14px; font-weight: 400; color: var(--ink); background: #fff; border: 1.5px solid var(--line); border-radius: 8px; box-sizing: border-box; }
   .rp-f textarea { resize: vertical; min-height: 84px; }
   .rp-f select:focus, .rp-f textarea:focus, .rp-f input:focus { outline: 3px solid rgba(47,111,237,.25); border-color: var(--blue); }
-  .rp-hp { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
+  .rp-hp { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; pointer-events: none; }
   .rp-note { margin: 2px 0 12px; font-size: 11.5px; line-height: 1.55; color: var(--sub); }
   .rp-actions { display: flex; justify-content: flex-end; gap: 8px; }
   .rp-ghost, .rp-primary { font: inherit; font-size: 14px; font-weight: 600; padding: 9px 18px; border-radius: 8px; cursor: pointer; }
@@ -637,7 +637,7 @@
     <label class="rp-f">연락받을 이메일 (선택)
       <input id="rpMail" type="email" maxlength="120" placeholder="처리 결과를 알려드릴 때만 사용해요">
     </label>
-    <input id="rpHp" class="rp-hp" type="text" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <input id="rpHp" class="rp-hp" type="text" tabindex="-1" autocomplete="one-time-code" readonly aria-hidden="true">
 
     <p class="rp-note">신고 내용은 관리자가 확인한 뒤 반영돼요. 이메일은 입력하셨을 때만 처리 결과 안내에 사용해요.</p>
     <div class="rp-actions">
@@ -668,7 +668,7 @@
     <label class="rp-f">연락받을 이메일 (선택)
       <input id="adMail" type="email" maxlength="120" placeholder="처리 결과를 알려드릴 때만 사용해요">
     </label>
-    <input id="adHp" class="rp-hp" type="text" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <input id="adHp" class="rp-hp" type="text" tabindex="-1" autocomplete="one-time-code" readonly aria-hidden="true">
     <p class="rp-note">이메일은 입력하셨을 때만 처리 결과 안내에 사용해요.</p>
     <div class="rp-actions">
       <button type="button" class="rp-primary" id="adSend">요청하기</button>
@@ -2203,6 +2203,7 @@ function openReport(id, opener) {
   rpCtx = { school: s.name, dept: dp && dp.name ? dp.name : "" };
   rpOpener = opener || null;
   $rp("rpTarget").textContent = rpCtx.school + (rpCtx.dept ? " · " + rpCtx.dept : "");
+  $rp("rpHp").value = "";
   $rp("rpStatus").textContent = ""; $rp("rpStatus").className = "rp-status";
   $rp("rpSend").disabled = false;
   $rp("reportDlg").showModal();
@@ -2266,12 +2267,13 @@ async function sendReport() {
   if (p.message.length < 5) { rpSay("잘못된 내용을 5자 이상 적어 주세요.", "err"); $rp("rpMsg").focus(); return; }
   if (p.source && !/^https?:\/\//i.test(p.source)) { rpSay("근거 링크는 http:// 또는 https:// 로 시작해야 해요.", "err"); return; }
   if (p.contact && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(p.contact)) { rpSay("이메일 형식을 확인해 주세요.", "err"); return; }
-  if (p.hp) { rpSay("신고가 접수됐어요. 감사합니다!", "ok"); return; }                  // 스팸은 조용히 무시
+  if (p.hp) { const opener = rpOpener; $rp("reportDlg").close(); showDone("신고가 접수되었습니다.", opener); return; } // 스팸은 조용히 무시
   await deliver({
     payload: p, subject: "[정보 오류 신고] " + p.school + (p.dept ? " · " + p.dept : ""), text: reportText(p),
     btn: $rp("rpSend"), say: rpSay,
     okMsg: "신고가 접수됐어요. 확인 후 반영할게요. 감사합니다!", coolMsg: "잠시 후 다시 신고해 주세요. (30초에 1건)",
-    onSent: () => { $rp("rpMsg").value = ""; $rp("rpSrc").value = ""; }
+    onSent: () => { $rp("rpMsg").value = ""; $rp("rpSrc").value = ""; $rp("rpHp").value = ""; },
+    onDelivered: () => { const opener = rpOpener; $rp("reportDlg").close(); showDone("신고가 접수되었습니다.", opener); } // 전송에 성공하면 신고 창을 닫고 완료 팝업을 보여줘요
   });
 }
 
@@ -2297,8 +2299,9 @@ function addText(p) {
           "의견: " + (p.opinion || "-"), "연락처: " + (p.contact || "-")].join("\n");
 }
 
-let doneTimer = null;
-function showDone(msg) {                                          // 완료 팝업: 3초 뒤 자동으로 닫혀요
+let doneTimer = null, doneOpener = null;
+function showDone(msg, opener) {                                  // 완료 팝업: 3초 뒤 자동으로 닫혀요
+  doneOpener = opener || null;
   $rp("doneMsg").textContent = msg;
   clearTimeout(doneTimer);
   $rp("doneDlg").showModal();
@@ -2306,21 +2309,25 @@ function showDone(msg) {                                          // 완료 팝�
   doneTimer = setTimeout(() => { if ($rp("doneDlg").open) $rp("doneDlg").close(); }, 3000);
 }
 $rp("doneOk").onclick = () => $rp("doneDlg").close();
-$rp("doneDlg").addEventListener("close", () => { clearTimeout(doneTimer); const b = $rp("addOpen"); if (b) b.focus({ preventScroll: true }); });
+$rp("doneDlg").addEventListener("close", () => {
+  clearTimeout(doneTimer);
+  if (doneOpener && doneOpener.isConnected) doneOpener.focus({ preventScroll: true });
+  doneOpener = null;
+});
 async function sendAdd() {
   const p = addPayload();
   if (p.univ.length < 2) { adSay("대학명을 입력해 주세요.", "err"); $rp("adUniv").focus(); return; }
   if (p.dept.length < 2) { adSay("학과명을 입력해 주세요.", "err"); $rp("adDept").focus(); return; }
   if (p.contact && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(p.contact)) { adSay("이메일 형식을 확인해 주세요.", "err"); $rp("adMail").focus(); return; }
-  if (p.hp) { closeAdd(); showDone("관리자에게 요청되었습니다."); return; }              // 스팸도 성공처럼 보이게 조용히 무시
+  if (p.hp) { const opener = adOpener || $rp("addOpen"); $rp("addDlg").close(); showDone("관리자에게 요청되었습니다.", opener); return; } // 스팸도 성공처럼 보이게 조용히 무시
   await deliver({
     payload: p, subject: "[대학 추가 요청] " + p.univ + " · " + p.dept, text: addText(p),
     btn: $rp("adSend"), say: adSay,
     okMsg: "요청이 접수됐어요. 확인 후 추가할게요. 감사합니다!", coolMsg: "잠시 후 다시 요청해 주세요. (30초에 1건)",
     failMsg: "전송하지 못했어요. 인터넷 연결을 확인한 뒤 다시 시도해 주세요.",
     noConfigMsg: "요청 접수 주소가 아직 설정되지 않았어요. 관리자에게 문의해 주세요.",
-    onSent: () => { $rp("adUniv").value = ""; $rp("adDept").value = ""; $rp("adOpinion").value = ""; $rp("adMail").value = ""; $rp("adHint").textContent = ""; },
-    onDelivered: () => { closeAdd(); showDone("관리자에게 요청되었습니다."); }         // 전송에 성공하면 요청 창을 닫고 완료 팝업을 보여줘요
+    onSent: () => { $rp("adUniv").value = ""; $rp("adDept").value = ""; $rp("adOpinion").value = ""; $rp("adMail").value = ""; $rp("adHp").value = ""; $rp("adHint").textContent = ""; },
+    onDelivered: () => { const opener = adOpener || $rp("addOpen"); $rp("addDlg").close(); showDone("관리자에게 요청되었습니다.", opener); } // 전송에 성공하면 요청 창을 닫고 완료 팝업을 보여줘요
   });
 }
 $rp("addOpen").onclick = e => openAdd(e.currentTarget);
