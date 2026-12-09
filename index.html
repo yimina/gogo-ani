@@ -665,7 +665,11 @@
     <label class="rp-f">의견 (선택)
       <textarea id="adOpinion" rows="3" maxlength="500" placeholder="추가했으면 하는 이유나 참고할 만한 내용을 적어 주세요."></textarea>
     </label>
+    <label class="rp-f">연락받을 이메일 (선택)
+      <input id="adMail" type="email" maxlength="120" placeholder="처리 결과를 알려드릴 때만 사용해요">
+    </label>
     <input id="adHp" class="rp-hp" type="text" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <p class="rp-note">이메일은 입력하셨을 때만 처리 결과 안내에 사용해요.</p>
     <div class="rp-actions">
       <button type="button" class="rp-primary" id="adSend">요청하기</button>
     </div>
@@ -2271,12 +2275,12 @@ async function sendReport() {
   });
 }
 
-/* ---------- 대학 추가 요청 (대학명 · 학과명 · 의견) ---------- */
+/* ---------- 대학 추가 요청 (대학명 · 학과명 · 의견 · 연락처) ---------- */
 let adOpener = null;
 function adSay(msg, cls) { const el = $rp("adStatus"); el.textContent = msg; el.className = "rp-status " + (cls || ""); }
 function openAdd(opener) {
   adOpener = opener || null;
-  ["adUniv", "adDept", "adOpinion", "adHp"].forEach(id => { $rp(id).value = ""; });
+  ["adUniv", "adDept", "adOpinion", "adMail", "adHp"].forEach(id => { $rp(id).value = ""; });
   $rp("adHint").textContent = ""; adSay("");
   $rp("adSend").disabled = false;
   $rp("addDlg").showModal();
@@ -2284,10 +2288,14 @@ function openAdd(opener) {
 }
 function closeAdd() { $rp("addDlg").close(); if (adOpener) adOpener.focus({ preventScroll: true }); }
 function addPayload() {
-  return { type: "add", univ: $rp("adUniv").value.trim(), dept: $rp("adDept").value.trim(), opinion: $rp("adOpinion").value.trim(),
+  return { type: "add", univ: $rp("adUniv").value.trim(), dept: $rp("adDept").value.trim(),
+           opinion: $rp("adOpinion").value.trim(), contact: $rp("adMail").value.trim(),
            sentAt: new Date().toISOString(), hp: $rp("adHp").value };
 }
-function addText(p) { return ["[대학 추가 요청]", "대학명: " + p.univ, "학과명: " + p.dept, "의견: " + (p.opinion || "-")].join("\n"); }
+function addText(p) {
+  return ["[대학 추가 요청]", "대학명: " + p.univ, "학과명: " + p.dept,
+          "의견: " + (p.opinion || "-"), "연락처: " + (p.contact || "-")].join("\n");
+}
 
 let doneTimer = null;
 function showDone(msg) {                                          // 완료 팝업: 3초 뒤 자동으로 닫혀요
@@ -2303,6 +2311,7 @@ async function sendAdd() {
   const p = addPayload();
   if (p.univ.length < 2) { adSay("대학명을 입력해 주세요.", "err"); $rp("adUniv").focus(); return; }
   if (p.dept.length < 2) { adSay("학과명을 입력해 주세요.", "err"); $rp("adDept").focus(); return; }
+  if (p.contact && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(p.contact)) { adSay("이메일 형식을 확인해 주세요.", "err"); $rp("adMail").focus(); return; }
   if (p.hp) { closeAdd(); showDone("관리자에게 요청되었습니다."); return; }              // 스팸도 성공처럼 보이게 조용히 무시
   await deliver({
     payload: p, subject: "[대학 추가 요청] " + p.univ + " · " + p.dept, text: addText(p),
@@ -2310,7 +2319,7 @@ async function sendAdd() {
     okMsg: "요청이 접수됐어요. 확인 후 추가할게요. 감사합니다!", coolMsg: "잠시 후 다시 요청해 주세요. (30초에 1건)",
     failMsg: "전송하지 못했어요. 인터넷 연결을 확인한 뒤 다시 시도해 주세요.",
     noConfigMsg: "요청 접수 주소가 아직 설정되지 않았어요. 관리자에게 문의해 주세요.",
-    onSent: () => { $rp("adUniv").value = ""; $rp("adDept").value = ""; $rp("adOpinion").value = ""; $rp("adHint").textContent = ""; },
+    onSent: () => { $rp("adUniv").value = ""; $rp("adDept").value = ""; $rp("adOpinion").value = ""; $rp("adMail").value = ""; $rp("adHint").textContent = ""; },
     onDelivered: () => { closeAdd(); showDone("관리자에게 요청되었습니다."); }         // 전송에 성공하면 요청 창을 닫고 완료 팝업을 보여줘요
   });
 }
