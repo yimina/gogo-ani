@@ -42,8 +42,12 @@
   /* 왼쪽 패널 */
   aside { background: var(--panel); border-right: 1px solid var(--line); display: flex; flex-direction: column; min-height: 0; }
   header { padding: 20px 20px 14px; border-bottom: 1px solid var(--line); }
-  h1 { font-family: "Do Hyeon", sans-serif; font-weight: 400; font-size: 30px; margin: 0 0 4px; letter-spacing: .5px; }
+  .head-top { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; margin-bottom: 4px; }
+  h1 { font-family: "Do Hyeon", sans-serif; font-weight: 400; font-size: 30px; margin: 0; letter-spacing: .5px; }
   h1 span { background: linear-gradient(transparent 62%, var(--yellow) 62%); }
+  .fb-btn { font: inherit; font-size: 12px; font-weight: 600; padding: 5px 11px; border-radius: 999px; border: 1.5px solid var(--line); background: #fff; color: var(--ink); cursor: pointer; white-space: nowrap; }
+  .fb-btn:hover { border-color: var(--ink); background: var(--ink); color: #fff; }
+  .fb-btn:focus-visible { outline: 3px solid rgba(47,111,237,.35); outline-offset: 2px; }
   header p { margin: 0 0 14px; font-size: 13px; color: var(--sub); }
   .search {
     width: 100%; padding: 10px 12px; font: inherit; font-size: 14px;
@@ -322,8 +326,8 @@
   .detail .links .rp-btn { margin-left: auto; font: inherit; font-size: 12.5px; padding: 6px 11px; border-radius: 6px; border: 1.5px solid var(--line); background: #fff; color: var(--sub); cursor: pointer; }
   .detail .links .rp-btn:hover { border-color: var(--pink); color: var(--pink); }
   .detail .links .rp-btn:focus-visible { outline: 3px solid rgba(232,51,109,.3); outline-offset: 2px; }
-  #reportDlg, #addDlg { border: 0; border-radius: 16px; padding: 0; width: min(520px, 92vw); max-height: 92vh; box-shadow: 0 12px 40px rgba(20,33,61,.35); color: var(--ink); font-family: inherit; }
-  #reportDlg::backdrop, #addDlg::backdrop { background: rgba(20,33,61,.5); }
+  #reportDlg, #addDlg, #feedbackDlg { border: 0; border-radius: 16px; padding: 0; width: min(520px, 92vw); max-height: 92vh; box-shadow: 0 12px 40px rgba(20,33,61,.35); color: var(--ink); font-family: inherit; }
+  #reportDlg::backdrop, #addDlg::backdrop, #feedbackDlg::backdrop { background: rgba(20,33,61,.5); }
   .rp { padding: 18px 20px 16px; }
   .rp-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 4px; }
   .rp-head h2 { margin: 0; font-family: "Do Hyeon", "Noto Sans KR", sans-serif; font-weight: 400; font-size: 22px; }
@@ -513,7 +517,9 @@
       flex:none; overflow:visible; min-height:0; width:100%;
       padding:15px 16px 13px; background:#fff;
     }
-    aside h1 { font-size:clamp(23px, 6vw, 28px); line-height:1.25; letter-spacing:0; margin-bottom:6px; word-break:keep-all; }
+    aside .head-top { margin-bottom:6px; gap:8px; }
+    aside h1 { font-size:clamp(23px, 6vw, 28px); line-height:1.25; letter-spacing:0; margin-bottom:0; word-break:keep-all; }
+    aside .fb-btn { font-size:11.5px; padding:5px 10px; }
     aside header p { font-size:12px; line-height:1.5; margin-bottom:12px; word-break:keep-all; }
     .search-actions { flex-direction:row; align-items:stretch; gap:8px; }
     .search-actions .search { width:auto; flex:1 1 auto; min-width:0; height:44px; font-size:16px; padding:9px 11px; }
@@ -567,7 +573,10 @@
 <div class="app">
   <aside>
     <header>
-      <h1><span>만애과 입시정보</span></h1>
+      <div class="head-top">
+        <h1><span>만애과 입시정보</span></h1>
+        <button type="button" class="fb-btn" id="fbOpen">💡 기능 추가/수정 요청</button>
+      </div>
       <p>전국 만화·애니메이션·게임·디자인·영상 관련 학과의 입시 일정과 위치를 한눈에 확인하세요</p>
       <div class="search-actions">
         <input id="q" class="search" type="search" placeholder="학교명, 학과, 지역 검색" aria-label="검색">
@@ -674,6 +683,48 @@
       <button type="button" class="rp-primary" id="adSend">요청하기</button>
     </div>
     <p class="rp-status" id="adStatus" role="status" aria-live="polite"></p>
+  </div>
+</dialog>
+
+<dialog id="feedbackDlg" aria-labelledby="fbTitle">
+  <div class="rp">
+    <div class="rp-head">
+      <h2 id="fbTitle">사이트 기능 추가/수정 요청</h2>
+      <button type="button" class="rp-x" id="fbClose" aria-label="닫기">&times;</button>
+    </div>
+    <p class="rp-note" style="margin-top:0">사이트에 추가되었으면 하는 기능이나 개선·수정 의견을 알려 주세요. 관리자가 검토한 뒤 반영해요.</p>
+    <label class="rp-f">요청 유형
+      <select id="fbKind">
+        <option>기능 추가 요청</option>
+        <option>기존 기능 수정·개선</option>
+        <option>화면·사용성(UI/UX) 개선</option>
+        <option>오류·버그 제보</option>
+        <option>기타 의견</option>
+      </select>
+    </label>
+    <label class="rp-f">관련 화면
+      <select id="fbArea">
+        <option>전체 / 공통</option>
+        <option>대시보드</option>
+        <option>지도</option>
+        <option>달력</option>
+        <option>대학 목록 · 검색 · 필터</option>
+        <option>대학 상세 정보</option>
+        <option>기타</option>
+      </select>
+    </label>
+    <label class="rp-f">요청 내용 <em>필수</em>
+      <textarea id="fbMsg" rows="4" maxlength="1000" placeholder="예) 관심 대학만 따로 즐겨찾기해서 비교할 수 있는 기능이 있으면 좋겠어요."></textarea>
+    </label>
+    <label class="rp-f">연락받을 이메일 (선택)
+      <input id="fbMail" type="email" maxlength="120" placeholder="처리 결과를 알려드릴 때만 사용해요">
+    </label>
+    <input id="fbHp" class="rp-hp" type="text" tabindex="-1" autocomplete="one-time-code" readonly aria-hidden="true">
+    <p class="rp-note">이메일은 입력하셨을 때만 처리 결과 안내에 사용해요.</p>
+    <div class="rp-actions">
+      <button type="button" class="rp-primary" id="fbSend">요청하기</button>
+    </div>
+    <p class="rp-status" id="fbStatus" role="status" aria-live="polite"></p>
   </div>
 </dialog>
 
@@ -2339,6 +2390,54 @@ $rp("adUniv").addEventListener("input", () => {                       // 이미 
   const hit = n.length >= 2 && SCHOOLS.find(s => { const b = s.name.replace(/\(.*?\)/g, "").replace(/\s/g, ""); return b.includes(n) || n.includes(b); });
   $rp("adHint").textContent = hit ? "이미 목록에 있는 학교예요(" + hit.name + "). 다른 학과 추가는 학과명을 적어 주시고, 정보 오류는 해당 학교 정보의 「⚑ 정보 오류 신고」 버튼을 눌러 주세요." : "";
 });
+
+/* ---------- 사이트 기능 추가/수정 요청 ---------- */
+let fbOpener = null;
+function fbSay(msg, cls) { const el = $rp("fbStatus"); el.textContent = msg; el.className = "rp-status " + (cls || ""); }
+function openFeedback(opener) {
+  fbOpener = opener || null;
+  ["fbMsg", "fbMail", "fbHp"].forEach(id => { $rp(id).value = ""; });
+  fbSay("");
+  $rp("fbSend").disabled = false;
+  $rp("feedbackDlg").showModal();
+  $rp("fbMsg").focus();
+}
+function closeFeedback() { $rp("feedbackDlg").close(); if (fbOpener) fbOpener.focus({ preventScroll: true }); }
+function feedbackPayload() {
+  return {
+    type: "feedback",
+    kind: $rp("fbKind").value,
+    area: $rp("fbArea").value,
+    message: $rp("fbMsg").value.trim(),
+    contact: $rp("fbMail").value.trim(),
+    page: location.href,
+    sentAt: new Date().toISOString(),
+    hp: $rp("fbHp").value
+  };
+}
+function feedbackText(p) {
+  return ["[사이트 기능 요청]", "요청 유형: " + p.kind, "관련 화면: " + p.area,
+          "내용: " + p.message, "연락처: " + (p.contact || "-"), "페이지: " + p.page].join("\n");
+}
+async function sendFeedback() {
+  const p = feedbackPayload();
+  if (p.message.length < 5) { fbSay("요청 내용을 5자 이상 적어 주세요.", "err"); $rp("fbMsg").focus(); return; }
+  if (p.contact && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(p.contact)) { fbSay("이메일 형식을 확인해 주세요.", "err"); $rp("fbMail").focus(); return; }
+  if (p.hp) { const opener = fbOpener || $rp("fbOpen"); $rp("feedbackDlg").close(); showDone("기능 요청이 접수되었습니다.", opener); return; }
+  await deliver({
+    payload: p, subject: "[사이트 기능 요청] " + p.kind + " · " + p.area, text: feedbackText(p),
+    btn: $rp("fbSend"), say: fbSay,
+    okMsg: "기능 요청이 접수됐어요. 검토 후 반영할게요. 감사합니다!", coolMsg: "잠시 후 다시 요청해 주세요. (30초에 1건)",
+    failMsg: "전송하지 못했어요. 인터넷 연결을 확인한 뒤 다시 시도해 주세요.",
+    noConfigMsg: "요청 접수 주소가 아직 설정되지 않았어요. 관리자에게 문의해 주세요.",
+    onSent: () => { $rp("fbMsg").value = ""; $rp("fbMail").value = ""; $rp("fbHp").value = ""; },
+    onDelivered: () => { const opener = fbOpener || $rp("fbOpen"); $rp("feedbackDlg").close(); showDone("기능 요청이 접수되었습니다.", opener); }
+  });
+}
+$rp("fbOpen").onclick = e => openFeedback(e.currentTarget);
+$rp("fbClose").onclick = closeFeedback;
+$rp("fbSend").onclick = sendFeedback;
+$rp("feedbackDlg").addEventListener("click", e => { if (e.target === $rp("feedbackDlg")) closeFeedback(); });
 
 $rp("list").addEventListener("click", e => {
   const dl = e.target.closest("[data-download-json]");

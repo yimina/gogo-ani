@@ -1,8 +1,8 @@
 /**
- * 대학 정보 오류 신고 + 대학 추가 요청 접수기 (Google Apps Script)
+ * 대학 정보 오류 신고 + 대학 추가 요청 + 사이트 기능 요청 접수기 (Google Apps Script)
  *
- * - 사이트에서 보낸 신고는 "신고" 탭에, 대학 추가 요청은 "추가 요청" 탭에 한 줄씩 쌓고,
- *   관리자에게 메일로 알려줘요.
+ * - 사이트에서 보낸 신고는 "신고" 탭, 대학 추가 요청은 "추가 요청" 탭,
+ *   사이트 기능 추가/수정 요청은 "기능 요청" 탭에 한 줄씩 쌓고 관리자에게 메일로 알려줘요.
  * - 설치 방법은 '신고-접수-설정-가이드.md' 를 보세요.
  */
 
@@ -15,13 +15,18 @@ const ADD_SHEET_NAME = "추가 요청";
 const ADD_STATUS_LIST = ["신규", "검토 중", "추가 완료", "보류"];
 const ADD_HEADERS = ["접수시각", "상태", "대학명", "학과명", "의견", "연락처", "처리 메모"];
 
-const LIMIT = { school: 100, dept: 200, section: 60, message: 1000, source: 300, contact: 120, checked: 20, page: 300, opinion: 500 };
+const FB_SHEET_NAME = "기능 요청";
+const FB_STATUS_LIST = ["신규", "검토 중", "반영 완료", "보류"];
+const FB_HEADERS = ["접수시각", "상태", "요청 유형", "관련 화면", "내용", "연락처", "페이지", "처리 메모"];
+
+const LIMIT = { school: 100, dept: 200, section: 60, message: 1000, source: 300, contact: 120, checked: 20, page: 300, opinion: 500, kind: 60, area: 60 };
 const MAX_PER_HOUR = 100;                  // 시간당 최대 접수 건수 (도배 방지)
 
-/** 처음 한 번만 직접 실행하세요: 두 시트("신고", "추가 요청")의 머리글과 '상태' 드롭다운을 만들어요. */
+/** 처음 한 번만 직접 실행하세요: 세 시트("신고", "추가 요청", "기능 요청")의 머리글과 '상태' 드롭다운을 만들어요. */
 function setup() {
   prepareSheet_(getSheet_(SHEET_NAME), HEADERS, STATUS_LIST);
   prepareSheet_(getSheet_(ADD_SHEET_NAME), ADD_HEADERS, ADD_STATUS_LIST);
+  prepareSheet_(getSheet_(FB_SHEET_NAME), FB_HEADERS, FB_STATUS_LIST);
 }
 function prepareSheet_(sh, headers, statusList) {
   if (sh.getLastRow() === 0) {
@@ -63,6 +68,7 @@ function doPost(e) {
     if (p.hp) return json_({ ok: true });                          // 스팸(숨김 칸에 값이 있으면 무시)
     if (!throttleOk_()) return json_({ ok: false, error: "busy" });
     if (p.type === "add") return handleAdd_(p);                    // 대학 추가 요청
+    if (p.type === "feedback") return handleFeedback_(p);          // 사이트 기능 추가/수정 요청
 
     const message = clean_(p.message, LIMIT.message, true);
     if (message.length < 5) return json_({ ok: false, error: "short" });
@@ -102,6 +108,30 @@ function handleAdd_(p) {
     MailApp.sendEmail(ADMIN_EMAIL, "[대학 추가 요청] " + univ + " · " + dept,
       ["새 대학 추가 요청이 들어왔어요.", "", "대학명: " + univ, "학과명: " + dept, "", "의견:", row[4] || "-", "",
        "연락처: " + (row[5] || "-"), "",
+       "시트에서 상태를 바꿔 처리 현황을 관리하세요:", SpreadsheetApp.getActiveSpreadsheet().getUrl()].join("\n"));
+  } catch (mailErr) { /* 메일 한도를 넘어도 시트에는 이미 기록돼 있어요 */ }
+  return json_({ ok: true });
+}
+
+/** 사이트 기능 추가/수정 요청: 요청 유형·관련 화면·내용·연락처 */
+function handleFeedback_(p) {
+  const message = clean_(p.message, LIMIT.message, true);
+  if (message.length < 5) return json_({ ok: false, error: "short" });
+  const kind = clean_(p.kind, LIMIT.kind) || "기능 추가 요청";
+  const area = clean_(p.area, LIMIT.area) || "전체 / 공통";
+  const row = [new Date(), "신규", kind, area, message, clean_(p.contact, LIMIT.contact), clean_(p.page, LIMIT.page), ""]
+    .map((v, i) => i < 2 ? v : safe_(v));
+  const lock = LockService.getScriptLock();
+  lock.waitLock(10000);
+  try {
+    const sh = getSheet_(FB_SHEET_NAME);
+    if (sh.getLastRow() === 0) prepareSheet_(sh, FB_HEADERS, FB_STATUS_LIST);
+    sh.appendRow(row);
+  } finally { lock.releaseLock(); }
+  try {
+    MailApp.sendEmail(ADMIN_EMAIL, "[사이트 기능 요청] " + kind + " · " + area,
+      ["새 사이트 기능 추가/수정 요청이 들어왔어요.", "", "요청 유형: " + kind, "관련 화면: " + area, "",
+       "내용:", row[4], "", "연락처: " + (row[5] || "-"), "",
        "시트에서 상태를 바꿔 처리 현황을 관리하세요:", SpreadsheetApp.getActiveSpreadsheet().getUrl()].join("\n"));
   } catch (mailErr) { /* 메일 한도를 넘어도 시트에는 이미 기록돼 있어요 */ }
   return json_({ ok: true });
