@@ -585,7 +585,7 @@
       <div class="fhint">※ 여러 개를 함께 선택하면 그중 하나라도 해당하는 학교가 보여요. "수시+정시", "실기+비실기"는 둘 다 있는 학교만 보여요. 전형 정보가 확인되지 않은 학교는 시기·실기 필터를 켜면 숨겨져요.</div>
       </div>
     </header>
-    <div class="countbar"><span id="count"></span><button type="button" class="add-btn" id="addOpen">＋ 대학 추가 요청</button></div>
+    <div class="countbar"><span id="count"></span><button type="button" class="add-btn" id="addOpen">＋ 대학 수정/추가 요청</button></div>
     <div class="list-guide" id="listGuide" aria-hidden="true">대학 목록 · 아래로 스크롤해서 더 보기 ↓</div>
     <div class="list-viewport" id="listViewport">
       <ul id="list" aria-label="대학 목록"></ul>
@@ -651,10 +651,10 @@
 <dialog id="addDlg" aria-labelledby="adTitle">
   <div class="rp">
     <div class="rp-head">
-      <h2 id="adTitle">대학 추가 요청</h2>
+      <h2 id="adTitle">대학 수정/추가 요청</h2>
       <button type="button" class="rp-x" id="adClose" aria-label="닫기">&times;</button>
     </div>
-    <p class="rp-note" style="margin-top:0">목록에 없는 대학·학과를 알려 주세요. 관리자가 확인한 뒤 추가해요.</p>
+    <p class="rp-note" style="margin-top:0">목록에 없는 대학·학과나 수정이 필요한 내용을 알려 주세요. 관리자가 확인한 뒤 반영해요.</p>
     <label class="rp-f">대학명 <em>필수</em>
       <input id="adUniv" type="text" maxlength="100" placeholder="예) 서울예술대학교">
     </label>
@@ -663,7 +663,7 @@
       <input id="adDept" type="text" maxlength="200" placeholder="예) 애니메이션전공">
     </label>
     <label class="rp-f">의견 (선택)
-      <textarea id="adOpinion" rows="3" maxlength="500" placeholder="추가했으면 하는 이유나 참고할 만한 내용을 적어 주세요."></textarea>
+      <textarea id="adOpinion" rows="3" maxlength="500" placeholder="수정·추가했으면 하는 이유나 참고할 만한 내용을 적어 주세요."></textarea>
     </label>
     <input id="adHp" class="rp-hp" type="text" tabindex="-1" autocomplete="off" aria-hidden="true">
     <div class="rp-actions">
@@ -2227,7 +2227,7 @@ function reportText(p) {
 }
 function rpSay(msg, cls) { const el = $rp("rpStatus"); el.textContent = msg; el.className = "rp-status " + (cls || ""); }
 
-// 신고·대학 추가 요청이 함께 쓰는 전송: endpoint(구글 시트) → 없으면 mailto → 둘 다 없으면 안내
+// 신고·대학 수정/추가 요청이 함께 쓰는 전송: endpoint(구글 시트) → 없으면 mailto → 둘 다 없으면 안내
 async function deliver(o) {
   try {                                                                                  // 도배 방지: 30초에 1건
     const last = +localStorage.getItem("reportAt") || 0;
@@ -2271,7 +2271,7 @@ async function sendReport() {
   });
 }
 
-/* ---------- 대학 추가 요청 (대학명 · 학과명 · 의견) ---------- */
+/* ---------- 대학 수정/추가 요청 (대학명 · 학과명 · 의견) ---------- */
 let adOpener = null;
 function adSay(msg, cls) { const el = $rp("adStatus"); el.textContent = msg; el.className = "rp-status " + (cls || ""); }
 function openAdd(opener) {
@@ -2287,7 +2287,7 @@ function addPayload() {
   return { type: "add", univ: $rp("adUniv").value.trim(), dept: $rp("adDept").value.trim(), opinion: $rp("adOpinion").value.trim(),
            sentAt: new Date().toISOString(), hp: $rp("adHp").value };
 }
-function addText(p) { return ["[대학 추가 요청]", "대학명: " + p.univ, "학과명: " + p.dept, "의견: " + (p.opinion || "-")].join("\n"); }
+function addText(p) { return ["[대학 수정/추가 요청]", "대학명: " + p.univ, "학과명: " + p.dept, "의견: " + (p.opinion || "-")].join("\n"); }
 
 let doneTimer = null;
 function showDone(msg) {                                          // 완료 팝업: 3초 뒤 자동으로 닫혀요
@@ -2305,9 +2305,9 @@ async function sendAdd() {
   if (p.dept.length < 2) { adSay("학과명을 입력해 주세요.", "err"); $rp("adDept").focus(); return; }
   if (p.hp) { closeAdd(); showDone("관리자에게 요청되었습니다."); return; }              // 스팸도 성공처럼 보이게 조용히 무시
   await deliver({
-    payload: p, subject: "[대학 추가 요청] " + p.univ + " · " + p.dept, text: addText(p),
+    payload: p, subject: "[대학 수정/추가 요청] " + p.univ + " · " + p.dept, text: addText(p),
     btn: $rp("adSend"), say: adSay,
-    okMsg: "요청이 접수됐어요. 확인 후 추가할게요. 감사합니다!", coolMsg: "잠시 후 다시 요청해 주세요. (30초에 1건)",
+    okMsg: "요청이 접수됐어요. 확인 후 반영할게요. 감사합니다!", coolMsg: "잠시 후 다시 요청해 주세요. (30초에 1건)",
     failMsg: "전송하지 못했어요. 인터넷 연결을 확인한 뒤 다시 시도해 주세요.",
     noConfigMsg: "요청 접수 주소가 아직 설정되지 않았어요. 관리자에게 문의해 주세요.",
     onSent: () => { $rp("adUniv").value = ""; $rp("adDept").value = ""; $rp("adOpinion").value = ""; $rp("adHint").textContent = ""; },
@@ -2321,7 +2321,7 @@ $rp("addDlg").addEventListener("click", e => { if (e.target === $rp("addDlg")) c
 $rp("adUniv").addEventListener("input", () => {                       // 이미 있는 학교면 알려 주기 (막지는 않아요)
   const n = $rp("adUniv").value.replace(/\s/g, "");
   const hit = n.length >= 2 && SCHOOLS.find(s => { const b = s.name.replace(/\(.*?\)/g, "").replace(/\s/g, ""); return b.includes(n) || n.includes(b); });
-  $rp("adHint").textContent = hit ? "이미 목록에 있는 학교예요(" + hit.name + "). 다른 학과를 추가하고 싶다면 학과명을 적어 주세요." : "";
+  $rp("adHint").textContent = hit ? "이미 목록에 있는 학교예요(" + hit.name + "). 수정하거나 다른 학과를 추가하고 싶다면 학과명과 의견을 적어 주세요." : "";
 });
 
 $rp("list").addEventListener("click", e => {
