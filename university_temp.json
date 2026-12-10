@@ -9,10 +9,10 @@
     "날짜는 항상 YYYY-MM-DD 형식으로 적어요 (예: 2026-11-02). 마지막 항목 뒤에는 쉼표를 붙이지 마세요. short: 달력에 표시할 짧은 학교 이름.",
     "admission 공통: admissionUrl 입학처 주소, track(실기/비실기 전형 여부), process 전형 방법 요약, practical 실기·준비물, note 참고.",
     "admission.susi(수시): reference 참고 표시, quota 수시 전체 모집인원, note, rounds 모집차수 배열. 접수기간·발표일·전형은 각각 rounds[].apply, rounds[].announce, rounds[].types에 입력해요.",
-    "susi.rounds[].types: 학교에 있는 수시 전형마다 한 덩어리씩 추가하세요. {title 전형 대표 이름(예: \"학생부종합전형\" — 카드 제목으로 크게 표시), name 세부 전형 이름(예: \"세종인재\" — title 옆에 작게 표시, title을 비우면 name이 제목), short 달력용 짧은 이름(선택), quota 그 전형의 모집인원, apply 그 전형의 원서 접수(지원) 기간 {start, end, note}, competition 전년도 경쟁률 {year 학년도(예: \"2026학년도\"), rate 경쟁률(예: \"12.3 : 1\" — 숫자만 적으면 \"12.3 : 1\"로 표시), note 참고(지원·모집 인원 등)}, stages 단계별(1차·2차 …) 전형(차수별 합격자 발표일은 각 단계의 announce), process 전형 방법, ratio {document 서류, grade 학생부 반영 비율, gradeType 교과 또는 종합, attendance 출결, essay 논술, practical 실기, interview 면접}, note}. 원서 접수(지원) 기간은 수시 전체에 공통이면 susi.rounds[].apply에, 전형마다 다르면 각 전형의 apply에 적어요(둘 다 적으면 둘 다 표시돼요). 아무것도 입력하지 않은 덩어리는 화면에 나오지 않아요.",
+    "susi.rounds[].types: 학교에 있는 수시 전형마다 한 덩어리씩 추가하세요. {title 전형 대표 이름(예: \"학생부종합전형\" — 카드 제목으로 크게 표시), name 세부 전형 이름(예: \"세종인재\" — title 옆에 작게 표시, title을 비우면 name이 제목), short 달력용 짧은 이름(선택), quota 그 전형의 모집인원, apply 그 전형의 원서 접수(지원) 기간 {start, end, note}, competition 최근 2년치 경쟁률 배열 [{year 학년도(예: \"2027학년도\"), rate 경쟁률(예: \"12.3 : 1\" — 숫자만 적으면 \"12.3 : 1\"로 표시), note 참고(지원·모집 인원 등)}, {year, rate, note}], stages 단계별(1차·2차 …) 전형(차수별 합격자 발표일은 각 단계의 announce), process 전형 방법, ratio {document 서류, grade 학생부 반영 비율, gradeType 교과 또는 종합, attendance 출결, essay 논술, practical 실기, interview 면접}, note}. 원서 접수(지원) 기간은 수시 전체에 공통이면 susi.rounds[].apply에, 전형마다 다르면 각 전형의 apply에 적어요(둘 다 적으면 둘 다 표시돼요). 아무것도 입력하지 않은 덩어리는 화면에 나오지 않아요.",
     "stages 항목: {label \"1차\", method 전형 방법, examDate 실기 시험(면접 등 전형)일, examEnd 기간일 때 종료일(선택), announce 그 차수의 합격자 발표일, kind 서류/실기/면접/기타, ratio {document 서류, grade 학생부, attendance 출결, essay 논술, practical 실기, interview 면접}} — 차수마다 시험 날짜와 발표 날짜, 반영 비율을 따로 입력해요. 지원(접수) 날짜는 단계에 넣지 않아요. 정시 단계는 ratio에 suneung(수능)·document(서류)·grade(학생부)·attendance(출결)·essay(논술)·practical·interview(면접)를 써요. kind가 실기이면 날짜가 '실기 시험일', 면접이면 '면접'으로 표시돼요. (예전 키 date·endDate도 계속 읽혀요.) 각 단계에는 note(이 단계의 참고 사항)도 적을 수 있고, 비율 막대 아래에 작은 글씨로 그대로 표시돼요.",
     "admission.jeongsi(정시): 수시와 같은 구조예요. reference 참고 표시, quota 정시 모집인원, apply 정시 공통 원서 접수 {start, end, note}, announce 정시 합격자 발표일, note, types 정시 전형 배열(아래). 군·단계·반영 비율·전형 방법은 전형(types) 안에 적어요.",
-    "jeongsi.types: 정시 수능전형·면접전형·실기전형 등을 한 덩어리씩 넣어요. {title 전형 대표 이름(예: \"수능전형\"), name 세부 이름, short 달력용 짧은 이름, gun 가군/나군/다군(수능전형은 군을 적어요), quota, apply 그 전형(군)의 원서 접수 기간, competition 전년도 경쟁률 {year, rate, note}, stages(시험 날짜·방법: 실기 방법이 여러 가지면 단계를 여러 개), process 전형 방법, ratio {suneung 수능, document 서류, grade 학생부, gradeType 교과/종합, attendance 출결, essay 논술, practical 실기, interview 면접}, note}. 아무것도 입력하지 않은 덩어리는 화면에 나오지 않아요.",
+    "jeongsi.types: 정시 수능전형·면접전형·실기전형 등을 한 덩어리씩 넣어요. {title 전형 대표 이름(예: \"수능전형\"), name 세부 이름, short 달력용 짧은 이름, gun 가군/나군/다군(수능전형은 군을 적어요), quota, apply 그 전형(군)의 원서 접수 기간, competition 최근 2년치 경쟁률 배열 [{year, rate, note}, {year, rate, note}], stages(시험 날짜·방법: 실기 방법이 여러 가지면 단계를 여러 개), process 전형 방법, ratio {suneung 수능, document 서류, grade 학생부, gradeType 교과/종합, attendance 출결, essay 논술, practical 실기, interview 면접}, note}. 아무것도 입력하지 않은 덩어리는 화면에 나오지 않아요.",
     "비율은 \"40%\"처럼 숫자+%로 적으면 막대 그래프로도 보여요. kind(달력 색상)는 서류·실기·면접·발표·기타 중 하나예요. 날짜가 없는 단계는 달력에는 표시되지 않고 상세 화면에만 보여요.",
     "admission.etc: 전공심화·편입 등 그 밖의 전형 배열 [{label, reference, quota, apply, stages, process, note}] — 수시/정시와 같은 형식이에요.",
     "reference: true 는 이전 학년도 일정을 참고용으로 적었다는 표시예요 (달력에서 점선). 전형 정보가 있는 쪽(수시/정시)만 필터의 '전형 시기'에 잡혀요.",
@@ -32,11 +32,11 @@
     "모든 학교의 수시 입력 구조는 admission.susi.rounds로 통일했어요. 일반대·전문대 모두 rounds[].types 안에 전형을 입력하며, 차수별 접수는 rounds[].apply, 발표일은 rounds[].announce에 입력해요. susi.quota는 수시 전체 인원이에요.",
     "학교 type에 전문이 포함되면 화면에서 수시 1차·2차로 나눠 표시해요. 그 외 대학은 rounds[0]에 수시 전형을 입력하고 화면에서는 수시로만 표시해요. 일반대에는 rounds의 두 번째 항목을 삭제하세요. stages의 1차·2차는 전형 평가단계이므로 그대로 유지해요.",
     "공통 _학교템플릿은 rounds 하나의 구조로 입력해요. 전문대는 1차·2차를 사용하고 일반대는 첫 항목만 사용하세요. 기존 susi.types 데이터도 index에서 계속 읽을 수 있어요.",
-    "수시 발표일은 각 rounds[].announce에 YYYY-MM-DD로 입력해요. 해당 모집차수의 공통 합격자 발표일이며, 전형 평가단계별 발표일은 기존 types[].stages[].announce에 입력해요. 정시·기타 모집의 발표일도 announce로 통일했어요. 기존 발표일 값은 그대로 옮겼으며, 차수가 불명확한 legacySchedule의 발표일은 차수에 임의 배정하지 않았어요."
+    "수시 발표일은 각 rounds[].announce에 YYYY-MM-DD로 입력해요. 해당 모집차수의 공통 합격자 발표일이며, 전형 평가단계별 발표일은 기존 types[].stages[].announce에 입력해요. 정시·기타 모집의 발표일도 announce로 통일했어요. 기존 발표일 값은 그대로 옮겼으며, 차수가 불명확한 legacySchedule의 발표일은 차수에 임의 배정하지 않았어요.",
+    "경쟁률(competition)은 각 전형(types[]) 안에 최근 2년치 배열 [{year, rate, note}, {year, rate, note}] 형식으로 입력해요. 입력 순서와 관계없이 화면에서 최근 학년도순으로 정렬되며, 2개년 이상 입력되면 전년 대비 증감이 함께 표시돼요. 빈 항목은 화면에 나타나지 않으며 기존 단일 객체 형식({year, rate, note})도 계속 읽혀요."
   ],
   "checkedAt": "2026-10-20",
-  "schools": {
-  },
+  "schools": {},
   "_학교템플릿": {
     "name": "",
     "type": "",
@@ -84,11 +84,18 @@
                       "end": "",
                       "note": ""
                     },
-                    "competition": {
-                      "year": "",
-                      "rate": "",
-                      "note": ""
-                    },
+                    "competition": [
+                      {
+                        "year": "",
+                        "rate": "",
+                        "note": ""
+                      },
+                      {
+                        "year": "",
+                        "rate": "",
+                        "note": ""
+                      }
+                    ],
                     "stages": [
                       {
                         "label": "1단계",
@@ -164,11 +171,18 @@
                       "end": "",
                       "note": ""
                     },
-                    "competition": {
-                      "year": "",
-                      "rate": "",
-                      "note": ""
-                    },
+                    "competition": [
+                      {
+                        "year": "",
+                        "rate": "",
+                        "note": ""
+                      },
+                      {
+                        "year": "",
+                        "rate": "",
+                        "note": ""
+                      }
+                    ],
                     "stages": [
                       {
                         "label": "1단계",
@@ -244,11 +258,18 @@
                   "end": "",
                   "note": ""
                 },
-                "competition": {
-                  "year": "",
-                  "rate": "",
-                  "note": ""
-                },
+                "competition": [
+                  {
+                    "year": "",
+                    "rate": "",
+                    "note": ""
+                  },
+                  {
+                    "year": "",
+                    "rate": "",
+                    "note": ""
+                  }
+                ],
                 "stages": [
                   {
                     "label": "",
@@ -296,11 +317,18 @@
                   "end": "",
                   "note": ""
                 },
-                "competition": {
-                  "year": "",
-                  "rate": "",
-                  "note": ""
-                },
+                "competition": [
+                  {
+                    "year": "",
+                    "rate": "",
+                    "note": ""
+                  },
+                  {
+                    "year": "",
+                    "rate": "",
+                    "note": ""
+                  }
+                ],
                 "stages": [
                   {
                     "label": "",
@@ -348,11 +376,18 @@
                   "end": "",
                   "note": ""
                 },
-                "competition": {
-                  "year": "",
-                  "rate": "",
-                  "note": ""
-                },
+                "competition": [
+                  {
+                    "year": "",
+                    "rate": "",
+                    "note": ""
+                  },
+                  {
+                    "year": "",
+                    "rate": "",
+                    "note": ""
+                  }
+                ],
                 "stages": [
                   {
                     "label": "",
@@ -400,11 +435,18 @@
                   "end": "",
                   "note": ""
                 },
-                "competition": {
-                  "year": "",
-                  "rate": "",
-                  "note": ""
-                },
+                "competition": [
+                  {
+                    "year": "",
+                    "rate": "",
+                    "note": ""
+                  },
+                  {
+                    "year": "",
+                    "rate": "",
+                    "note": ""
+                  }
+                ],
                 "stages": [
                   {
                     "label": "",

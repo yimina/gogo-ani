@@ -136,8 +136,23 @@
   .qv small { font-size: 12px; font-weight: 500; margin-left: 2px; color: var(--sub); }
   /* 단계 라벨 (입력했을 때만 표시) */
   .stl { display: inline-block; font-size: 11.5px; font-weight: 700; color: #fff; background: var(--ink); border-radius: 999px; padding: 1px 11px; margin-bottom: 8px; }
-  .cmp { font-size: 14px; font-weight: 700; color: var(--ink); }
+  .cmp { font-size: 14px; font-weight: 700; color: var(--ink); font-variant-numeric: tabular-nums; white-space: nowrap; }
   .cmp-s { margin-left: 8px; font-size: 11.5px; color: var(--sub); }
+  .cmp-list { display: flex; flex-direction: column; gap: 6px; }
+  .cmp-item { padding: 6px 9px; border-radius: 7px; border: 1px solid #e4eaf3; background: #fafbfd; }
+  .cmp-item.is-latest { background: #f3f7ff; border-color: #d2e0fb; }
+  .cmp-item.is-single { padding: 0; border: 0; background: transparent; }
+  .cmp-row { display: flex; align-items: center; flex-wrap: wrap; gap: 4px 7px; }
+  .cmp-yr { display: inline-block; font-size: 11px; font-weight: 700; line-height: 1.5; padding: 0 7px; border-radius: 999px; background: #e8eef8; color: #475569; white-space: nowrap; }
+  .cmp-item.is-latest .cmp-yr { background: #dbe8ff; color: #1d4fb8; }
+  .cmp-diff { display: inline-flex; align-items: center; font-size: 11px; font-weight: 700; line-height: 1.5; padding: 0 7px; border-radius: 999px; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .cmp-diff.up { background: #fde8ef; color: #c0264f; }
+  .cmp-diff.down { background: #e6f0ff; color: #1d4fb8; }
+  .cmp-diff.flat { background: #eef2f7; color: #5b6679; }
+  .cmp-bar { height: 5px; border-radius: 999px; background: #e5ebf5; overflow: hidden; margin-top: 5px; }
+  .cmp-bar i { display: block; height: 100%; border-radius: 999px; background: #9cb0cc; }
+  .cmp-item.is-latest .cmp-bar i { background: var(--blue); }
+  .cmp-note { margin-top: 3px; font-size: 11.5px; color: var(--sub); line-height: 1.45; white-space: pre-line; }
   .tn { font-size: 12px; color: var(--sub); }
   .gb { font-size: 11.5px; font-weight: 700; color: #0f7a53; background: #e3f6ec; border-radius: 999px; padding: 1px 9px; }
   .grp { margin-top: 10px; padding-top: 4px; border-top: 1px dashed var(--line); }
@@ -365,7 +380,11 @@
   .competition-table th,.competition-table td { padding:10px; border-bottom:1px solid var(--line); text-align:left; min-width:90px; }
   .competition-table th { position:sticky; top:0; background:#f5f7fb; z-index:1; white-space:nowrap; }
   .competition-table td small { display:block; color:var(--sub); }
-  .competition-table .rate { color:var(--blue); font-weight:700; white-space:nowrap; }
+  .competition-table .rate { color:var(--blue); font-weight:700; white-space:nowrap; font-variant-numeric:tabular-nums; }
+  .competition-table .rate-prev { color:var(--ink); font-weight:600; white-space:nowrap; font-variant-numeric:tabular-nums; }
+  .competition-table .rate-empty { color:#9aa5b7; }
+  .competition-table .cmp-diff-cell { white-space:nowrap; }
+  .competition-table .cmp-diff-sub { display:block; font-size:10.5px; color:var(--sub); margin-top:2px; }
 
   /* 정원 대시보드 그래프 */
   .quota-overview { display:grid; grid-template-columns:minmax(240px,.8fr) minmax(280px,1.2fr); gap:24px; margin:20px 0; }
@@ -492,7 +511,12 @@
   .dash-compare-table th:first-child { position:sticky; left:0; z-index:1; min-width:106px; width:106px; background:#eef3fa; color:#43526a; }
   .dash-compare-table thead th { background:#f4f7fc; font-weight:700; }
   .dash-compare-table thead th:first-child { z-index:2; }
-  .dash-compare-rate + .dash-compare-rate { margin-top:8px; }
+  .dash-compare-rate { padding:6px 8px; border:1px solid #e6ecf5; border-radius:7px; background:#fafcff; }
+  .dash-compare-rate + .dash-compare-rate { margin-top:7px; }
+  .dash-compare-rate-title { font-size:11.5px; font-weight:600; color:var(--ink); margin-bottom:4px; }
+  .dash-compare-year-row { display:flex; align-items:center; flex-wrap:wrap; gap:4px 6px; margin-top:3px; }
+  .dash-compare-year-row .cmp { font-size:12.5px; }
+  .dash-compare-year-row.is-latest .cmp-yr { background:#dbe8ff; color:#1d4fb8; }
   .dash-compare-table td a { color:#1d4fb8; text-decoration:underline; }
   .dash-data-caution { margin:12px 0 0; padding:10px 13px; background:#f8faff; border-left:3px solid #98acc8; border-radius:5px; font-size:11.5px; line-height:1.7; color:#526178; }
   @media(max-width:1100px) { .dash-feature-grid,.dash-analytic-grid{grid-template-columns:1fr;} }
@@ -950,12 +974,77 @@ function deptQuota(d) {                   // {text, derived} 또는 null
   return { text: nums.reduce((a, b) => a + b, 0) + "명", derived: true };
 }
 
-function competitionHtml(c) {            // 전년도 경쟁률: 숫자만 적으면 "12.3 : 1" 로 표시
-  if (!c || !String(c.rate || "").trim()) return "";
-  let r = String(c.rate).trim();
-  if (/^\d+(\.\d+)?$/.test(r)) r += " : 1";
-  const sub = [c.year, c.note].map(x => (x || "").trim()).filter(Boolean).join(" · ");
-  return `<b class="cmp">${r}</b>${sub ? `<span class="cmp-s">${sub}</span>` : ""}`;
+function competitionYearNum(year) {
+  const m = String(year ?? "").match(/(\d{4})/);
+  return m ? Number(m[1]) : -1;
+}
+
+function formatCompetitionRate(raw) {
+  const s = String(raw ?? "").trim();
+  if (!s) return "";
+  const m = s.replace(/,/g, "").match(/^(\d+(?:\.\d+)?)\s*(?:[:：]\s*(\d+(?:\.\d+)?))?$/);
+  if (!m) return s;
+  const denom = m[2] === undefined ? "1" : m[2];
+  return `${m[1]} : ${denom}`;
+}
+
+function competitionEntries(comp) {       // 배열(최근 2년치) 및 기존 단일 객체 모두 지원, 최근 학년도순 정렬
+  const rawList = Array.isArray(comp) ? comp : (comp && typeof comp === "object" ? [comp] : []);
+  return rawList
+    .map((item, idx) => {
+      if (!item || typeof item !== "object") return null;
+      const rawRate = String(item.rate ?? "").trim();
+      if (!rawRate) return null;
+      const year = String(item.year ?? "").trim();
+      const note = String(item.note ?? "").trim();
+      const rateNum = competitionRate(rawRate);
+      return { year, yearNum: competitionYearNum(year), rawRate, displayRate: formatCompetitionRate(rawRate), rateNum, note, idx };
+    })
+    .filter(Boolean)
+    .sort((a, b) => (b.yearNum - a.yearNum) || b.year.localeCompare(a.year, "ko", { numeric: true }) || (a.idx - b.idx));
+}
+
+function competitionDeltaInfo(a, b) {     // 두 연도의 경쟁률 증감(최신 - 직전) 계산
+  if (!a || !b || a.rateNum === null || b.rateNum === null) return null;
+  if (a.year && b.year && a.year === b.year) return null;
+  let newer = a, older = b;
+  if (a.yearNum > 0 && b.yearNum > 0 && b.yearNum > a.yearNum) {
+    newer = b; older = a;
+  }
+  const diff = newer.rateNum - older.rateNum;
+  const abs = Math.abs(diff);
+  const cls = abs < 0.005 ? "flat" : diff > 0 ? "up" : "down";
+  const sign = abs < 0.005 ? "" : diff > 0 ? "+" : "-";
+  const arrow = abs < 0.005 ? "─" : diff > 0 ? "▲" : "▼";
+  const formatted = abs < 0.005
+    ? "변동 없음"
+    : `${sign}${abs.toLocaleString("ko-KR", { minimumFractionDigits: 2, maximumFractionDigits: 2 })} ${arrow}`;
+  const label = (older.yearNum > 0 && newer.yearNum > 0)
+    ? `${String(older.yearNum).slice(-2)}→${String(newer.yearNum).slice(-2)}학년도`
+    : "";
+  return { diff, cls, formatted, label, newer, older };
+}
+
+function competitionHtml(c) {            // 최근 경쟁률(최대 2년치 이상): 최근순 정렬 + 2개년 비교 막대·증감 표시
+  const list = competitionEntries(c);
+  if (!list.length) return "";
+  const esc = competitionEscape;
+  const multi = list.length >= 2;
+  const maxRate = Math.max(0, ...list.map(x => x.rateNum || 0));
+  const topDelta = multi ? competitionDeltaInfo(list[0], list[1]) : null;
+  return `<div class="cmp-list">${list.map((item, i) => {
+    const isLatest = i === 0;
+    const yr = item.year ? `<span class="cmp-yr">${esc(item.year)}</span>` : "";
+    const deltaHtml = (isLatest && topDelta)
+      ? `<span class="cmp-diff ${topDelta.cls}" title="${esc(topDelta.label ? topDelta.label + " 변화" : "직전 대비 변화")}">${topDelta.formatted}</span>`
+      : "";
+    const barHtml = (multi && maxRate > 0 && item.rateNum !== null)
+      ? `<div class="cmp-bar" aria-hidden="true"><i style="width:${Math.max(4, (item.rateNum / maxRate) * 100).toFixed(1)}%"></i></div>`
+      : "";
+    const noteHtml = item.note ? `<div class="cmp-note">${esc(item.note)}</div>` : "";
+    const cls = ["cmp-item", isLatest ? "is-latest" : "", multi ? "" : "is-single"].filter(Boolean).join(" ");
+    return `<div class="${cls}"><div class="cmp-row">${yr}<b class="cmp">${esc(item.displayRate)}</b>${deltaHtml}</div>${barHtml}${noteHtml}</div>`;
+  }).join("")}</div>`;
 }
 
 function quotaHtml(label, q, note) {            // 숫자는 크게, 단위(명)는 작게
@@ -1020,7 +1109,7 @@ function groupRows(g, jeong, ref, isType, gname) {
     jeong && !isType ? ["원서 접수 군", gunText(g)] : null,
     ["원서 접수", applyTxt],
     finRow,
-    ["전년도 경쟁률", competitionHtml(g.competition)],
+    ["최근 경쟁률", competitionHtml(g.competition)],
     stageBlock,
     isType ? null : ["참고 표시", ref && anyDates(g) ? "이전 학년도 자료를 참고용으로 표시한 일정이에요." : ""],
     ["전형 설명", g.description ? String(g.description).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/\n/g, "<br>") : ""],
@@ -1611,9 +1700,8 @@ function competitionRecords(list) {
       const season = group.key === "susi" ? "수시" : group.key === "jeongsi" ? "정시" : "기타";
       if (filter.season.size && ![...filter.season].some(v => v.split("+").includes(season))) return;
       const add = (t, label) => {
-        const c = t.competition || {}, rate = competitionRate(c.rate);
-        rows.push({ school:s.name, dept:d.name, season, round:group.name, title:label,
-          year:String(c.year || "").trim() || "학년도 미입력", rate, note:c.note || "" });
+        const entries = competitionEntries(t.competition).filter(e => e.rateNum !== null);
+        rows.push({ school: s.name, dept: d.name, season, round: group.name, title: label, entries });
       };
       const types = (group.g.types || []).filter(groupHas);
       if (types.length) types.forEach(t => add(t, [t.title, t.name].filter(Boolean).join(" · ") || "전형명 미입력"));
@@ -1624,24 +1712,82 @@ function competitionRecords(list) {
 }
 function competitionDashboard(list) {
   const all = competitionRecords(list), esc = competitionEscape;
-  const years = [...new Set(all.filter(r => r.rate !== null).map(r => r.year))].sort((a,b) => b.localeCompare(a, "ko", {numeric:true}));
-  if (!years.includes(competitionFilter.year)) competitionFilter.year = years.find(y => y !== "학년도 미입력") || years[0] || "";
+  const yearSet = new Set();
+  all.forEach(r => r.entries.forEach(e => yearSet.add(e.year || "학년도 미입력")));
+  const years = [...yearSet].sort((a, b) => {
+    if (a === "학년도 미입력") return 1;
+    if (b === "학년도 미입력") return -1;
+    return (competitionYearNum(b) - competitionYearNum(a)) || b.localeCompare(a, "ko", { numeric: true });
+  });
+  if (competitionFilter.year && !years.includes(competitionFilter.year)) competitionFilter.year = "";
   const pool = all.filter(r => !competitionFilter.season || r.season === competitionFilter.season);
-  const rows = pool.filter(r => r.rate !== null && r.year === competitionFilter.year);
-  rows.sort((a,b) => (competitionFilter.sort === "asc" ? a.rate-b.rate : b.rate-a.rate) || a.school.localeCompare(b.school,"ko"));
-  const rates = rows.map(r => r.rate), fmt = n => n.toLocaleString("ko-KR", {maximumFractionDigits:2,minimumFractionDigits:2}) + " : 1";
-  const metric = (label,value) => `<div class="kpi"><div class="kl">${label}</div><div class="kv">${value}</div></div>`;
-  const opts = (values, selected) => values.map(v => `<option value="${esc(v)}" ${v===selected?'selected':''}>${esc(v || "전체")}</option>`).join("");
+  const selectedYear = competitionFilter.year;
+  const rows = pool.map(r => {
+    if (!r.entries.length) return null;
+    let primary = null, secondary = null;
+    if (!selectedYear) {
+      primary = r.entries[0];
+      secondary = r.entries[1] || null;
+    } else {
+      primary = r.entries.find(e => (e.year || "학년도 미입력") === selectedYear) || null;
+      if (!primary) return null;
+      const others = r.entries.filter(e => e !== primary);
+      secondary = others.find(e => e.yearNum > 0 && primary.yearNum > 0 && e.yearNum < primary.yearNum) || others[0] || null;
+    }
+    const delta = competitionDeltaInfo(primary, secondary);
+    return { ...r, primary, secondary, delta };
+  }).filter(Boolean);
+
+  rows.sort((a, b) => {
+    if (competitionFilter.sort === "diff_desc" || competitionFilter.sort === "diff_asc") {
+      const ha = a.delta !== null, hb = b.delta !== null;
+      if (ha !== hb) return ha ? -1 : 1;
+      if (ha && hb) {
+        const d = competitionFilter.sort === "diff_asc" ? a.delta.diff - b.delta.diff : b.delta.diff - a.delta.diff;
+        if (Math.abs(d) > 1e-9) return d;
+      }
+      return (b.primary.rateNum - a.primary.rateNum) || a.school.localeCompare(b.school, "ko");
+    }
+    return (competitionFilter.sort === "asc" ? a.primary.rateNum - b.primary.rateNum : b.primary.rateNum - a.primary.rateNum)
+      || a.school.localeCompare(b.school, "ko");
+  });
+
+  const rates = rows.map(r => r.primary.rateNum);
+  const fmt = n => n.toLocaleString("ko-KR", { maximumFractionDigits: 2, minimumFractionDigits: 2 }) + " : 1";
+  const twoYearCount = rows.filter(r => r.secondary !== null).length;
+  const upCount = rows.filter(r => r.delta && r.delta.cls === "up").length;
+  const downCount = rows.filter(r => r.delta && r.delta.cls === "down").length;
+  const maxRow = rows.length ? rows.reduce((m, r) => r.primary.rateNum > m.primary.rateNum ? r : m, rows[0]) : null;
+  const minRow = rows.length ? rows.reduce((m, r) => r.primary.rateNum < m.primary.rateNum ? r : m, rows[0]) : null;
+  const metric = (label, value, sub) => `<div class="kpi"><div class="kl">${label}</div><div class="kv">${value}</div>${sub ? `<div class="ks">${esc(sub)}</div>` : ""}</div>`;
+  const opts = (values, selected) => values.map(([v, lbl]) => `<option value="${esc(v)}" ${v === selected ? "selected" : ""}>${esc(lbl)}</option>`).join("");
+  const yearOpts = [["", "최근 2개년 함께 보기"], ...years.map(y => [y, y])];
+  const seasonOpts = [["", "전체"], ["수시", "수시"], ["정시", "정시"], ["기타", "기타"]];
+  const sortOpts = [
+    ["desc", "경쟁률 높은 순"],
+    ["asc", "경쟁률 낮은 순"],
+    ["diff_desc", "전년 대비 상승 순"],
+    ["diff_asc", "전년 대비 하락 순"]
+  ];
+  const noteOf = r => {
+    const parts = [];
+    if (r.primary.note) parts.push((r.secondary && r.secondary.note && r.primary.year ? `[${r.primary.year}] ` : "") + r.primary.note);
+    if (r.secondary && r.secondary.note) parts.push((r.primary.note && r.secondary.year ? `[${r.secondary.year}] ` : "") + r.secondary.note);
+    return parts.join(" / ") || "—";
+  };
+  const primaryCol = selectedYear ? `${selectedYear} 경쟁률` : "최근 경쟁률";
+  const secondaryCol = selectedYear ? "비교 연도 경쟁률" : "직전 경쟁률";
+  const captionTxt = selectedYear ? `${selectedYear} 전형별 경쟁률 · ${rows.length}건` : `최근 2개년 전형별 경쟁률 · ${rows.length}건 (2개년 비교 ${twoYearCount}건)`;
   return `<section class="dcard competition-panel"><h3>경쟁률 통계</h3>
-    <div class="du">기존 검색·필터에 맞는 학과의 입력 자료 기준입니다. 학년도를 선택해 비교하세요.</div>
+    <div class="du">기존 검색·필터에 맞는 학과의 입력 자료 기준입니다. 최근 2개년 경쟁률과 전년 대비 증감을 함께 비교하세요.</div>
     <div class="competition-controls">
-      <label>학년도 <select data-competition="year">${years.length ? opts(years,competitionFilter.year) : '<option value="">입력 자료 없음</option>'}</select></label>
-      <label>모집 시기 <select data-competition="season">${opts(["","수시","정시","기타"],competitionFilter.season)}</select></label>
-      <label>정렬 <select data-competition="sort"><option value="desc" ${competitionFilter.sort==='desc'?'selected':''}>경쟁률 높은 순</option><option value="asc" ${competitionFilter.sort==='asc'?'selected':''}>경쟁률 낮은 순</option></select></label>
+      <label>학년도 <select data-competition="year">${years.length ? opts(yearOpts, competitionFilter.year) : '<option value="">입력 자료 없음</option>'}</select></label>
+      <label>모집 시기 <select data-competition="season">${opts(seasonOpts, competitionFilter.season)}</select></label>
+      <label>정렬 <select data-competition="sort">${opts(sortOpts, competitionFilter.sort)}</select></label>
     </div>
-    <div class="dkpis">${metric("경쟁률 입력 전형", rows.length + "건")}${metric("전형별 단순 평균", rates.length?fmt(rates.reduce((a,b)=>a+b,0)/rates.length):"—")}${metric("최고 경쟁률",rates.length?fmt(Math.max(...rates)):"—")}${metric("최저 경쟁률",rates.length?fmt(Math.min(...rates)):"—")}</div>
-    <p class="du">평균은 선택 학년도에 입력된 전형별 경쟁률의 단순 평균이며 전체 지원자 수 ÷ 모집인원이 아닙니다. 미입력·숫자로 해석할 수 없는 자료는 제외합니다(현재 조건에서 ${pool.filter(r=>r.rate===null).length}건, 학년도 구분 전). 모집인원은 해당 경쟁률 학년도와 다를 수 있어 가중치로 사용하지 않습니다.</p>
-    ${rows.length ? `<div class="competition-scroll"><table class="competition-table"><caption class="du">${esc(competitionFilter.year)} 전형별 경쟁률 · ${rows.length}건</caption><thead><tr><th scope="col">대학 / 학과</th><th scope="col">모집 시기</th><th scope="col">전형</th><th scope="col">경쟁률</th><th scope="col">참고</th></tr></thead><tbody>${rows.map(r=>`<tr><td>${esc(r.school)}<small>${esc(r.dept)}</small></td><td>${esc(r.round)}</td><td>${esc(r.title)}</td><td class="rate">${fmt(r.rate)}</td><td>${esc(r.note || "—")}</td></tr>`).join("")}</tbody></table></div>` : '<p class="empty" role="status">선택한 조건에 경쟁률 자료가 없습니다.</p>'}
+    <div class="dkpis">${metric("경쟁률 입력 전형", rows.length + "건", `2개년 입력 ${twoYearCount}건`)}${metric("전형별 단순 평균", rates.length ? fmt(rates.reduce((a, b) => a + b, 0) / rates.length) : "—", (selectedYear || "최근 입력") + " 기준" + (twoYearCount ? ` · 상승 ${upCount} / 하락 ${downCount}` : ""))}${metric("최고 경쟁률", maxRow ? fmt(maxRow.primary.rateNum) : "—", maxRow ? maxRow.school : "")}${metric("최저 경쟁률", minRow ? fmt(minRow.primary.rateNum) : "—", minRow ? minRow.school : "")}</div>
+    <p class="du">평균은 ${selectedYear ? "선택 학년도" : "각 전형의 가장 최근 입력 학년도"} 경쟁률의 단순 평균이며 전체 지원자 수 ÷ 모집인원이 아닙니다. 미입력·숫자로 해석할 수 없는 자료는 제외합니다(현재 조건에서 ${pool.filter(r => !r.entries.length).length}건). 모집인원은 해당 경쟁률 학년도와 다를 수 있어 가중치로 사용하지 않습니다.</p>
+    ${rows.length ? `<div class="competition-scroll"><table class="competition-table"><caption class="du">${esc(captionTxt)}</caption><thead><tr><th scope="col">대학 / 학과</th><th scope="col">모집 시기</th><th scope="col">전형</th><th scope="col">${esc(primaryCol)}</th><th scope="col">${esc(secondaryCol)}</th><th scope="col">전년 대비</th><th scope="col">참고</th></tr></thead><tbody>${rows.map(r => `<tr><td>${esc(r.school)}<small>${esc(r.dept)}</small></td><td>${esc(r.round)}</td><td>${esc(r.title)}</td><td class="rate">${fmt(r.primary.rateNum)}${!selectedYear && r.primary.year ? `<small>${esc(r.primary.year)}</small>` : ""}</td><td class="${r.secondary ? "rate-prev" : "rate-empty"}">${r.secondary ? `${fmt(r.secondary.rateNum)}${r.secondary.year ? `<small>${esc(r.secondary.year)}</small>` : ""}` : "—"}</td><td class="cmp-diff-cell">${r.delta ? `<span class="cmp-diff ${r.delta.cls}">${r.delta.formatted}</span>${r.delta.label ? `<span class="cmp-diff-sub">${esc(r.delta.label)}</span>` : ""}` : '<span class="rate-empty">—</span>'}</td><td>${esc(noteOf(r))}</td></tr>`).join("")}</tbody></table></div>` : '<p class="empty" role="status">선택한 조건에 경쟁률 자료가 없습니다.</p>'}
     </section>`;
 }
 document.getElementById("dash").addEventListener("change", e => {
@@ -2002,14 +2148,18 @@ function dashComparePanel(rows) {
       const types=(g.types||[]).filter(groupHas);
       return (types.length ? types : [g]).flatMap(t=>{
         if (!dashState.includeReference && dashIsRef(g,g,t)) return [];
-        const c=t.competition || {};
-        const rate=competitionRate(c.rate);
-        if (rate===null) return [];
+        const comps=competitionEntries(t.competition).filter(c=>c.rateNum!==null);
+        if (!comps.length) return [];
         const title=[t.title,t.name].filter(Boolean).join(' · ');
         const label=[name,t.gun && !name.includes(t.gun) ? t.gun : '',title].filter(Boolean).join(' · ');
-        const year=String(c.year ?? '').trim() || '학년도 미입력';
-        const displayRate=rate.toLocaleString('ko-KR',{maximumFractionDigits:6});
-        return [`<div class="dash-compare-rate">${dashEsc(label)}<br><b class="cmp">${displayRate} : 1</b><span class="cmp-s">${dashEsc(year)}</span>${c.note ? `<br><small>${dashEsc(c.note)}</small>` : ''}</div>`];
+        const topDelta=comps.length>=2 ? competitionDeltaInfo(comps[0],comps[1]) : null;
+        const rowsHtml=comps.map((c,idx)=>{
+          const yr=c.year || '학년도 미입력';
+          const displayRate=c.rateNum.toLocaleString('ko-KR',{maximumFractionDigits:6});
+          const diffHtml=(idx===0 && topDelta) ? `<span class="cmp-diff ${topDelta.cls}">${topDelta.formatted}</span>` : '';
+          return `<div class="dash-compare-year-row${idx===0?' is-latest':''}"><span class="cmp-yr">${dashEsc(yr)}</span><b class="cmp">${displayRate} : 1</b>${diffHtml}</div>${c.note ? `<small>${dashEsc(c.note)}</small>` : ''}`;
+        }).join('');
+        return [`<div class="dash-compare-rate"><div class="dash-compare-rate-title">${dashEsc(label)}</div>${rowsHtml}</div>`];
       });
     });
     return entries.join('') || '경쟁률 미입력';
